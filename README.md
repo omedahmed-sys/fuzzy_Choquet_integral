@@ -67,14 +67,3 @@ is below the raw indicators in every task of Setting A").
 * Kaggle `jacksondivakarr/student-classification-dataset` (the derivative examined in Section 5)
 * Kaggle `haseebindata/student-performance-predictions`
 * Kaggle `prasoonkottarathil/polycystic-ovary-syndrome-pcos`
-
-## IJAR revision (December 2026): simulations and the equal-importance test
-
-| Path | Content |
-|---|---|
-| `ijar_revision/fusion_lib.py` | Sign-constrained logistic estimators for the capacity classes (unweighted, lambda -> 0 for the test) |
-| `ijar_revision/sim_when_does_fusion_help.py` | Simulation 1: regime in which count-based fusion beats the raw indicators (`python sim_when_does_fusion_help.py 200`) |
-| `ijar_revision/sim_equal_importance_test.py` | Simulation 2: size and power of the equal-importance test (`python sim_equal_importance_test.py 200 99 <h>`) |
-| `ijar_revision/realdata_equal_importance_test.py` | The test on the five tasks and OULAD (`python realdata_equal_importance_test.py 999`; needs this repository's `src` and data) |
-| `ijar_revision/make_figure_sim.py`, `fill_sim_numbers.py` | The simulation figure and the LaTeX macros that carry every simulation number into the manuscript |
-| `ijar_revision/results_*.csv` | The results these scripts produced (seeds fixed) |
