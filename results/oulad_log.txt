@@ -1,0 +1,86 @@
+﻿
+===== Setting A  (21 s) =====
+  AUROC RAW|LR         0.5952
+  AUROC MEAN|LR        0.5943
+  AUROC MEANO|LR       0.5943
+  AUROC RAW|CLR-SYM    0.5943
+  AUROC RAW|CLR-ADD    0.5953
+  AUROC RAW|CLR-CHO2   0.5953
+  AUROC RAW|CLR-FULL   0.5951
+  AUROC RAW|GBM        0.5951
+  AUROC COUNTS|LR      0.6715
+  AUROC COUNTS|GBM     0.6833
+  C1   count (a-priori) - raw indicators          -0.0009  [-0.0014, -0.0003]  Holm p=0.0202  P(worse/equiv/better)=0.00/1.00/0.00
+  C2   count (oriented) - raw indicators          -0.0009  [-0.0014, -0.0003]  Holm p=0.0202  P(worse/equiv/better)=0.00/1.00/0.00
+  C3   learned symmetric - count (oriented)       +0.0000  [+0.0000, +0.0000]  Holm p=1  P(worse/equiv/better)=0.00/1.00/0.00
+  C4   learned additive - count (oriented)        +0.0010  [+0.0005, +0.0015]  Holm p=0.00404  P(worse/equiv/better)=0.00/1.00/0.00
+  C5   2-additive - additive                      -0.0000  [-0.0002, +0.0002]  Holm p=1  P(worse/equiv/better)=0.00/1.00/0.00
+  C5g  general capacity - additive                -0.0002  [-0.0005, +0.0001]  Holm p=0.938  P(worse/equiv/better)=0.00/1.00/0.00
+  C6   2-additive - raw indicators (LR)           +0.0001  [-0.0001, +0.0003]  Holm p=1  P(worse/equiv/better)=0.00/1.00/0.00
+  C8   gradient boosting - LR, raw indicators     -0.0001  [-0.0005, +0.0004]  Holm p=1  P(worse/equiv/better)=0.00/1.00/0.00
+  C13  click counts - yes/no indicators (LR)      +0.0763  [+0.0699, +0.0828]  Holm p=1.72e-17  P(worse/equiv/better)=0.00/0.00/1.00
+  C14  click counts - yes/no indicators (GBM)     +0.0882  [+0.0831, +0.0933]  Holm p=2.22e-21  P(worse/equiv/better)=0.00/0.00/1.00
+  Shapley forumng    -0.292  [0.274, 0.314]  direction agreement 1.00
+  Shapley resource   -0.221  [0.208, 0.236]  direction agreement 1.00
+  Shapley oucontent  -0.203  [0.185, 0.218]  direction agreement 1.00
+  Shapley subpage    -0.176  [0.164, 0.186]  direction agreement 1.00
+  Shapley homepage   -0.107  [0.099, 0.118]  direction agreement 1.00
+  I(forumng, homepage) = +0.000  [+0.000, +0.000] 
+  I(forumng, oucontent) = +0.000  [+0.000, +0.000] 
+  I(forumng, resource) = +0.000  [+0.000, +0.000] 
+  I(forumng, subpage) = +0.000  [+0.000, +0.000] 
+  I(homepage, oucontent) = +0.000  [+0.000, +0.000] 
+  I(homepage, resource) = +0.000  [+0.000, +0.000] 
+  I(homepage, subpage) = +0.000  [+0.000, +0.000] 
+  I(oucontent, resource) = +0.000  [+0.000, +0.000] 
+  I(oucontent, subpage) = +0.000  [+0.000, +0.000] 
+  I(resource, subpage) = +0.000  [+0.000, +0.000] 
+  fold stability tau: additive 0.95, 2-additive 0.77
+  FAIL  W1 learning weights beats counting
+  FAIL  W2 interactions matter
+  PASS  W3 importance is unequal
+  PASS  W4 read-out is stable
+  PASS  W5 no loss against raw logistic regression
+
+===== Setting B  (80 s) =====
+  AUROC RAW|LR         0.6972
+  AUROC MEAN|LR        0.6962
+  AUROC MEANO|LR       0.6962
+  AUROC RAW|CLR-SYM    0.6970
+  AUROC RAW|CLR-ADD    0.6972
+  AUROC RAW|CLR-CHO2   0.6978
+  AUROC RAW|CLR-FULL   0.6978
+  AUROC RAW|GBM        0.7027
+  AUROC COUNTS|LR      0.7361
+  AUROC COUNTS|GBM     0.7408
+  C1   count (a-priori) - raw indicators          -0.0010  [-0.0018, -0.0003]  Holm p=0.0422  P(worse/equiv/better)=0.00/1.00/0.00
+  C2   count (oriented) - raw indicators          -0.0010  [-0.0018, -0.0003]  Holm p=0.0422  P(worse/equiv/better)=0.00/1.00/0.00
+  C3   learned symmetric - count (oriented)       +0.0008  [+0.0003, +0.0014]  Holm p=0.0316  P(worse/equiv/better)=0.00/1.00/0.00
+  C4   learned additive - count (oriented)        +0.0011  [+0.0003, +0.0018]  Holm p=0.0422  P(worse/equiv/better)=0.00/1.00/0.00
+  C5   2-additive - additive                      +0.0006  [+0.0002, +0.0010]  Holm p=0.0422  P(worse/equiv/better)=0.00/1.00/0.00
+  C5g  general capacity - additive                +0.0005  [-0.0001, +0.0012]  Holm p=0.093  P(worse/equiv/better)=0.00/1.00/0.00
+  C6   2-additive - raw indicators (LR)           +0.0006  [+0.0002, +0.0010]  Holm p=0.0422  P(worse/equiv/better)=0.00/1.00/0.00
+  C8   gradient boosting - LR, raw indicators     +0.0054  [+0.0024, +0.0085]  Holm p=0.0094  P(worse/equiv/better)=0.00/1.00/0.00
+  C13  click counts - yes/no indicators (LR)      +0.0389  [+0.0342, +0.0436]  Holm p=6.33e-14  P(worse/equiv/better)=0.00/0.00/1.00
+  C14  click counts - yes/no indicators (GBM)     +0.0381  [+0.0331, +0.0431]  Holm p=3.58e-13  P(worse/equiv/better)=0.00/0.00/1.00
+  Shapley forumng    -0.250  [0.199, 0.305]  direction agreement 1.00
+  Shapley homepage   -0.237  [0.134, 0.335]  direction agreement 1.00
+  Shapley resource   -0.232  [0.156, 0.328]  direction agreement 1.00
+  Shapley subpage    -0.199  [0.130, 0.269]  direction agreement 1.00
+  Shapley oucontent  -0.082  [0.057, 0.136]  direction agreement 1.00
+  I(resource, subpage) = -0.143  [-0.226, -0.061] *
+  I(oucontent, resource) = -0.136  [-0.171, -0.055] *
+  I(forumng, subpage) = -0.130  [-0.246, -0.012] *
+  I(homepage, resource) = +0.112  [+0.000, +0.246] 
+  I(forumng, oucontent) = -0.028  [-0.091, +0.000] 
+  I(forumng, homepage) = +0.000  [-0.038, +0.000] 
+  I(forumng, resource) = +0.000  [-0.062, +0.096] 
+  I(homepage, oucontent) = +0.000  [+0.000, +0.099] 
+  I(homepage, subpage) = +0.000  [-0.033, +0.104] 
+  I(oucontent, subpage) = +0.000  [-0.070, +0.000] 
+  fold stability tau: additive 0.93, 2-additive 0.63
+  FAIL  W1 learning weights beats counting
+  FAIL  W2 interactions matter
+  PASS  W3 importance is unequal
+  FAIL  W4 read-out is stable
+  PASS  W5 no loss against raw logistic regression

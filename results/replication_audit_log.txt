@@ -1,0 +1,123 @@
+﻿Attainability of printed accuracies on a 30% hold-out of 145 (43 or 44 test rows):
+   0.65 {'n_test=43': {'by_rounding': True, 'by_truncation': True}, 'n_test=44': {'by_rounding': False, 'by_truncation': True}}
+   0.77 {'n_test=43': {'by_rounding': True, 'by_truncation': False}, 'n_test=44': {'by_rounding': True, 'by_truncation': True}}
+   0.87 {'n_test=43': {'by_rounding': False, 'by_truncation': False}, 'n_test=44': {'by_rounding': False, 'by_truncation': False}}
+   0.88 {'n_test=43': {'by_rounding': True, 'by_truncation': True}, 'n_test=44': {'by_rounding': False, 'by_truncation': True}}
+   0.93 {'n_test=43': {'by_rounding': True, 'by_truncation': True}, 'n_test=44': {'by_rounding': True, 'by_truncation': True}}
+   0.97 {'n_test=43': {'by_rounding': False, 'by_truncation': True}, 'n_test=44': {'by_rounding': False, 'by_truncation': True}}
+   0.98 {'n_test=43': {'by_rounding': True, 'by_truncation': False}, 'n_test=44': {'by_rounding': True, 'by_truncation': False}}
+   0.99 {'n_test=43': {'by_rounding': False, 'by_truncation': False}, 'n_test=44': {'by_rounding': False, 'by_truncation': False}}
+                     target  n_pass  majority_accuracy  ceiling RAW (6 features)  ceiling FUSED-3V  ceiling FUSED-4V
+                  pass = AA      35             0.7586                    0.8690            0.8276            0.8069
+               pass = AA/BA      59             0.5931                    0.7793            0.7310            0.7379
+            pass = AA/BA/BB      80             0.5517                    0.7862            0.7379            0.7586
+         pass = AA/BA/BB/CB      90             0.6207                    0.8000            0.7586            0.7793
+      pass = AA/BA/BB/CB/CC     107             0.7379                    0.8483            0.8069            0.8345
+   pass = AA/BA/BB/CB/CC/DC     120             0.8276                    0.8828            0.8621            0.9034
+pass = AA/BA/BB/CB/CC/DC/DD     137             0.9448                    0.9793            0.9655            0.9793
+                     target              rep clf   mean     sd    min    max  share_ge_0.97  share_le_0.66
+                  pass = AA RAW (6 features) SVM 0.7594 0.0539 0.6136 0.9318         0.0000         0.0505
+                  pass = AA RAW (6 features) KNN 0.7183 0.0537 0.5227 0.9091         0.0000         0.1840
+                  pass = AA         FUSED-3V SVM 0.7594 0.0539 0.6136 0.9318         0.0000         0.0505
+                  pass = AA         FUSED-3V KNN 0.7180 0.0574 0.5000 0.9091         0.0000         0.1980
+                  pass = AA         FUSED-4V SVM 0.7594 0.0539 0.6136 0.9318         0.0000         0.0505
+                  pass = AA         FUSED-4V KNN 0.7228 0.0568 0.5455 0.9091         0.0000         0.1780
+               pass = AA/BA RAW (6 features) SVM 0.5661 0.0673 0.3409 0.7955         0.0000         0.9370
+               pass = AA/BA RAW (6 features) KNN 0.5712 0.0647 0.2955 0.7727         0.0000         0.9335
+               pass = AA/BA         FUSED-3V SVM 0.5598 0.0605 0.3636 0.7727         0.0000         0.9560
+               pass = AA/BA         FUSED-3V KNN 0.5484 0.0650 0.2500 0.7955         0.0000         0.9745
+               pass = AA/BA         FUSED-4V SVM 0.5570 0.0559 0.3182 0.7273         0.0000         0.9850
+               pass = AA/BA         FUSED-4V KNN 0.5380 0.0691 0.2727 0.7727         0.0000         0.9810
+            pass = AA/BA/BB RAW (6 features) SVM 0.5236 0.0688 0.2955 0.7955         0.0000         0.9805
+            pass = AA/BA/BB RAW (6 features) KNN 0.5732 0.0700 0.3409 0.7727         0.0000         0.9160
+            pass = AA/BA/BB         FUSED-3V SVM 0.5403 0.0691 0.2955 0.7955         0.0000         0.9705
+            pass = AA/BA/BB         FUSED-3V KNN 0.5866 0.0673 0.3409 0.7955         0.0000         0.9040
+            pass = AA/BA/BB         FUSED-4V SVM 0.5240 0.0688 0.2500 0.7727         0.0000         0.9795
+            pass = AA/BA/BB         FUSED-4V KNN 0.5865 0.0709 0.3409 0.7955         0.0000         0.8870
+         pass = AA/BA/BB/CB RAW (6 features) SVM 0.5815 0.0612 0.3409 0.7727         0.0000         0.9425
+         pass = AA/BA/BB/CB RAW (6 features) KNN 0.6058 0.0702 0.3182 0.8409         0.0000         0.8245
+         pass = AA/BA/BB/CB         FUSED-3V SVM 0.5935 0.0577 0.3409 0.7727         0.0000         0.9130
+         pass = AA/BA/BB/CB         FUSED-3V KNN 0.6416 0.0664 0.4091 0.8636         0.0000         0.6515
+         pass = AA/BA/BB/CB         FUSED-4V SVM 0.6004 0.0584 0.3409 0.7500         0.0000         0.8920
+         pass = AA/BA/BB/CB         FUSED-4V KNN 0.6342 0.0725 0.3636 0.8864         0.0000         0.6810
+      pass = AA/BA/BB/CB/CC RAW (6 features) SVM 0.7343 0.0577 0.4545 0.9091         0.0000         0.1305
+      pass = AA/BA/BB/CB/CC RAW (6 features) KNN 0.7108 0.0631 0.4773 0.8864         0.0000         0.2490
+      pass = AA/BA/BB/CB/CC         FUSED-3V SVM 0.7353 0.0575 0.4773 0.9091         0.0000         0.1245
+      pass = AA/BA/BB/CB/CC         FUSED-3V KNN 0.7156 0.0622 0.4773 0.9091         0.0000         0.2170
+      pass = AA/BA/BB/CB/CC         FUSED-4V SVM 0.7356 0.0574 0.4773 0.9091         0.0000         0.1240
+      pass = AA/BA/BB/CB/CC         FUSED-4V KNN 0.7274 0.0633 0.4773 0.9773         0.0005         0.1775
+   pass = AA/BA/BB/CB/CC/DC RAW (6 features) SVM 0.8288 0.0472 0.6364 0.9773         0.0005         0.0010
+   pass = AA/BA/BB/CB/CC/DC RAW (6 features) KNN 0.8119 0.0527 0.6136 0.9545         0.0000         0.0070
+   pass = AA/BA/BB/CB/CC/DC         FUSED-3V SVM 0.8288 0.0472 0.6364 0.9773         0.0005         0.0010
+   pass = AA/BA/BB/CB/CC/DC         FUSED-3V KNN 0.7997 0.0535 0.5909 0.9545         0.0000         0.0115
+   pass = AA/BA/BB/CB/CC/DC         FUSED-4V SVM 0.8288 0.0472 0.6364 0.9773         0.0005         0.0010
+   pass = AA/BA/BB/CB/CC/DC         FUSED-4V KNN 0.8208 0.0576 0.5227 0.9545         0.0000         0.0100
+pass = AA/BA/BB/CB/CC/DC/DD RAW (6 features) SVM 0.9453 0.0283 0.8182 1.0000         0.2320         0.0000
+pass = AA/BA/BB/CB/CC/DC/DD RAW (6 features) KNN 0.9411 0.0290 0.8409 1.0000         0.2015         0.0000
+pass = AA/BA/BB/CB/CC/DC/DD         FUSED-3V SVM 0.9457 0.0283 0.8409 1.0000         0.2400         0.0000
+pass = AA/BA/BB/CB/CC/DC/DD         FUSED-3V KNN 0.9409 0.0309 0.7955 1.0000         0.1995         0.0000
+pass = AA/BA/BB/CB/CC/DC/DD         FUSED-4V SVM 0.9457 0.0283 0.8409 1.0000         0.2400         0.0000
+pass = AA/BA/BB/CB/CC/DC/DD         FUSED-4V KNN 0.9383 0.0310 0.7955 1.0000         0.1765         0.0000
+
+Pattern check (paper: raw 0.65 -> fused 0.97-0.99):
+                     target raw_mean_accuracy              fused_mean_accuracy  max_fused_accuracy_over_all_splits  share_fused_splits_ge_0.97  mean_gain_fused_minus_raw
+                  pass = AA  [0.7594, 0.7183]  [0.7594, 0.718, 0.7594, 0.7228]                              0.9318                      0.0000                     0.0010
+               pass = AA/BA  [0.5661, 0.5712]   [0.5598, 0.5484, 0.557, 0.538]                              0.7955                      0.0000                    -0.0179
+            pass = AA/BA/BB  [0.5236, 0.5732]  [0.5403, 0.5866, 0.524, 0.5865]                              0.7955                      0.0000                     0.0110
+         pass = AA/BA/BB/CB  [0.5815, 0.6058] [0.5935, 0.6416, 0.6004, 0.6342]                              0.8864                      0.0000                     0.0238
+      pass = AA/BA/BB/CB/CC  [0.7343, 0.7108] [0.7353, 0.7156, 0.7356, 0.7274]                              0.9773                      0.0005                     0.0059
+   pass = AA/BA/BB/CB/CC/DC  [0.8288, 0.8119] [0.8288, 0.7997, 0.8288, 0.8208]                              0.9773                      0.0005                    -0.0008
+pass = AA/BA/BB/CB/CC/DC/DD  [0.9453, 0.9411] [0.9457, 0.9409, 0.9457, 0.9383]                              1.0000                      0.2400                    -0.0006
+
+If the label were rule-generated from the inputs (illustration): {'RAW (6 features)': {'SVM': 1.0, 'KNN': 0.8989}, 'FUSED-3V': {'SVM': 1.0, 'KNN': 0.9456}, 'FUSED-4V': {'SVM': 1.0, 'KNN': 0.9637}}
+                     target group        pipeline  auroc  auprc     mcc  bal_acc     f1  accuracy  accuracy_sd
+         pass = AA/BA/BB/CB    3V       PAPER|KNN 0.6128 0.4808  0.1934   0.5897 0.4543    0.6355       0.0264
+         pass = AA/BA/BB/CB    3V      PAPER|QKNN 0.6026 0.4918  0.1755   0.5801 0.4331    0.6293       0.0318
+         pass = AA/BA/BB/CB    3V PAPER|QKNN-1024 0.6030 0.4898  0.1989   0.5948 0.4727    0.6334       0.0344
+         pass = AA/BA/BB/CB    3V      PAPER|QSVM 0.6313 0.5064  0.2195   0.6095 0.5155    0.6307       0.0260
+         pass = AA/BA/BB/CB    3V PAPER|QSVM-1024 0.6245 0.4892  0.2123   0.6063 0.5139    0.6262       0.0282
+         pass = AA/BA/BB/CB    3V    PAPER|SVMLIN 0.6069 0.4435  0.1580   0.5813 0.5210    0.5741       0.0334
+         pass = AA/BA/BB/CB    3V         RAW|KNN 0.5654 0.4490  0.0937   0.5439 0.3803    0.5948       0.0393
+         pass = AA/BA/BB/CB    3V        RAW|QKNN 0.5961 0.4487  0.1353   0.5651 0.4370    0.6034       0.0330
+         pass = AA/BA/BB/CB    3V   RAW|QKNN-1024 0.5811 0.4385  0.1079   0.5520 0.4200    0.5907       0.0421
+         pass = AA/BA/BB/CB    3V        RAW|QSVM 0.5847 0.4660  0.1206   0.5569 0.4068    0.6007       0.0223
+         pass = AA/BA/BB/CB    3V   RAW|QSVM-1024 0.5806 0.4550  0.1100   0.5520 0.4035    0.5948       0.0295
+         pass = AA/BA/BB/CB    3V      RAW|SVMLIN 0.5517 0.4108  0.0834   0.5429 0.4792    0.5383       0.0278
+         pass = AA/BA/BB/CB    4V       PAPER|KNN 0.5986 0.4748  0.1621   0.5725 0.4153    0.6262       0.0349
+         pass = AA/BA/BB/CB    4V      PAPER|QKNN 0.5761 0.4639  0.1712   0.5761 0.4112    0.6331       0.0363
+         pass = AA/BA/BB/CB    4V PAPER|QKNN-1024 0.5867 0.4788  0.2012   0.5914 0.4434    0.6431       0.0367
+         pass = AA/BA/BB/CB    4V      PAPER|QSVM 0.6263 0.5146  0.1845   0.5880 0.4673    0.6241       0.0292
+         pass = AA/BA/BB/CB    4V PAPER|QSVM-1024 0.6224 0.5095  0.1883   0.5901 0.4725    0.6248       0.0314
+         pass = AA/BA/BB/CB    4V    PAPER|SVMLIN 0.5922 0.4378  0.1517   0.5777 0.5261    0.5624       0.0440
+         pass = AA/BA/BB/CB    4V         RAW|KNN 0.5473 0.4165  0.0503   0.5240 0.3658    0.5710       0.0232
+         pass = AA/BA/BB/CB    4V        RAW|QKNN 0.5403 0.4037 -0.0039   0.4984 0.2640    0.5686       0.0275
+         pass = AA/BA/BB/CB    4V   RAW|QKNN-1024 0.5410 0.4078 -0.0148   0.4936 0.2498    0.5662       0.0263
+         pass = AA/BA/BB/CB    4V        RAW|QSVM 0.5939 0.4658  0.0718   0.5327 0.3421    0.5903       0.0247
+         pass = AA/BA/BB/CB    4V   RAW|QSVM-1024 0.5940 0.4777  0.0744   0.5338 0.3464    0.5907       0.0253
+         pass = AA/BA/BB/CB    4V      RAW|SVMLIN 0.5515 0.4084  0.0718   0.5369 0.4743    0.5317       0.0285
+pass = AA/BA/BB/CB/CC/DC/DD    3V       PAPER|KNN 0.8402 0.2126 -0.0065   0.4987 0.0000    0.9424       0.0039
+pass = AA/BA/BB/CB/CC/DC/DD    3V      PAPER|QKNN 0.8105 0.2183 -0.0010   0.4998 0.0000    0.9445       0.0015
+pass = AA/BA/BB/CB/CC/DC/DD    3V PAPER|QKNN-1024 0.8080 0.2079 -0.0010   0.4998 0.0000    0.9445       0.0015
+pass = AA/BA/BB/CB/CC/DC/DD    3V      PAPER|QSVM 0.7983 0.1966  0.2993   0.7568 0.3042    0.8297       0.0151
+pass = AA/BA/BB/CB/CC/DC/DD    3V PAPER|QSVM-1024 0.8057 0.2273  0.3005   0.7559 0.3061    0.8334       0.0152
+pass = AA/BA/BB/CB/CC/DC/DD    3V    PAPER|SVMLIN 0.8878 0.3887  0.2867   0.7634 0.2824    0.7921       0.0338
+pass = AA/BA/BB/CB/CC/DC/DD    3V         RAW|KNN 0.8351 0.2833  0.0044   0.5015 0.0091    0.9421       0.0067
+pass = AA/BA/BB/CB/CC/DC/DD    3V        RAW|QKNN 0.6219 0.0918 -0.0048   0.4989 0.0000    0.9428       0.0049
+pass = AA/BA/BB/CB/CC/DC/DD    3V   RAW|QKNN-1024 0.6123 0.0925 -0.0044   0.4991 0.0000    0.9431       0.0037
+pass = AA/BA/BB/CB/CC/DC/DD    3V        RAW|QSVM 0.6822 0.1664  0.1455   0.5813 0.1960    0.8983       0.0212
+pass = AA/BA/BB/CB/CC/DC/DD    3V   RAW|QSVM-1024 0.6625 0.1679  0.1475   0.5831 0.1983    0.8962       0.0256
+pass = AA/BA/BB/CB/CC/DC/DD    3V      RAW|SVMLIN 0.8320 0.3250  0.3272   0.7781 0.3261    0.8366       0.0225
+pass = AA/BA/BB/CB/CC/DC/DD    4V       PAPER|KNN 0.8467 0.2861  0.0000   0.5000 0.0000    0.9448       0.0000
+pass = AA/BA/BB/CB/CC/DC/DD    4V      PAPER|QKNN 0.8170 0.2174 -0.0059   0.4987 0.0000    0.9424       0.0045
+pass = AA/BA/BB/CB/CC/DC/DD    4V PAPER|QKNN-1024 0.8191 0.2163  0.0066   0.5018 0.0100    0.9428       0.0044
+pass = AA/BA/BB/CB/CC/DC/DD    4V      PAPER|QSVM 0.8535 0.3575  0.3249   0.7573 0.3362    0.8583       0.0278
+pass = AA/BA/BB/CB/CC/DC/DD    4V PAPER|QSVM-1024 0.8484 0.3720  0.3295   0.7608 0.3401    0.8593       0.0254
+pass = AA/BA/BB/CB/CC/DC/DD    4V    PAPER|SVMLIN 0.8525 0.4034  0.2329   0.7109 0.2481    0.7872       0.0389
+pass = AA/BA/BB/CB/CC/DC/DD    4V         RAW|KNN 0.7890 0.2589 -0.0034   0.4993 0.0000    0.9434       0.0035
+pass = AA/BA/BB/CB/CC/DC/DD    4V        RAW|QKNN 0.5828 0.0823 -0.0075   0.4985 0.0000    0.9421       0.0040
+pass = AA/BA/BB/CB/CC/DC/DD    4V   RAW|QKNN-1024 0.5792 0.0857 -0.0055   0.4989 0.0000    0.9428       0.0038
+pass = AA/BA/BB/CB/CC/DC/DD    4V        RAW|QSVM 0.7469 0.2656  0.2297   0.5986 0.2603    0.9310       0.0062
+pass = AA/BA/BB/CB/CC/DC/DD    4V   RAW|QSVM-1024 0.7192 0.2828  0.2294   0.5986 0.2601    0.9310       0.0058
+pass = AA/BA/BB/CB/CC/DC/DD    4V      RAW|SVMLIN 0.8136 0.3253  0.3173   0.7566 0.3275    0.8514       0.0215
+
+written C:\Users\dell\Desktop\paper_fuzzy_water\choquet_study\results\replication_audit.json

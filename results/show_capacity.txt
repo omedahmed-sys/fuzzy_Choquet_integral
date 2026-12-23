@@ -1,0 +1,198 @@
+﻿
+hesp_at_risk|B [add] lam=0.01 gain=1.03 tau=0.65 degenerate folds=0.00 boot degenerate=0.00 1/n=0.200
+   additional_work            signed=+0.499  CI=[0.000, 1.000] orient-agree=0.89
+   seminars                   signed=-0.330  CI=[0.000, 0.734] orient-agree=0.95
+   partner                    signed=+0.171  CI=[0.000, 0.713] orient-agree=0.65
+   sports_arts                signed=-0.000  CI=[0.000, 0.275] orient-agree=0.50
+   attends_always             signed=-0.000  CI=[0.000, 0.558] orient-agree=0.93
+
+hesp_at_risk|B [2add] lam=0.01 gain=1.03 tau=0.64 degenerate folds=0.00 boot degenerate=0.00 1/n=0.200
+   additional_work            signed=+0.499  CI=[0.000, 1.000] orient-agree=0.89
+   seminars                   signed=-0.330  CI=[0.000, 0.734] orient-agree=0.95
+   partner                    signed=+0.171  CI=[0.000, 0.704] orient-agree=0.65
+   sports_arts                signed=-0.000  CI=[0.000, 0.271] orient-agree=0.50
+   attends_always             signed=-0.000  CI=[0.000, 0.546] orient-agree=0.93
+   largest |I_ij|: [('additional_wor', 'sports_arts', 0.0, [0.0, 0.15]), ('additional_wor', 'partner', 0.0, [-0.064, 0.0]), ('additional_wor', 'seminars', 0.0, [-0.067, 0.013]), ('additional_wor', 'attends_always', 0.0, [0.0, 0.0])]
+
+cortez_por|B [add] lam=0.1 gain=0.56 tau=0.77 degenerate folds=0.00 boot degenerate=0.00 1/n=0.125
+   higher                     signed=-0.474  CI=[0.259, 0.644] orient-agree=1.00
+   activities                 signed=-0.173  CI=[0.000, 0.348] orient-agree=0.83
+   paid                       signed=+0.098  CI=[0.000, 0.214] orient-agree=0.84
+   nursery                    signed=+0.088  CI=[0.000, 0.268] orient-agree=0.62
+   famsup                     signed=-0.073  CI=[0.000, 0.238] orient-agree=0.81
+   romantic                   signed=+0.071  CI=[0.000, 0.279] orient-agree=0.98
+   internet                   signed=-0.024  CI=[0.000, 0.183] orient-agree=0.99
+   schoolsup                  signed=-0.000  CI=[0.000, 0.104] orient-agree=0.84
+
+cortez_por|B [2add] lam=0.1 gain=0.56 tau=0.77 degenerate folds=0.00 boot degenerate=0.00 1/n=0.125
+   higher                     signed=-0.474  CI=[0.259, 0.644] orient-agree=1.00
+   activities                 signed=-0.173  CI=[0.000, 0.348] orient-agree=0.83
+   paid                       signed=+0.098  CI=[0.000, 0.214] orient-agree=0.84
+   nursery                    signed=+0.088  CI=[0.000, 0.268] orient-agree=0.62
+   famsup                     signed=-0.073  CI=[0.000, 0.238] orient-agree=0.81
+   romantic                   signed=+0.071  CI=[0.000, 0.279] orient-agree=0.98
+   internet                   signed=-0.024  CI=[0.000, 0.183] orient-agree=0.99
+   schoolsup                  signed=-0.000  CI=[0.000, 0.104] orient-agree=0.84
+   largest |I_ij|: [('schoolsup', 'famsup', 0.0, [0.0, 0.0]), ('schoolsup', 'paid', 0.0, [0.0, 0.0]), ('schoolsup', 'activities', 0.0, [0.0, 0.0]), ('schoolsup', 'nursery', 0.0, [0.0, 0.0])]
+
+cortez_mat|B [add] lam=0.0001 gain=3.46 tau=0.74 degenerate folds=0.00 boot degenerate=0.00 1/n=0.125
+   schoolsup                  signed=+0.309  CI=[0.094, 0.619] orient-agree=0.98
+   famsup                     signed=+0.172  CI=[0.000, 0.334] orient-agree=0.84
+   higher                     signed=-0.152  CI=[0.000, 0.441] orient-agree=1.00
+   romantic                   signed=+0.113  CI=[0.000, 0.292] orient-agree=0.96
+   internet                   signed=-0.108  CI=[0.000, 0.294] orient-agree=0.89
+   nursery                    signed=+0.079  CI=[0.000, 0.278] orient-agree=0.58
+   paid                       signed=-0.067  CI=[0.000, 0.226] orient-agree=0.97
+   activities                 signed=-0.000  CI=[0.000, 0.103] orient-agree=0.57
+
+cortez_mat|B [2add] lam=0.0001 gain=5.57 tau=0.63 degenerate folds=0.00 boot degenerate=0.00 1/n=0.125
+   nursery                    signed=+0.163  CI=[0.023, 0.243] orient-agree=0.58
+   activities                 signed=-0.158  CI=[0.014, 0.253] orient-agree=0.57
+   higher                     signed=-0.144  CI=[0.005, 0.264] orient-agree=1.00
+   famsup                     signed=+0.141  CI=[0.048, 0.218] orient-agree=0.84
+   schoolsup                  signed=+0.123  CI=[0.059, 0.285] orient-agree=0.98
+   paid                       signed=-0.113  CI=[0.023, 0.219] orient-agree=0.97
+   romantic                   signed=+0.081  CI=[0.015, 0.250] orient-agree=0.96
+   internet                   signed=-0.077  CI=[0.025, 0.201] orient-agree=0.89
+   largest |I_ij|: [('activities', 'higher', 0.241, [0.0, 0.351]), ('schoolsup', 'nursery', 0.174, [0.0, 0.271]), ('paid', 'internet', 0.11, [0.0, 0.226]), ('famsup', 'nursery', 0.088, [0.0, 0.182])]
+
+pcos|A [add] lam=0.01 gain=4.96 tau=0.84 degenerate folds=0.00 boot degenerate=0.00 1/n=0.125
+   hair growth(Y/N)           signed=+0.239  CI=[0.173, 0.302] orient-agree=1.00
+   Skin darkening (Y/N)       signed=+0.227  CI=[0.167, 0.287] orient-agree=1.00
+   Weight gain(Y/N)           signed=+0.203  CI=[0.137, 0.264] orient-agree=1.00
+   Pimples(Y/N)               signed=+0.134  CI=[0.068, 0.189] orient-agree=1.00
+   Fast food (Y/N)            signed=+0.125  CI=[0.053, 0.192] orient-agree=1.00
+   Reg.Exercise(Y/N)          signed=+0.049  CI=[0.000, 0.123] orient-agree=0.94
+   Pregnant(Y/N)              signed=-0.023  CI=[0.000, 0.093] orient-agree=0.74
+   Hair loss(Y/N)             signed=+0.000  CI=[0.000, 0.056] orient-agree=1.00
+
+pcos|A [2add] lam=0.01 gain=5.15 tau=0.84 degenerate folds=0.00 boot degenerate=0.00 1/n=0.125
+   hair growth(Y/N)           signed=+0.234  CI=[0.167, 0.295] orient-agree=1.00
+   Skin darkening (Y/N)       signed=+0.217  CI=[0.161, 0.277] orient-agree=1.00
+   Weight gain(Y/N)           signed=+0.186  CI=[0.124, 0.249] orient-agree=1.00
+   Pimples(Y/N)               signed=+0.136  CI=[0.067, 0.188] orient-agree=1.00
+   Fast food (Y/N)            signed=+0.136  CI=[0.061, 0.208] orient-agree=1.00
+   Reg.Exercise(Y/N)          signed=+0.058  CI=[0.000, 0.134] orient-agree=0.94
+   Pregnant(Y/N)              signed=-0.023  CI=[0.000, 0.089] orient-agree=0.74
+   Hair loss(Y/N)             signed=+0.010  CI=[0.000, 0.059] orient-agree=1.00
+   largest |I_ij|: [('hair growth(Y/', 'Fast food (Y/N', 0.069, [0.0, 0.125]), ('Pimples(Y/N)', 'Reg.Exercise(Y', -0.059, [-0.122, 0.0]), ('Skin darkening', 'Pimples(Y/N)', 0.04, [0.0, 0.104]), ('hair growth(Y/', 'Skin darkening', -0.035, [-0.088, 0.016])]
+
+pcos|B [add] lam=0.1 gain=1.72 tau=0.87 degenerate folds=0.00 boot degenerate=0.00 1/n=0.125
+   Skin darkening (Y/N)       signed=+0.212  CI=[0.165, 0.264] orient-agree=1.00
+   hair growth(Y/N)           signed=+0.207  CI=[0.156, 0.256] orient-agree=1.00
+   Weight gain(Y/N)           signed=+0.181  CI=[0.134, 0.223] orient-agree=1.00
+   Fast food (Y/N)            signed=+0.153  CI=[0.103, 0.202] orient-agree=1.00
+   Pimples(Y/N)               signed=+0.134  CI=[0.073, 0.183] orient-agree=1.00
+   Hair loss(Y/N)             signed=+0.062  CI=[0.009, 0.115] orient-agree=1.00
+   Reg.Exercise(Y/N)          signed=+0.037  CI=[0.000, 0.088] orient-agree=0.94
+   Pregnant(Y/N)              signed=-0.014  CI=[0.000, 0.063] orient-agree=0.74
+
+pcos|B [2add] lam=0.1 gain=1.72 tau=0.87 degenerate folds=0.00 boot degenerate=0.00 1/n=0.125
+   Skin darkening (Y/N)       signed=+0.212  CI=[0.165, 0.264] orient-agree=1.00
+   hair growth(Y/N)           signed=+0.207  CI=[0.156, 0.256] orient-agree=1.00
+   Weight gain(Y/N)           signed=+0.181  CI=[0.134, 0.223] orient-agree=1.00
+   Fast food (Y/N)            signed=+0.153  CI=[0.103, 0.202] orient-agree=1.00
+   Pimples(Y/N)               signed=+0.134  CI=[0.073, 0.183] orient-agree=1.00
+   Hair loss(Y/N)             signed=+0.062  CI=[0.009, 0.115] orient-agree=1.00
+   Reg.Exercise(Y/N)          signed=+0.037  CI=[0.000, 0.088] orient-agree=0.94
+   Pregnant(Y/N)              signed=-0.014  CI=[0.000, 0.063] orient-agree=0.74
+   largest |I_ij|: [('Pregnant(Y/N)', 'Weight gain(Y/', 0.0, [0.0, 0.0]), ('Pregnant(Y/N)', 'hair growth(Y/', 0.0, [0.0, 0.0]), ('Pregnant(Y/N)', 'Skin darkening', 0.0, [0.0, 0.0]), ('Pregnant(Y/N)', 'Hair loss(Y/N)', 0.0, [0.0, 0.0])]
+
+diabetes|A [add] lam=0.1 gain=3.74 tau=0.85 degenerate folds=0.00 boot degenerate=0.00 1/n=0.071
+   Polyuria                   signed=+0.202  CI=[0.162, 0.236] orient-agree=1.00
+   Polydipsia                 signed=+0.193  CI=[0.156, 0.227] orient-agree=1.00
+   sudden weight loss         signed=+0.106  CI=[0.072, 0.140] orient-agree=1.00
+   partial paresis            signed=+0.092  CI=[0.053, 0.126] orient-agree=1.00
+   Irritability               signed=+0.078  CI=[0.043, 0.106] orient-agree=1.00
+   Polyphagia                 signed=+0.077  CI=[0.043, 0.110] orient-agree=1.00
+   Genital thrush             signed=+0.071  CI=[0.041, 0.103] orient-agree=1.00
+   Alopecia                   signed=-0.060  CI=[0.025, 0.099] orient-agree=1.00
+   visual blurring            signed=+0.045  CI=[0.002, 0.079] orient-agree=1.00
+   Itching                    signed=-0.035  CI=[0.003, 0.071] orient-agree=0.70
+   weakness                   signed=+0.026  CI=[0.000, 0.066] orient-agree=0.99
+   Obesity                    signed=+0.011  CI=[0.000, 0.043] orient-agree=0.92
+   muscle stiffness           signed=+0.002  CI=[0.000, 0.033] orient-agree=0.97
+   delayed healing            signed=+0.000  CI=[0.000, 0.026] orient-agree=0.78
+
+diabetes|A [2add] lam=0.01 gain=9.68 tau=0.77 degenerate folds=0.00 boot degenerate=0.00 1/n=0.071
+   Polyuria                   signed=+0.186  CI=[0.120, 0.253] orient-agree=1.00
+   Polydipsia                 signed=+0.181  CI=[0.122, 0.243] orient-agree=1.00
+   Itching                    signed=-0.104  CI=[0.052, 0.149] orient-agree=0.70
+   Genital thrush             signed=+0.096  CI=[0.048, 0.138] orient-agree=1.00
+   sudden weight loss         signed=+0.075  CI=[0.027, 0.125] orient-agree=1.00
+   Alopecia                   signed=-0.072  CI=[0.019, 0.113] orient-agree=1.00
+   Irritability               signed=+0.070  CI=[0.019, 0.116] orient-agree=1.00
+   partial paresis            signed=+0.056  CI=[0.011, 0.115] orient-agree=1.00
+   visual blurring            signed=+0.051  CI=[0.007, 0.105] orient-agree=1.00
+   Polyphagia                 signed=+0.047  CI=[0.004, 0.105] orient-agree=1.00
+   delayed healing            signed=+0.017  CI=[0.000, 0.047] orient-agree=0.78
+   Obesity                    signed=+0.017  CI=[0.000, 0.065] orient-agree=0.92
+   muscle stiffness           signed=+0.016  CI=[0.000, 0.030] orient-agree=0.97
+   weakness                   signed=+0.011  CI=[0.000, 0.063] orient-agree=0.99
+   largest |I_ij|: [('Polydipsia', 'partial paresi', -0.035, [-0.067, 0.0]), ('delayed healin', 'Alopecia', 0.034, [0.0, 0.062]), ('Polyuria', 'Obesity', -0.033, [-0.079, 0.0]), ('Polyuria', 'visual blurrin', -0.033, [-0.067, 0.0])]
+
+diabetes|B [add] lam=0.01 gain=8.83 tau=0.83 degenerate folds=0.00 boot degenerate=0.00 1/n=0.071
+   Polydipsia                 signed=+0.215  CI=[0.159, 0.265] orient-agree=1.00
+   Polyuria                   signed=+0.211  CI=[0.144, 0.269] orient-agree=1.00
+   Genital thrush             signed=+0.106  CI=[0.057, 0.151] orient-agree=1.00
+   Irritability               signed=+0.098  CI=[0.040, 0.145] orient-agree=1.00
+   Itching                    signed=-0.078  CI=[0.021, 0.118] orient-agree=0.70
+   sudden weight loss         signed=+0.077  CI=[0.029, 0.129] orient-agree=1.00
+   Polyphagia                 signed=+0.065  CI=[0.013, 0.117] orient-agree=1.00
+   partial paresis            signed=+0.061  CI=[0.008, 0.116] orient-agree=1.00
+   visual blurring            signed=+0.041  CI=[0.000, 0.092] orient-agree=1.00
+   Alopecia                   signed=-0.029  CI=[0.000, 0.076] orient-agree=1.00
+   Obesity                    signed=+0.011  CI=[0.000, 0.065] orient-agree=0.92
+   weakness                   signed=+0.010  CI=[0.000, 0.056] orient-agree=0.99
+   muscle stiffness           signed=+0.000  CI=[0.000, 0.030] orient-agree=0.97
+   delayed healing            signed=+0.000  CI=[0.000, 0.020] orient-agree=0.78
+
+diabetes|B [2add] lam=0.01 gain=9.67 tau=0.76 degenerate folds=0.00 boot degenerate=0.00 1/n=0.071
+   Polyuria                   signed=+0.196  CI=[0.131, 0.262] orient-agree=1.00
+   Polydipsia                 signed=+0.194  CI=[0.135, 0.257] orient-agree=1.00
+   Genital thrush             signed=+0.106  CI=[0.057, 0.148] orient-agree=1.00
+   Itching                    signed=-0.101  CI=[0.040, 0.145] orient-agree=0.70
+   Irritability               signed=+0.092  CI=[0.038, 0.140] orient-agree=1.00
+   sudden weight loss         signed=+0.065  CI=[0.016, 0.116] orient-agree=1.00
+   Polyphagia                 signed=+0.050  CI=[0.005, 0.110] orient-agree=1.00
+   visual blurring            signed=+0.047  CI=[0.002, 0.102] orient-agree=1.00
+   Alopecia                   signed=-0.042  CI=[0.003, 0.085] orient-agree=1.00
+   partial paresis            signed=+0.041  CI=[0.001, 0.104] orient-agree=1.00
+   Obesity                    signed=+0.023  CI=[0.000, 0.070] orient-agree=0.92
+   muscle stiffness           signed=+0.020  CI=[0.000, 0.038] orient-agree=0.97
+   delayed healing            signed=+0.013  CI=[0.000, 0.038] orient-agree=0.78
+   weakness                   signed=+0.010  CI=[0.000, 0.058] orient-agree=0.99
+   largest |I_ij|: [('Polyuria', 'Obesity', -0.046, [-0.079, 0.0]), ('visual blurrin', 'muscle stiffne', -0.039, [-0.059, 0.0]), ('Polyuria', 'Polydipsia', -0.038, [-0.075, 0.0]), ('Polyuria', 'Irritability', -0.037, [-0.077, 0.0])]
+
+diabetes_raw|A [add] lam=0.001 gain=13.85 tau=0.88 degenerate folds=0.00 boot degenerate=0.00 1/n=0.071
+   Polydipsia                 signed=+0.203  CI=[0.147, 0.256] orient-agree=1.00
+   Polyuria                   signed=+0.184  CI=[0.144, 0.242] orient-agree=1.00
+   Itching                    signed=-0.126  CI=[0.068, 0.174] orient-agree=0.60
+   Irritability               signed=+0.082  CI=[0.037, 0.126] orient-agree=1.00
+   Genital thrush             signed=+0.079  CI=[0.036, 0.125] orient-agree=1.00
+   partial paresis            signed=+0.074  CI=[0.030, 0.123] orient-agree=1.00
+   Alopecia                   signed=-0.070  CI=[0.025, 0.117] orient-agree=1.00
+   sudden weight loss         signed=+0.062  CI=[0.019, 0.100] orient-agree=1.00
+   visual blurring            signed=+0.047  CI=[0.002, 0.090] orient-agree=1.00
+   Polyphagia                 signed=+0.041  CI=[0.000, 0.088] orient-agree=1.00
+   weakness                   signed=+0.032  CI=[0.000, 0.072] orient-agree=1.00
+   delayed healing            signed=+0.000  CI=[0.000, 0.006] orient-agree=0.86
+   muscle stiffness           signed=+0.000  CI=[0.000, 0.000] orient-agree=1.00
+   Obesity                    signed=+0.000  CI=[0.000, 0.022] orient-agree=0.95
+
+diabetes_raw|A [2add] lam=0.0001 gain=64.67 tau=0.81 degenerate folds=0.00 boot degenerate=0.00 1/n=0.071
+   Polydipsia                 signed=+0.167  CI=[0.105, 0.191] orient-agree=1.00
+   Itching                    signed=-0.131  CI=[0.097, 0.153] orient-agree=0.60
+   Polyuria                   signed=+0.122  CI=[0.097, 0.161] orient-agree=1.00
+   Genital thrush             signed=+0.107  CI=[0.067, 0.141] orient-agree=1.00
+   Irritability               signed=+0.071  CI=[0.037, 0.094] orient-agree=1.00
+   delayed healing            signed=+0.064  CI=[0.028, 0.086] orient-agree=0.86
+   Alopecia                   signed=-0.058  CI=[0.049, 0.103] orient-agree=1.00
+   Polyphagia                 signed=+0.057  CI=[0.033, 0.082] orient-agree=1.00
+   sudden weight loss         signed=+0.046  CI=[0.027, 0.076] orient-agree=1.00
+   visual blurring            signed=+0.045  CI=[0.031, 0.077] orient-agree=1.00
+   Obesity                    signed=+0.042  CI=[0.001, 0.074] orient-agree=0.95
+   muscle stiffness           signed=+0.035  CI=[0.002, 0.053] orient-agree=1.00
+   partial paresis            signed=+0.030  CI=[0.022, 0.052] orient-agree=1.00
+   weakness                   signed=+0.026  CI=[0.008, 0.056] orient-agree=1.00
+   largest |I_ij|: [('Polydipsia', 'Obesity', 0.075, [0.0, 0.13]), ('Polydipsia', 'Itching', 0.07, [0.012, 0.084]), ('Polyuria', 'Polydipsia', 0.069, [0.014, 0.101]), ('Genital thrush', 'Irritability', 0.063, [0.015, 0.088])]

@@ -1,0 +1,356 @@
+{
+  "device": "NVIDIA GeForce RTX 4060 (8.0 GB), CuPy 14.2.0",
+  "seconds_original_cpu_run": 833.8859474999999,
+  "seconds_with_gpu_cache": 32.364681900000505,
+  "seconds_kernel_cache_build": 0.7219254999999976,
+  "speedup": 25.765306455861904,
+  "kernel_max_abs_diff_cached_vs_direct": 4.3853809472693683e-14,
+  "svm_decision_max_abs_diff_from_equal_kernels": 0.0006807239854915714,
+  "by_kind": {
+    "classical": {
+      "pipelines": 23,
+      "max_abs_score_diff": 0.0,
+      "predictions_changed": 0,
+      "folds_with_different_selection": 0,
+      "max_abs_auroc_diff": 0.0
+    },
+    "quantum, fused": {
+      "pipelines": 5,
+      "max_abs_score_diff": 0.0,
+      "predictions_changed": 0,
+      "folds_with_different_selection": 0,
+      "max_abs_auroc_diff": 0.0
+    },
+    "finite-shot": {
+      "pipelines": 6,
+      "max_abs_score_diff": 4.253668396308946,
+      "predictions_changed": 31,
+      "folds_with_different_selection": 10,
+      "max_abs_auroc_diff": 0.0013635689936266626
+    },
+    "quantum, raw block": {
+      "pipelines": 1,
+      "max_abs_score_diff": 1.4501460251838831,
+      "predictions_changed": 9,
+      "folds_with_different_selection": 10,
+      "max_abs_auroc_diff": 0.0009152215799613783
+    }
+  },
+  "pipelines": [
+    {
+      "pipeline": "ADD|KNN",
+      "kind": "classical",
+      "max_abs_score_diff": 0.0,
+      "predictions_changed": 0,
+      "folds_with_different_selection": 0,
+      "auroc_cached": 0.9185563954350082,
+      "auroc_original": 0.9185563954350082
+    },
+    {
+      "pipeline": "ADD|LR",
+      "kind": "classical",
+      "max_abs_score_diff": 0.0,
+      "predictions_changed": 0,
+      "folds_with_different_selection": 0,
+      "auroc_cached": 0.9351637764932563,
+      "auroc_original": 0.9351637764932563
+    },
+    {
+      "pipeline": "ADD|QSVM",
+      "kind": "quantum, fused",
+      "max_abs_score_diff": 0.0,
+      "predictions_changed": 0,
+      "folds_with_different_selection": 0,
+      "auroc_cached": 0.8035182303245888,
+      "auroc_original": 0.8035182303245888
+    },
+    {
+      "pipeline": "ADD|QSVM-1024",
+      "kind": "finite-shot",
+      "max_abs_score_diff": 0.038337403784475255,
+      "predictions_changed": 0,
+      "folds_with_different_selection": 0,
+      "auroc_cached": 0.8016711130872981,
+      "auroc_original": 0.8016340595820365
+    },
+    {
+      "pipeline": "ADD|SVM",
+      "kind": "classical",
+      "max_abs_score_diff": 0.0,
+      "predictions_changed": 0,
+      "folds_with_different_selection": 0,
+      "auroc_cached": 0.9343189565732919,
+      "auroc_original": 0.9343189565732919
+    },
+    {
+      "pipeline": "CHO2|KNN",
+      "kind": "classical",
+      "max_abs_score_diff": 0.0,
+      "predictions_changed": 0,
+      "folds_with_different_selection": 0,
+      "auroc_cached": 0.9202849414554617,
+      "auroc_original": 0.9202849414554617
+    },
+    {
+      "pipeline": "CHO2|LR",
+      "kind": "classical",
+      "max_abs_score_diff": 0.0,
+      "predictions_changed": 0,
+      "folds_with_different_selection": 0,
+      "auroc_cached": 0.9361994219653178,
+      "auroc_original": 0.9361994219653178
+    },
+    {
+      "pipeline": "CHO2|QSVM",
+      "kind": "quantum, fused",
+      "max_abs_score_diff": 0.0,
+      "predictions_changed": 0,
+      "folds_with_different_selection": 0,
+      "auroc_cached": 0.8121516970505411,
+      "auroc_original": 0.8121516970505411
+    },
+    {
+      "pipeline": "CHO2|QSVM-1024",
+      "kind": "finite-shot",
+      "max_abs_score_diff": 0.031475669991095745,
+      "predictions_changed": 0,
+      "folds_with_different_selection": 0,
+      "auroc_cached": 0.8117311397658218,
+      "auroc_original": 0.8117237290647695
+    },
+    {
+      "pipeline": "CHO2|SVM",
+      "kind": "classical",
+      "max_abs_score_diff": 0.0,
+      "predictions_changed": 0,
+      "folds_with_different_selection": 0,
+      "auroc_cached": 0.9358585297169112,
+      "auroc_original": 0.9358585297169112
+    },
+    {
+      "pipeline": "MEANO|KNN",
+      "kind": "classical",
+      "max_abs_score_diff": 0.0,
+      "predictions_changed": 0,
+      "folds_with_different_selection": 0,
+      "auroc_cached": 0.8164832518156218,
+      "auroc_original": 0.8164832518156218
+    },
+    {
+      "pipeline": "MEANO|LR",
+      "kind": "classical",
+      "max_abs_score_diff": 0.0,
+      "predictions_changed": 0,
+      "folds_with_different_selection": 0,
+      "auroc_cached": 0.876691492515192,
+      "auroc_original": 0.876691492515192
+    },
+    {
+      "pipeline": "MEANO|QSVM",
+      "kind": "quantum, fused",
+      "max_abs_score_diff": 0.0,
+      "predictions_changed": 0,
+      "folds_with_different_selection": 0,
+      "auroc_cached": 0.7283218467467022,
+      "auroc_original": 0.7283218467467022
+    },
+    {
+      "pipeline": "MEANO|QSVM-1024",
+      "kind": "finite-shot",
+      "max_abs_score_diff": 4.253668396308946,
+      "predictions_changed": 9,
+      "folds_with_different_selection": 0,
+      "auroc_cached": 0.7210630650659552,
+      "auroc_original": 0.7196994960723285
+    },
+    {
+      "pipeline": "MEANO|SVM",
+      "kind": "classical",
+      "max_abs_score_diff": 0.0,
+      "predictions_changed": 0,
+      "folds_with_different_selection": 0,
+      "auroc_cached": 0.8752871646657774,
+      "auroc_original": 0.8752871646657774
+    },
+    {
+      "pipeline": "MEAN|KNN",
+      "kind": "classical",
+      "max_abs_score_diff": 0.0,
+      "predictions_changed": 0,
+      "folds_with_different_selection": 0,
+      "auroc_cached": 0.7394564250778124,
+      "auroc_original": 0.7394564250778124
+    },
+    {
+      "pipeline": "MEAN|LR",
+      "kind": "classical",
+      "max_abs_score_diff": 0.0,
+      "predictions_changed": 0,
+      "folds_with_different_selection": 0,
+      "auroc_cached": 0.7926337631539943,
+      "auroc_original": 0.7926337631539943
+    },
+    {
+      "pipeline": "MEAN|QSVM",
+      "kind": "quantum, fused",
+      "max_abs_score_diff": 0.0,
+      "predictions_changed": 0,
+      "folds_with_different_selection": 0,
+      "auroc_cached": 0.6816288720912997,
+      "auroc_original": 0.6816288720912997
+    },
+    {
+      "pipeline": "MEAN|QSVM-1024",
+      "kind": "finite-shot",
+      "max_abs_score_diff": 0.4538343707481962,
+      "predictions_changed": 2,
+      "folds_with_different_selection": 0,
+      "auroc_cached": 0.6730954498295538,
+      "auroc_original": 0.6729472358085075
+    },
+    {
+      "pipeline": "MEAN|SVM",
+      "kind": "classical",
+      "max_abs_score_diff": 0.0,
+      "predictions_changed": 0,
+      "folds_with_different_selection": 0,
+      "auroc_cached": 0.7859159626500667,
+      "auroc_original": 0.7859159626500667
+    },
+    {
+      "pipeline": "RAW|CLR-ADD",
+      "kind": "classical",
+      "max_abs_score_diff": 0.0,
+      "predictions_changed": 0,
+      "folds_with_different_selection": 0,
+      "auroc_cached": 0.9255113383726101,
+      "auroc_original": 0.9255113383726101
+    },
+    {
+      "pipeline": "RAW|CLR-CHO2",
+      "kind": "classical",
+      "max_abs_score_diff": 0.0,
+      "predictions_changed": 0,
+      "folds_with_different_selection": 0,
+      "auroc_cached": 0.9256280569141839,
+      "auroc_original": 0.9256280569141839
+    },
+    {
+      "pipeline": "RAW|CLR-SYM",
+      "kind": "classical",
+      "max_abs_score_diff": 0.0,
+      "predictions_changed": 0,
+      "folds_with_different_selection": 0,
+      "auroc_cached": 0.866950125981918,
+      "auroc_original": 0.866950125981918
+    },
+    {
+      "pipeline": "RAW|GBM",
+      "kind": "classical",
+      "max_abs_score_diff": 0.0,
+      "predictions_changed": 0,
+      "folds_with_different_selection": 0,
+      "auroc_cached": 0.938283681636283,
+      "auroc_original": 0.938283681636283
+    },
+    {
+      "pipeline": "RAW|KNN",
+      "kind": "classical",
+      "max_abs_score_diff": 0.0,
+      "predictions_changed": 0,
+      "folds_with_different_selection": 0,
+      "auroc_cached": 0.9377519638357787,
+      "auroc_original": 0.9377519638357787
+    },
+    {
+      "pipeline": "RAW|LR",
+      "kind": "classical",
+      "max_abs_score_diff": 0.0,
+      "predictions_changed": 0,
+      "folds_with_different_selection": 0,
+      "auroc_cached": 0.927156514006225,
+      "auroc_original": 0.927156514006225
+    },
+    {
+      "pipeline": "RAW|QSVM",
+      "kind": "quantum, raw block",
+      "max_abs_score_diff": 1.4501460251838831,
+      "predictions_changed": 9,
+      "folds_with_different_selection": 10,
+      "auroc_cached": 0.924303394101082,
+      "auroc_original": 0.9252186156810434
+    },
+    {
+      "pipeline": "RAW|QSVM-1024",
+      "kind": "finite-shot",
+      "max_abs_score_diff": 1.5136944057956214,
+      "predictions_changed": 20,
+      "folds_with_different_selection": 10,
+      "auroc_cached": 0.9215169705054098,
+      "auroc_original": 0.9219727286201275
+    },
+    {
+      "pipeline": "RAW|RF",
+      "kind": "classical",
+      "max_abs_score_diff": 0.0,
+      "predictions_changed": 0,
+      "folds_with_different_selection": 0,
+      "auroc_cached": 0.9583388913591225,
+      "auroc_original": 0.9583388913591225
+    },
+    {
+      "pipeline": "RAW|SVM",
+      "kind": "classical",
+      "max_abs_score_diff": 0.0,
+      "predictions_changed": 0,
+      "folds_with_different_selection": 0,
+      "auroc_cached": 0.9514228546020455,
+      "auroc_original": 0.9514228546020455
+    },
+    {
+      "pipeline": "SYM|KNN",
+      "kind": "classical",
+      "max_abs_score_diff": 0.0,
+      "predictions_changed": 0,
+      "folds_with_different_selection": 0,
+      "auroc_cached": 0.8137876093078406,
+      "auroc_original": 0.8137876093078406
+    },
+    {
+      "pipeline": "SYM|LR",
+      "kind": "classical",
+      "max_abs_score_diff": 0.0,
+      "predictions_changed": 0,
+      "folds_with_different_selection": 0,
+      "auroc_cached": 0.8707592263228102,
+      "auroc_original": 0.8707592263228102
+    },
+    {
+      "pipeline": "SYM|QSVM",
+      "kind": "quantum, fused",
+      "max_abs_score_diff": 0.0,
+      "predictions_changed": 0,
+      "folds_with_different_selection": 0,
+      "auroc_cached": 0.7396472506299097,
+      "auroc_original": 0.7396472506299097
+    },
+    {
+      "pipeline": "SYM|QSVM-1024",
+      "kind": "finite-shot",
+      "max_abs_score_diff": 0.05495332752905546,
+      "predictions_changed": 0,
+      "folds_with_different_selection": 0,
+      "auroc_cached": 0.7377464058099896,
+      "auroc_original": 0.7377204683563066
+    },
+    {
+      "pipeline": "SYM|SVM",
+      "kind": "classical",
+      "max_abs_score_diff": 0.0,
+      "predictions_changed": 0,
+      "folds_with_different_selection": 0,
+      "auroc_cached": 0.8669315992292871,
+      "auroc_original": 0.8669315992292871
+    }
+  ]
+}

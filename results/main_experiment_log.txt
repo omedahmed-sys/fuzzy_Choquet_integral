@@ -1,0 +1,16 @@
+﻿hesp_at_risk           A      34s  41 pipelines  top AUROC: RAW|LR=0.534, SYM|SVM=0.531, RAW|CLR-ADD=0.529, ADD|LR=0.527, MEANO|SVM=0.526
+hesp_at_risk           B      43s  27 pipelines  top AUROC: RAW|GBM=0.702, RAW|RF=0.690, RAW|CLR-ADD=0.687, RAW|CLR-CHO2=0.687, RAW|CLR-FULL=0.685
+cortez_por             A      53s  35 pipelines  top AUROC: ADD|QSVM=0.655, RAW|RF=0.654, ADD|KNN=0.654, CHO2|SVM=0.652, ADD|LR=0.652
+cortez_por             B      39s  23 pipelines  top AUROC: RAW|SVM=0.814, RAW|LR=0.813, ADD|LR=0.811, CHO2|LR=0.810, RAW|CLR-ADD=0.809
+cortez_mat             A      35s  35 pipelines  top AUROC: ADD|LR=0.590, RAW|CLR-ADD=0.589, RAW|LR=0.588, CHO2|LR=0.587, RAW|CLR-CHO2=0.584
+cortez_mat             B      30s  23 pipelines  top AUROC: RAW|RF=0.676, RAW|LR=0.675, CHO2|LR=0.671, ADD|LR=0.669, RAW|CLR-SYM=0.668
+pcos                   A      43s  35 pipelines  top AUROC: RAW|RF=0.865, RAW|SVM=0.863, ADD|LR=0.861, RAW|KNN=0.861, CHO2|LR=0.860
+pcos                   B      43s  23 pipelines  top AUROC: RAW|RF=0.952, RAW|LR=0.948, ADD|SVM=0.943, CHO2|SVM=0.943, RAW|SVM=0.943
+diabetes               A     834s  35 pipelines  top AUROC: RAW|RF=0.958, RAW|SVM=0.951, RAW|GBM=0.938, RAW|KNN=0.938, CHO2|LR=0.936
+diabetes               B      99s  33 pipelines  top AUROC: RAW|RF=0.972, RAW|SVM=0.968, RAW|KNN=0.954, RAW|GBM=0.950, RAW|CLR-CHO2=0.946
+hesp_fail              A     104s  41 pipelines  top AUROC: MEANO|LR=0.688, RAW|CLR-CHO2=0.661, SYM|LR=0.658, RAW|CLR-ADD=0.648, RAW|LR=0.648
+hesp_fail              B      95s  27 pipelines  top AUROC: RAW|RF=0.771, RAW|GBM=0.745, MEAN|LR=0.743, ADD|LR=0.734, MEANO|LR=0.730
+hesp_below_median      A      91s  41 pipelines  top AUROC: MEANO|LR=0.611, RAW|LR=0.609, RAW|CLR-ADD=0.603, ADD|LR=0.601, CHO2|LR=0.598
+hesp_below_median      B      88s  27 pipelines  top AUROC: RAW|GBM=0.865, RAW|RF=0.832, RAW|CLR-SYM=0.829, RAW|CLR-ADD=0.826, RAW|CLR-FULL=0.822
+diabetes_raw           A    1128s  35 pipelines  top AUROC: RAW|RF=0.990, RAW|SVM=0.986, RAW|QSVM=0.983, RAW|QSVM-1024=0.980, RAW|GBM=0.979
+diabetes_raw           B      42s  33 pipelines  top AUROC: RAW|RF=0.998, RAW|SVM=0.992, RAW|GBM=0.990, RAW|KNN=0.983, RAW|CLR-CHO2=0.983

@@ -1,0 +1,99 @@
+{
+  "student_performance_predictions": {
+    "rows": 1000,
+    "rows_with_FinalGrade": 960,
+    "rows_with_any_missing_value": 355,
+    "FinalGrade_distinct_values": [
+      62.0,
+      68.0,
+      72.0,
+      78.0,
+      80.0,
+      85.0,
+      87.0,
+      88.0,
+      90.0,
+      92.0
+    ],
+    "FinalGrade_min": 62.0,
+    "FinalGrade_max": 92.0,
+    "share_passing_at_pass_mark": {
+      "50": 1.0,
+      "60": 1.0,
+      "65": 0.901,
+      "70": 0.8094,
+      "75": 0.6948,
+      "80": 0.5865
+    },
+    "spearman_feature_vs_FinalGrade": {
+      "AttendanceRate": {
+        "spearman": -0.029,
+        "p": 0.3786,
+        "n": 923
+      },
+      "StudyHoursPerWeek": {
+        "spearman": 0.0246,
+        "p": 0.4587,
+        "n": 913
+      },
+      "PreviousGrade": {
+        "spearman": 0.0187,
+        "p": 0.5698,
+        "n": 929
+      },
+      "ExtracurricularActivities": {
+        "spearman": -0.0231,
+        "p": 0.4844,
+        "n": 919
+      },
+      "Study Hours": {
+        "spearman": 0.0491,
+        "p": 0.1333,
+        "n": 938
+      },
+      "Attendance (%)": {
+        "spearman": 0.043,
+        "p": 0.1925,
+        "n": 920
+      },
+      "male": {
+        "spearman": -0.04,
+        "p": 0.2268,
+        "n": 913
+      },
+      "support": {
+        "spearman": -0.0397,
+        "p": 0.2245,
+        "n": 938
+      },
+      "online": {
+        "spearman": 0.0011,
+        "p": 0.9736,
+        "n": 937
+      }
+    },
+    "max_abs_spearman_feature_vs_FinalGrade": 0.0491,
+    "max_abs_spearman_between_features": 0.0606,
+    "cv_auroc_gradient_boosting_FinalGrade_above_median": [
+      0.493,
+      0.0416
+    ],
+    "cv_r2_gradient_boosting_FinalGrade": [
+      -0.0762,
+      0.0444
+    ],
+    "out_of_range_values": {
+      "Attendance (%) > 100": 10,
+      "Study Hours < 0": 10
+    }
+  },
+  "pcos": {
+    "n": 541,
+    "n_positive": 177,
+    "majority_accuracy": 0.6728,
+    "ceiling_three_symptoms_raw (weight gain, skin darkening, hair growth)": 0.8373,
+    "ceiling_three_symptoms_count_fused": 0.8373,
+    "ceiling_all_eight_YN_indicators": 0.8872,
+    "note": "The paper names 'weight gain, irregular activities, skin darkening' (+ 'hair growth'); 'irregular activities' matches no column name, and the remaining model inputs are not stated."
+  }
+}

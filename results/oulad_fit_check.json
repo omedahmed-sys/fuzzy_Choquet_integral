@@ -1,0 +1,87 @@
+{
+  "prediction_day": 28,
+  "registrations_total": 32593,
+  "students_unique_total": 28785,
+  "final_result_all": {
+    "Pass": 12361,
+    "Withdrawn": 10156,
+    "Fail": 7052,
+    "Distinction": 3024
+  },
+  "excluded_unregistered_by_day": 5055,
+  "excluded_registered_after_day": 16,
+  "registrations_analysed": 27522,
+  "students_unique_analysed": 24832,
+  "students_with_more_than_one_registration": 2571,
+  "registrations_of_repeat_students": 5261,
+  "final_result_analysed": {
+    "Pass": 12356,
+    "Fail": 7037,
+    "Withdrawn": 5106,
+    "Distinction": 3023
+  },
+  "n_positive": 12143,
+  "prevalence": 0.4412,
+  "activity_types_total": 20,
+  "modules_offering_each_type": {
+    "subpage": 7,
+    "oucontent": 7,
+    "homepage": 7,
+    "forumng": 7,
+    "resource": 7,
+    "url": 6,
+    "oucollaborate": 6,
+    "glossary": 5,
+    "quiz": 5,
+    "page": 4,
+    "ouelluminate": 3,
+    "ouwiki": 3,
+    "questionnaire": 2,
+    "dataplus": 2,
+    "dualpane": 2,
+    "externalquiz": 1,
+    "folder": 1,
+    "htmlactivity": 1,
+    "repeatactivity": 1,
+    "sharedsubpage": 1
+  },
+  "activity_types_in_all_modules": [
+    "forumng",
+    "homepage",
+    "oucontent",
+    "resource",
+    "subpage"
+  ],
+  "indicator_prevalence": {
+    "forumng": 0.818,
+    "homepage": 0.9649,
+    "oucontent": 0.8572,
+    "resource": 0.8778,
+    "subpage": 0.9172
+  },
+  "indicators_with_prevalence_between_5_and_95_percent": [
+    "forumng",
+    "oucontent",
+    "resource",
+    "subpage"
+  ],
+  "indicators_used": [
+    "forumng",
+    "homepage",
+    "oucontent",
+    "resource",
+    "subpage"
+  ],
+  "n_indicators": 5,
+  "distinct_profiles": 28,
+  "possible_profiles": 32,
+  "observations_per_parameter_additive": 5504.4,
+  "observations_per_parameter_2-additive": 1572.7,
+  "observations_per_parameter_general": 733.9,
+  "minority_class_training_cases_per_2additive_parameter": 693.9,
+  "n_covariates": 32,
+  "covariate_missing_share": {
+    "imd_band": 0.0373,
+    "registration_day": 0.0003
+  }
+}

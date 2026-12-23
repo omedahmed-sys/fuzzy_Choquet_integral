@@ -1,0 +1,7376 @@
+{
+ "cortez_mat|A": {
+  "indicators": [
+   "schoolsup",
+   "famsup",
+   "paid",
+   "activities",
+   "nursery",
+   "higher",
+   "internet",
+   "romantic"
+  ],
+  "n": 395,
+  "add": {
+   "lambda": 0.001,
+   "gain": 3.5330259910665145,
+   "degenerate": false,
+   "orientation_flipped": [
+    false,
+    false,
+    true,
+    true,
+    false,
+    true,
+    true,
+    false
+   ],
+   "orientation_bootstrap_agreement": [
+    0.98,
+    0.843,
+    0.97,
+    0.57,
+    0.577,
+    0.997,
+    0.887,
+    0.963
+   ],
+   "shapley": [
+    0.1800213222878173,
+    0.12151683460848864,
+    0.10146001140931211,
+    0.0,
+    0.016182143809407787,
+    0.3524127837834651,
+    0.10800879024451175,
+    0.12039811385699736
+   ],
+   "signed_shapley": [
+    0.1800213222878173,
+    0.12151683460848864,
+    -0.10146001140931211,
+    -0.0,
+    0.016182143809407787,
+    -0.3524127837834651,
+    -0.10800879024451175,
+    0.12039811385699736
+   ],
+   "shapley_lo": [
+    0.03197425495939113,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.13475812907913842,
+    0.0,
+    0.0
+   ],
+   "shapley_hi": [
+    0.3468741404818683,
+    0.23031305889884598,
+    0.2297290157779955,
+    0.10430958090261552,
+    0.14873117981057643,
+    0.5552246055724898,
+    0.2404937807986309,
+    0.2380048256805535
+   ],
+   "n_shapley_ci_excluding_uniform": 2,
+   "shapley_range_max_minus_min": 0.3524127837834651,
+   "share_degenerate_bootstrap": 0.0,
+   "fold_kendall_tau_mean": 0.8391276746007765,
+   "fold_kendall_tau_sd": 0.09528195208906645,
+   "share_folds_degenerate": 0.0,
+   "interactions": [],
+   "n_interactions_excluding_zero": 0
+  },
+  "2add": {
+   "lambda": 0.01,
+   "gain": 2.6133774375275327,
+   "degenerate": false,
+   "orientation_flipped": [
+    false,
+    false,
+    true,
+    true,
+    false,
+    true,
+    true,
+    false
+   ],
+   "orientation_bootstrap_agreement": [
+    0.98,
+    0.843,
+    0.97,
+    0.57,
+    0.577,
+    0.997,
+    0.887,
+    0.963
+   ],
+   "shapley": [
+    0.17235770755663182,
+    0.12660588141843884,
+    0.13097026820953087,
+    0.03179853808235675,
+    0.022022178835370502,
+    0.26868254763436217,
+    0.10574220424352687,
+    0.14182067401978235
+   ],
+   "signed_shapley": [
+    0.17235770755663182,
+    0.12660588141843884,
+    -0.13097026820953087,
+    -0.03179853808235675,
+    0.022022178835370502,
+    -0.26868254763436217,
+    -0.10574220424352687,
+    0.14182067401978235
+   ],
+   "shapley_lo": [
+    0.029372017786922992,
+    0.005490380956760518,
+    0.021260763476799935,
+    0.0,
+    0.0,
+    0.09774074572933862,
+    0.0,
+    0.0014469040952395967
+   ],
+   "shapley_hi": [
+    0.3197905023401667,
+    0.2251795958294888,
+    0.2486958613453856,
+    0.13600004062784163,
+    0.1667997924183346,
+    0.43298596053680816,
+    0.23666880938676416,
+    0.2573833647495113
+   ],
+   "n_shapley_ci_excluding_uniform": 0,
+   "shapley_range_max_minus_min": 0.24666036879899167,
+   "share_degenerate_bootstrap": 0.0,
+   "fold_kendall_tau_mean": 0.6701731601731601,
+   "fold_kendall_tau_sd": 0.1535905418123472,
+   "share_folds_degenerate": 0.0,
+   "interactions": [
+    {
+     "i": "schoolsup",
+     "j": "famsup",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.04381366365369522,
+     "excludes_zero": false
+    },
+    {
+     "i": "schoolsup",
+     "j": "paid",
+     "I": -0.011852707439599583,
+     "lo": -0.13623608641221724,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "schoolsup",
+     "j": "activities",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.019812494830564024,
+     "excludes_zero": false
+    },
+    {
+     "i": "schoolsup",
+     "j": "nursery",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.055657430954692166,
+     "excludes_zero": false
+    },
+    {
+     "i": "schoolsup",
+     "j": "higher",
+     "I": -0.052608931240761644,
+     "lo": -0.11529708799985397,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "schoolsup",
+     "j": "internet",
+     "I": 0.0,
+     "lo": -0.06078318151876544,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "schoolsup",
+     "j": "romantic",
+     "I": 0.0,
+     "lo": -0.07088334016841628,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "famsup",
+     "j": "paid",
+     "I": 0.0,
+     "lo": -0.0007391999403778348,
+     "hi": 0.06996251702956924,
+     "excludes_zero": false
+    },
+    {
+     "i": "famsup",
+     "j": "activities",
+     "I": 0.0635970761647135,
+     "lo": 0.0,
+     "hi": 0.18249339926380134,
+     "excludes_zero": false
+    },
+    {
+     "i": "famsup",
+     "j": "nursery",
+     "I": 0.044044357670741004,
+     "lo": 0.0,
+     "hi": 0.13849708183344314,
+     "excludes_zero": false
+    },
+    {
+     "i": "famsup",
+     "j": "higher",
+     "I": -0.0020592936526885753,
+     "lo": -0.09133599977524016,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "famsup",
+     "j": "internet",
+     "I": 0.0,
+     "lo": -0.11706956272539612,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "famsup",
+     "j": "romantic",
+     "I": 0.0,
+     "lo": -0.060229080910413714,
+     "hi": 0.03652335235120942,
+     "excludes_zero": false
+    },
+    {
+     "i": "paid",
+     "j": "activities",
+     "I": 0.0,
+     "lo": -0.08058754150618566,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "paid",
+     "j": "nursery",
+     "I": 0.0,
+     "lo": -0.07975768475443433,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "paid",
+     "j": "higher",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.024292642029478378,
+     "excludes_zero": false
+    },
+    {
+     "i": "paid",
+     "j": "internet",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.1154053771078309,
+     "excludes_zero": false
+    },
+    {
+     "i": "paid",
+     "j": "romantic",
+     "I": 0.0,
+     "lo": -0.019369414705360785,
+     "hi": 0.08640859535812702,
+     "excludes_zero": false
+    },
+    {
+     "i": "activities",
+     "j": "nursery",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "activities",
+     "j": "higher",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.09507894931088456,
+     "excludes_zero": false
+    },
+    {
+     "i": "activities",
+     "j": "internet",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.03527858052077544,
+     "excludes_zero": false
+    },
+    {
+     "i": "activities",
+     "j": "romantic",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.05562295352863693,
+     "excludes_zero": false
+    },
+    {
+     "i": "nursery",
+     "j": "higher",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "nursery",
+     "j": "internet",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "nursery",
+     "j": "romantic",
+     "I": 0.0,
+     "lo": -0.04401147665894145,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "higher",
+     "j": "internet",
+     "I": 0.0,
+     "lo": -0.0714316636452454,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "higher",
+     "j": "romantic",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.02354378805773907,
+     "excludes_zero": false
+    },
+    {
+     "i": "internet",
+     "j": "romantic",
+     "I": 0.0,
+     "lo": -0.07549987618706673,
+     "hi": 0.0,
+     "excludes_zero": false
+    }
+   ],
+   "n_interactions_excluding_zero": 0
+  }
+ },
+ "cortez_mat|B": {
+  "indicators": [
+   "schoolsup",
+   "famsup",
+   "paid",
+   "activities",
+   "nursery",
+   "higher",
+   "internet",
+   "romantic"
+  ],
+  "n": 395,
+  "add": {
+   "lambda": 0.0001,
+   "gain": 3.4602626229741134,
+   "degenerate": false,
+   "orientation_flipped": [
+    false,
+    false,
+    true,
+    true,
+    false,
+    true,
+    true,
+    false
+   ],
+   "orientation_bootstrap_agreement": [
+    0.98,
+    0.843,
+    0.97,
+    0.57,
+    0.577,
+    0.997,
+    0.887,
+    0.963
+   ],
+   "shapley": [
+    0.3091631983671072,
+    0.1719640536950176,
+    0.06693270247732873,
+    0.0,
+    0.07889819809071465,
+    0.1522995538364233,
+    0.1079625743064352,
+    0.11277971922697327
+   ],
+   "signed_shapley": [
+    0.3091631983671072,
+    0.1719640536950176,
+    -0.06693270247732873,
+    -0.0,
+    0.07889819809071465,
+    -0.1522995538364233,
+    -0.1079625743064352,
+    0.11277971922697327
+   ],
+   "shapley_lo": [
+    0.0940984516283695,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "shapley_hi": [
+    0.6189236471392575,
+    0.3338135369084591,
+    0.22612207089954087,
+    0.10269825176928848,
+    0.2779652988513236,
+    0.4408742301730512,
+    0.2942070777471001,
+    0.2921104335217443
+   ],
+   "n_shapley_ci_excluding_uniform": 1,
+   "shapley_range_max_minus_min": 0.3091631983671072,
+   "share_degenerate_bootstrap": 0.0,
+   "fold_kendall_tau_mean": 0.7387002442839584,
+   "fold_kendall_tau_sd": 0.1159966959816051,
+   "share_folds_degenerate": 0.0,
+   "interactions": [],
+   "n_interactions_excluding_zero": 0
+  },
+  "2add": {
+   "lambda": 0.0001,
+   "gain": 5.565956003612846,
+   "degenerate": false,
+   "orientation_flipped": [
+    false,
+    false,
+    true,
+    true,
+    false,
+    true,
+    true,
+    false
+   ],
+   "orientation_bootstrap_agreement": [
+    0.98,
+    0.843,
+    0.97,
+    0.57,
+    0.577,
+    0.997,
+    0.887,
+    0.963
+   ],
+   "shapley": [
+    0.12275971776706271,
+    0.14074124580186248,
+    0.1133250194602971,
+    0.15832768436737724,
+    0.16259820458957552,
+    0.14394690872537147,
+    0.07700227089334696,
+    0.08129894839510665
+   ],
+   "signed_shapley": [
+    0.12275971776706271,
+    0.14074124580186248,
+    -0.1133250194602971,
+    -0.15832768436737724,
+    0.16259820458957552,
+    -0.14394690872537147,
+    -0.07700227089334696,
+    0.08129894839510665
+   ],
+   "shapley_lo": [
+    0.05894529724695828,
+    0.04776481076477993,
+    0.02316234846913876,
+    0.014105845511517142,
+    0.023469856670048275,
+    0.005212115411830977,
+    0.024713114527985105,
+    0.015247857074338301
+   ],
+   "shapley_hi": [
+    0.28483814659223966,
+    0.21770390917588978,
+    0.21916636696975877,
+    0.25298660837564924,
+    0.24265985510746022,
+    0.26440518561016035,
+    0.20131089841148658,
+    0.2499350273672721
+   ],
+   "n_shapley_ci_excluding_uniform": 0,
+   "shapley_range_max_minus_min": 0.08559593369622856,
+   "share_degenerate_bootstrap": 0.0,
+   "fold_kendall_tau_mean": 0.6309714736700894,
+   "fold_kendall_tau_sd": 0.16689042677153415,
+   "share_folds_degenerate": 0.0,
+   "interactions": [
+    {
+     "i": "schoolsup",
+     "j": "famsup",
+     "I": 0.07136395984163287,
+     "lo": -0.007705185498591833,
+     "hi": 0.23262253269416852,
+     "excludes_zero": false
+    },
+    {
+     "i": "schoolsup",
+     "j": "paid",
+     "I": 0.0,
+     "lo": -0.10050896901867905,
+     "hi": 0.12737217069342444,
+     "excludes_zero": false
+    },
+    {
+     "i": "schoolsup",
+     "j": "activities",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.1899791881313785,
+     "excludes_zero": false
+    },
+    {
+     "i": "schoolsup",
+     "j": "nursery",
+     "I": 0.17415547569249257,
+     "lo": 0.0,
+     "hi": 0.2711605292198694,
+     "excludes_zero": false
+    },
+    {
+     "i": "schoolsup",
+     "j": "higher",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "schoolsup",
+     "j": "internet",
+     "I": 0.0,
+     "lo": -0.04746887231931005,
+     "hi": 0.24993984988115334,
+     "excludes_zero": false
+    },
+    {
+     "i": "schoolsup",
+     "j": "romantic",
+     "I": 0.0,
+     "lo": -0.10395496162375634,
+     "hi": 0.22056625435642332,
+     "excludes_zero": false
+    },
+    {
+     "i": "famsup",
+     "j": "paid",
+     "I": 0.0498763361838315,
+     "lo": -0.01556738440124051,
+     "hi": 0.10477893342914928,
+     "excludes_zero": false
+    },
+    {
+     "i": "famsup",
+     "j": "activities",
+     "I": 0.07238687984506306,
+     "lo": 0.0,
+     "hi": 0.15876395296486434,
+     "excludes_zero": false
+    },
+    {
+     "i": "famsup",
+     "j": "nursery",
+     "I": 0.08785531573319758,
+     "lo": 0.0,
+     "hi": 0.18187518311003537,
+     "excludes_zero": false
+    },
+    {
+     "i": "famsup",
+     "j": "higher",
+     "I": 0.0,
+     "lo": -0.059239267757771816,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "famsup",
+     "j": "internet",
+     "I": 0.0,
+     "lo": -0.08863780905949692,
+     "hi": 0.02256135629858845,
+     "excludes_zero": false
+    },
+    {
+     "i": "famsup",
+     "j": "romantic",
+     "I": 0.0,
+     "lo": -0.10055356410269095,
+     "hi": 0.11620499932498117,
+     "excludes_zero": false
+    },
+    {
+     "i": "paid",
+     "j": "activities",
+     "I": 0.0,
+     "lo": -0.05294706738087335,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "paid",
+     "j": "nursery",
+     "I": -0.06318561775346088,
+     "lo": -0.22421481506127033,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "paid",
+     "j": "higher",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.10967542880025137,
+     "excludes_zero": false
+    },
+    {
+     "i": "paid",
+     "j": "internet",
+     "I": 0.11040731548890129,
+     "lo": 0.0,
+     "hi": 0.22628315460073592,
+     "excludes_zero": false
+    },
+    {
+     "i": "paid",
+     "j": "romantic",
+     "I": 0.0031807694944005344,
+     "lo": -0.05620254183789763,
+     "hi": 0.12610263723789822,
+     "excludes_zero": false
+    },
+    {
+     "i": "activities",
+     "j": "nursery",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "activities",
+     "j": "higher",
+     "I": 0.24090793596403717,
+     "lo": 0.0,
+     "hi": 0.3508747375307873,
+     "excludes_zero": false
+    },
+    {
+     "i": "activities",
+     "j": "internet",
+     "I": 0.0033605529256542383,
+     "lo": 0.0,
+     "hi": 0.15558516560969213,
+     "excludes_zero": false
+    },
+    {
+     "i": "activities",
+     "j": "romantic",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.02468663590860401,
+     "excludes_zero": false
+    },
+    {
+     "i": "nursery",
+     "j": "higher",
+     "I": 0.0,
+     "lo": -0.01906090510012881,
+     "hi": 0.08983178771651562,
+     "excludes_zero": false
+    },
+    {
+     "i": "nursery",
+     "j": "internet",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.10281934038757241,
+     "excludes_zero": false
+    },
+    {
+     "i": "nursery",
+     "j": "romantic",
+     "I": 0.0,
+     "lo": -0.12481679833072827,
+     "hi": 0.06496737631124565,
+     "excludes_zero": false
+    },
+    {
+     "i": "higher",
+     "j": "internet",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "higher",
+     "j": "romantic",
+     "I": 0.04698588148670579,
+     "lo": 0.0,
+     "hi": 0.3552056093821334,
+     "excludes_zero": false
+    },
+    {
+     "i": "internet",
+     "j": "romantic",
+     "I": -0.04023667337213839,
+     "lo": -0.12780238927653115,
+     "hi": 0.01693264198919856,
+     "excludes_zero": false
+    }
+   ],
+   "n_interactions_excluding_zero": 0
+  }
+ },
+ "cortez_por|A": {
+  "indicators": [
+   "schoolsup",
+   "famsup",
+   "paid",
+   "activities",
+   "nursery",
+   "higher",
+   "internet",
+   "romantic"
+  ],
+  "n": 649,
+  "add": {
+   "lambda": 0.1,
+   "gain": 1.0739945881664437,
+   "degenerate": false,
+   "orientation_flipped": [
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    true,
+    false
+   ],
+   "orientation_bootstrap_agreement": [
+    0.84,
+    0.807,
+    0.843,
+    0.83,
+    0.623,
+    1.0,
+    0.987,
+    0.98
+   ],
+   "shapley": [
+    0.035461487284671876,
+    0.05306403352500634,
+    0.0763950817217688,
+    0.09093059076824218,
+    0.0140014570424308,
+    0.4283972924855887,
+    0.15198111147982635,
+    0.14976894569246488
+   ],
+   "signed_shapley": [
+    -0.035461487284671876,
+    -0.05306403352500634,
+    0.0763950817217688,
+    -0.09093059076824218,
+    0.0140014570424308,
+    -0.4283972924855887,
+    -0.15198111147982635,
+    0.14976894569246488
+   ],
+   "shapley_lo": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.28502087377679997,
+    0.012126230370474816,
+    0.004117063912958551
+   ],
+   "shapley_hi": [
+    0.12695740318520984,
+    0.17734370902253116,
+    0.18900291645928957,
+    0.2137308815383184,
+    0.14234041069181036,
+    0.6050657595234259,
+    0.25863184179139664,
+    0.28594757268631743
+   ],
+   "n_shapley_ci_excluding_uniform": 1,
+   "shapley_range_max_minus_min": 0.41439583544315794,
+   "share_degenerate_bootstrap": 0.0,
+   "fold_kendall_tau_mean": 0.8115833820837189,
+   "fold_kendall_tau_sd": 0.10271576909828542,
+   "share_folds_degenerate": 0.0,
+   "interactions": [],
+   "n_interactions_excluding_zero": 0
+  },
+  "2add": {
+   "lambda": 0.1,
+   "gain": 1.073992121607486,
+   "degenerate": false,
+   "orientation_flipped": [
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    true,
+    false
+   ],
+   "orientation_bootstrap_agreement": [
+    0.84,
+    0.807,
+    0.843,
+    0.83,
+    0.623,
+    1.0,
+    0.987,
+    0.98
+   ],
+   "shapley": [
+    0.035461359634192044,
+    0.05306384620413581,
+    0.07639486447008108,
+    0.09092993683049323,
+    0.014000963211309845,
+    0.42839850926491946,
+    0.1519808142524998,
+    0.14976970613236867
+   ],
+   "signed_shapley": [
+    -0.035461359634192044,
+    -0.05306384620413581,
+    0.07639486447008108,
+    -0.09092993683049323,
+    0.014000963211309845,
+    -0.42839850926491946,
+    -0.1519808142524998,
+    0.14976970613236867
+   ],
+   "shapley_lo": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.2850207901158752,
+    0.01212626174886372,
+    0.004117143879454913
+   ],
+   "shapley_hi": [
+    0.12695773225515677,
+    0.17734385560598306,
+    0.18900287972974633,
+    0.21373133372049005,
+    0.14234040767454345,
+    0.6050655327721381,
+    0.2586312300132311,
+    0.2859476021080059
+   ],
+   "n_shapley_ci_excluding_uniform": 1,
+   "shapley_range_max_minus_min": 0.4143975460536096,
+   "share_degenerate_bootstrap": 0.0,
+   "fold_kendall_tau_mean": 0.768639163222057,
+   "fold_kendall_tau_sd": 0.13256023601148723,
+   "share_folds_degenerate": 0.0,
+   "interactions": [
+    {
+     "i": "schoolsup",
+     "j": "famsup",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "schoolsup",
+     "j": "paid",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "schoolsup",
+     "j": "activities",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "schoolsup",
+     "j": "nursery",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "schoolsup",
+     "j": "higher",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "schoolsup",
+     "j": "internet",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "schoolsup",
+     "j": "romantic",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "famsup",
+     "j": "paid",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "famsup",
+     "j": "activities",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "famsup",
+     "j": "nursery",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "famsup",
+     "j": "higher",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "famsup",
+     "j": "internet",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "famsup",
+     "j": "romantic",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "paid",
+     "j": "activities",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "paid",
+     "j": "nursery",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "paid",
+     "j": "higher",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "paid",
+     "j": "internet",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "paid",
+     "j": "romantic",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "activities",
+     "j": "nursery",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "activities",
+     "j": "higher",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "activities",
+     "j": "internet",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "activities",
+     "j": "romantic",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "nursery",
+     "j": "higher",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "nursery",
+     "j": "internet",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "nursery",
+     "j": "romantic",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "higher",
+     "j": "internet",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "higher",
+     "j": "romantic",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "internet",
+     "j": "romantic",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    }
+   ],
+   "n_interactions_excluding_zero": 0
+  }
+ },
+ "cortez_por|B": {
+  "indicators": [
+   "schoolsup",
+   "famsup",
+   "paid",
+   "activities",
+   "nursery",
+   "higher",
+   "internet",
+   "romantic"
+  ],
+  "n": 649,
+  "add": {
+   "lambda": 0.1,
+   "gain": 0.5570231981726614,
+   "degenerate": false,
+   "orientation_flipped": [
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    true,
+    false
+   ],
+   "orientation_bootstrap_agreement": [
+    0.84,
+    0.807,
+    0.843,
+    0.83,
+    0.623,
+    1.0,
+    0.987,
+    0.98
+   ],
+   "shapley": [
+    0.0,
+    0.07276608882646528,
+    0.0980694601184182,
+    0.17255711391480494,
+    0.08810107968077174,
+    0.47351786402764917,
+    0.023726286309941835,
+    0.07126210712194894
+   ],
+   "signed_shapley": [
+    -0.0,
+    -0.07276608882646528,
+    0.0980694601184182,
+    -0.17255711391480494,
+    0.08810107968077174,
+    -0.47351786402764917,
+    -0.023726286309941835,
+    0.07126210712194894
+   ],
+   "shapley_lo": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.2590012145619459,
+    0.0,
+    0.0
+   ],
+   "shapley_hi": [
+    0.10422198041587762,
+    0.2383359951755881,
+    0.21404385719980396,
+    0.34827429803153137,
+    0.2682891096880687,
+    0.6437526229838034,
+    0.18284991247780175,
+    0.2787774551616537
+   ],
+   "n_shapley_ci_excluding_uniform": 2,
+   "shapley_range_max_minus_min": 0.47351786402764917,
+   "share_degenerate_bootstrap": 0.0,
+   "fold_kendall_tau_mean": 0.7693425352838147,
+   "fold_kendall_tau_sd": 0.12096329477480368,
+   "share_folds_degenerate": 0.0,
+   "interactions": [],
+   "n_interactions_excluding_zero": 0
+  },
+  "2add": {
+   "lambda": 0.1,
+   "gain": 0.5570236594059548,
+   "degenerate": false,
+   "orientation_flipped": [
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    true,
+    false
+   ],
+   "orientation_bootstrap_agreement": [
+    0.84,
+    0.807,
+    0.843,
+    0.83,
+    0.623,
+    1.0,
+    0.987,
+    0.98
+   ],
+   "shapley": [
+    0.0,
+    0.07276631186359171,
+    0.09807070815083122,
+    0.17255664020791284,
+    0.08810088062803569,
+    0.47351699178815193,
+    0.02372573317526461,
+    0.07126273418621203
+   ],
+   "signed_shapley": [
+    -0.0,
+    -0.07276631186359171,
+    0.09807070815083122,
+    -0.17255664020791284,
+    0.08810088062803569,
+    -0.47351699178815193,
+    -0.02372573317526461,
+    0.07126273418621203
+   ],
+   "shapley_lo": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.2590017391479594,
+    0.0,
+    0.0
+   ],
+   "shapley_hi": [
+    0.10422163987585308,
+    0.2383361665080748,
+    0.21404274493011302,
+    0.34827421220099025,
+    0.2682886422794218,
+    0.6437530996112139,
+    0.18285024638855712,
+    0.2787776113783112
+   ],
+   "n_shapley_ci_excluding_uniform": 2,
+   "shapley_range_max_minus_min": 0.47351699178815193,
+   "share_degenerate_bootstrap": 0.0,
+   "fold_kendall_tau_mean": 0.7672559101333962,
+   "fold_kendall_tau_sd": 0.1209793757543325,
+   "share_folds_degenerate": 0.0,
+   "interactions": [
+    {
+     "i": "schoolsup",
+     "j": "famsup",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "schoolsup",
+     "j": "paid",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "schoolsup",
+     "j": "activities",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "schoolsup",
+     "j": "nursery",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "schoolsup",
+     "j": "higher",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "schoolsup",
+     "j": "internet",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "schoolsup",
+     "j": "romantic",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "famsup",
+     "j": "paid",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "famsup",
+     "j": "activities",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "famsup",
+     "j": "nursery",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "famsup",
+     "j": "higher",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "famsup",
+     "j": "internet",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "famsup",
+     "j": "romantic",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "paid",
+     "j": "activities",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "paid",
+     "j": "nursery",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "paid",
+     "j": "higher",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "paid",
+     "j": "internet",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "paid",
+     "j": "romantic",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "activities",
+     "j": "nursery",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "activities",
+     "j": "higher",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "activities",
+     "j": "internet",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "activities",
+     "j": "romantic",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "nursery",
+     "j": "higher",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "nursery",
+     "j": "internet",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "nursery",
+     "j": "romantic",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "higher",
+     "j": "internet",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "higher",
+     "j": "romantic",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "internet",
+     "j": "romantic",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    }
+   ],
+   "n_interactions_excluding_zero": 0
+  }
+ },
+ "diabetes|A": {
+  "indicators": [
+   "Polyuria",
+   "Polydipsia",
+   "sudden weight loss",
+   "weakness",
+   "Polyphagia",
+   "Genital thrush",
+   "visual blurring",
+   "Itching",
+   "Irritability",
+   "delayed healing",
+   "partial paresis",
+   "muscle stiffness",
+   "Alopecia",
+   "Obesity"
+  ],
+  "n": 251,
+  "add": {
+   "lambda": 0.1,
+   "gain": 3.74293766315356,
+   "degenerate": false,
+   "orientation_flipped": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    true,
+    false,
+    false,
+    false,
+    false,
+    true,
+    false
+   ],
+   "orientation_bootstrap_agreement": [
+    1.0,
+    1.0,
+    1.0,
+    0.987,
+    1.0,
+    1.0,
+    1.0,
+    0.7,
+    1.0,
+    0.783,
+    1.0,
+    0.967,
+    1.0,
+    0.923
+   ],
+   "shapley": [
+    0.20221046638495038,
+    0.19303194669856258,
+    0.10558146029235164,
+    0.026057588888318505,
+    0.07739744806507316,
+    0.07134577191282442,
+    0.04529070986500413,
+    0.03523231306667669,
+    0.0778259970779646,
+    0.0,
+    0.09207860008562874,
+    0.0024550401328392625,
+    0.06009977372098568,
+    0.011392883808820042
+   ],
+   "signed_shapley": [
+    0.20221046638495038,
+    0.19303194669856258,
+    0.10558146029235164,
+    0.026057588888318505,
+    0.07739744806507316,
+    0.07134577191282442,
+    0.04529070986500413,
+    -0.03523231306667669,
+    0.0778259970779646,
+    0.0,
+    0.09207860008562874,
+    0.0024550401328392625,
+    -0.06009977372098568,
+    0.011392883808820042
+   ],
+   "shapley_lo": [
+    0.16228676421208857,
+    0.1563263020377736,
+    0.07178317269816775,
+    0.0,
+    0.04309725786127238,
+    0.040571586721766965,
+    0.002067231072332932,
+    0.0030236576417482066,
+    0.04297376736605138,
+    0.0,
+    0.052995630796402855,
+    0.0,
+    0.02467355699269732,
+    0.0
+   ],
+   "shapley_hi": [
+    0.23625476533790915,
+    0.2268551881947909,
+    0.14047305019158682,
+    0.06574857227049241,
+    0.11042729311543671,
+    0.10303285418860963,
+    0.07850298049950184,
+    0.07091813220306561,
+    0.10643031636803722,
+    0.026221935294905817,
+    0.12633543877616057,
+    0.033377039406311045,
+    0.09927027381439565,
+    0.04275350881504634
+   ],
+   "n_shapley_ci_excluding_uniform": 8,
+   "shapley_range_max_minus_min": 0.20221046638495038,
+   "share_degenerate_bootstrap": 0.0,
+   "fold_kendall_tau_mean": 0.8473041487122769,
+   "fold_kendall_tau_sd": 0.0686009608349788,
+   "share_folds_degenerate": 0.0,
+   "interactions": [],
+   "n_interactions_excluding_zero": 0
+  },
+  "2add": {
+   "lambda": 0.01,
+   "gain": 9.679637696299176,
+   "degenerate": false,
+   "orientation_flipped": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    true,
+    false,
+    false,
+    false,
+    false,
+    true,
+    false
+   ],
+   "orientation_bootstrap_agreement": [
+    1.0,
+    1.0,
+    1.0,
+    0.987,
+    1.0,
+    1.0,
+    1.0,
+    0.7,
+    1.0,
+    0.783,
+    1.0,
+    0.967,
+    1.0,
+    0.923
+   ],
+   "shapley": [
+    0.1861888271804018,
+    0.1814147331214318,
+    0.07511244061793892,
+    0.011225685671150025,
+    0.04722211889964898,
+    0.09634533534737326,
+    0.05094184391761954,
+    0.10388743620996851,
+    0.07041686759834846,
+    0.016994251962337732,
+    0.05572603031716417,
+    0.015751225536262268,
+    0.07210625301669044,
+    0.016666950603664098
+   ],
+   "signed_shapley": [
+    0.1861888271804018,
+    0.1814147331214318,
+    0.07511244061793892,
+    0.011225685671150025,
+    0.04722211889964898,
+    0.09634533534737326,
+    0.05094184391761954,
+    -0.10388743620996851,
+    0.07041686759834846,
+    0.016994251962337732,
+    0.05572603031716417,
+    0.015751225536262268,
+    -0.07210625301669044,
+    0.016666950603664098
+   ],
+   "shapley_lo": [
+    0.1195253164326662,
+    0.12150299731002182,
+    0.02713806688081503,
+    0.0,
+    0.0039813461661876,
+    0.04829880469537296,
+    0.006978043710871299,
+    0.05247618167034323,
+    0.01947542694586065,
+    0.0,
+    0.010664145213534792,
+    0.0,
+    0.018827080446795305,
+    0.0
+   ],
+   "shapley_hi": [
+    0.2529858153934565,
+    0.24348060535344362,
+    0.12508004032937212,
+    0.06301818106663497,
+    0.10511680184607616,
+    0.13764369815266225,
+    0.1048022031911151,
+    0.14941638507276164,
+    0.11573569584102758,
+    0.04708000929702627,
+    0.1150381464094328,
+    0.030341358970024247,
+    0.11338794847300544,
+    0.06511030452024774
+   ],
+   "n_shapley_ci_excluding_uniform": 6,
+   "shapley_range_max_minus_min": 0.17496314150925177,
+   "share_degenerate_bootstrap": 0.0,
+   "fold_kendall_tau_mean": 0.7688390095809365,
+   "fold_kendall_tau_sd": 0.10148948422074991,
+   "share_folds_degenerate": 0.0,
+   "interactions": [
+    {
+     "i": "Polyuria",
+     "j": "Polydipsia",
+     "I": -0.022965054140827234,
+     "lo": -0.06310225704737703,
+     "hi": 0.01602408789470303,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polyuria",
+     "j": "sudden weight loss",
+     "I": 0.0,
+     "lo": -0.022142597345622312,
+     "hi": 0.009933673991077774,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polyuria",
+     "j": "weakness",
+     "I": 0.0,
+     "lo": -0.004476546041442193,
+     "hi": 0.025726375580679674,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polyuria",
+     "j": "Polyphagia",
+     "I": -0.002728102904432724,
+     "lo": -0.04160705805467112,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polyuria",
+     "j": "Genital thrush",
+     "I": -0.006416090308754718,
+     "lo": -0.042451583014861294,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polyuria",
+     "j": "visual blurring",
+     "I": -0.03309849664304182,
+     "lo": -0.06721926002341327,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polyuria",
+     "j": "Itching",
+     "I": 0.0,
+     "lo": -0.016218145671522705,
+     "hi": 0.02057983645020566,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polyuria",
+     "j": "Irritability",
+     "I": -0.026677613858361284,
+     "lo": -0.06094017125293759,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polyuria",
+     "j": "delayed healing",
+     "I": 0.0,
+     "lo": -0.025479484972184812,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polyuria",
+     "j": "partial paresis",
+     "I": -0.008206860940949575,
+     "lo": -0.05374897950763138,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polyuria",
+     "j": "muscle stiffness",
+     "I": 0.0,
+     "lo": -0.002176173387419467,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polyuria",
+     "j": "Alopecia",
+     "I": 0.02251027229975374,
+     "lo": 0.0,
+     "hi": 0.04217696303771356,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polyuria",
+     "j": "Obesity",
+     "I": -0.033333901207328195,
+     "lo": -0.07891635694387127,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polydipsia",
+     "j": "sudden weight loss",
+     "I": -0.019895522382488453,
+     "lo": -0.049385363512561925,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polydipsia",
+     "j": "weakness",
+     "I": 0.0,
+     "lo": -0.010464706910035001,
+     "hi": 0.01691611927566027,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polydipsia",
+     "j": "Polyphagia",
+     "I": 0.0,
+     "lo": -0.030728985245704638,
+     "hi": 0.004058198546269857,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polydipsia",
+     "j": "Genital thrush",
+     "I": -0.013062309714631203,
+     "lo": -0.04782739749345423,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polydipsia",
+     "j": "visual blurring",
+     "I": -0.008182502651905748,
+     "lo": -0.03927001868597562,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polydipsia",
+     "j": "Itching",
+     "I": 0.0,
+     "lo": -0.03387769742070595,
+     "hi": 0.0040679118106660755,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polydipsia",
+     "j": "Irritability",
+     "I": -0.003884179595324607,
+     "lo": -0.040059305850500215,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polydipsia",
+     "j": "delayed healing",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0221712265667668,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polydipsia",
+     "j": "partial paresis",
+     "I": -0.03463029828330173,
+     "lo": -0.06668050753385354,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polydipsia",
+     "j": "muscle stiffness",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polydipsia",
+     "j": "Alopecia",
+     "I": -0.0090691708566253,
+     "lo": -0.04512980335134034,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polydipsia",
+     "j": "Obesity",
+     "I": 0.0,
+     "lo": -0.016304279021711374,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "sudden weight loss",
+     "j": "weakness",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.014157554814199754,
+     "excludes_zero": false
+    },
+    {
+     "i": "sudden weight loss",
+     "j": "Polyphagia",
+     "I": 0.0006631174967904361,
+     "lo": 0.0,
+     "hi": 0.028880739802324914,
+     "excludes_zero": false
+    },
+    {
+     "i": "sudden weight loss",
+     "j": "Genital thrush",
+     "I": -0.025133911829470827,
+     "lo": -0.055824987380515806,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "sudden weight loss",
+     "j": "visual blurring",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "sudden weight loss",
+     "j": "Itching",
+     "I": -0.018309614762689715,
+     "lo": -0.04833839859039746,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "sudden weight loss",
+     "j": "Irritability",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "sudden weight loss",
+     "j": "delayed healing",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "sudden weight loss",
+     "j": "partial paresis",
+     "I": 0.0,
+     "lo": -0.0019697822596715328,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "sudden weight loss",
+     "j": "muscle stiffness",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "sudden weight loss",
+     "j": "Alopecia",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.010124634050442578,
+     "excludes_zero": false
+    },
+    {
+     "i": "sudden weight loss",
+     "j": "Obesity",
+     "I": 0.0,
+     "lo": -0.007503820262436146,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "weakness",
+     "j": "Polyphagia",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.02294580312249689,
+     "excludes_zero": false
+    },
+    {
+     "i": "weakness",
+     "j": "Genital thrush",
+     "I": -0.0016834749996101884,
+     "lo": -0.03770050250825371,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "weakness",
+     "j": "visual blurring",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "weakness",
+     "j": "Itching",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.013763063979247982,
+     "excludes_zero": false
+    },
+    {
+     "i": "weakness",
+     "j": "Irritability",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "weakness",
+     "j": "delayed healing",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "weakness",
+     "j": "partial paresis",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "weakness",
+     "j": "muscle stiffness",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "weakness",
+     "j": "Alopecia",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0035757979742254992,
+     "excludes_zero": false
+    },
+    {
+     "i": "weakness",
+     "j": "Obesity",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polyphagia",
+     "j": "Genital thrush",
+     "I": 0.0,
+     "lo": -0.006917632159360063,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polyphagia",
+     "j": "visual blurring",
+     "I": -0.015367757350434951,
+     "lo": -0.042935553203107414,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polyphagia",
+     "j": "Itching",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.017036083203542784,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polyphagia",
+     "j": "Irritability",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.007985619625842962,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polyphagia",
+     "j": "delayed healing",
+     "I": 0.0,
+     "lo": -0.009543555768579272,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polyphagia",
+     "j": "partial paresis",
+     "I": 0.0,
+     "lo": -0.006460107147989359,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polyphagia",
+     "j": "muscle stiffness",
+     "I": 0.0,
+     "lo": -0.001250577589060407,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polyphagia",
+     "j": "Alopecia",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.01900839936452858,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polyphagia",
+     "j": "Obesity",
+     "I": 0.0,
+     "lo": -0.0020450737527604344,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Genital thrush",
+     "j": "visual blurring",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Genital thrush",
+     "j": "Itching",
+     "I": -0.030029401206252596,
+     "lo": -0.060513635488139886,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Genital thrush",
+     "j": "Irritability",
+     "I": 0.004353641930463161,
+     "lo": 0.0,
+     "hi": 0.026585397422638504,
+     "excludes_zero": false
+    },
+    {
+     "i": "Genital thrush",
+     "j": "delayed healing",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Genital thrush",
+     "j": "partial paresis",
+     "I": 0.0,
+     "lo": -0.0188602428950948,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Genital thrush",
+     "j": "muscle stiffness",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Genital thrush",
+     "j": "Alopecia",
+     "I": 0.0,
+     "lo": -0.0036785337970295356,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Genital thrush",
+     "j": "Obesity",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "visual blurring",
+     "j": "Itching",
+     "I": 0.013732480117332016,
+     "lo": 0.0,
+     "hi": 0.04571931244374183,
+     "excludes_zero": false
+    },
+    {
+     "i": "visual blurring",
+     "j": "Irritability",
+     "I": 0.0,
+     "lo": -0.018184135544190246,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "visual blurring",
+     "j": "delayed healing",
+     "I": 0.0,
+     "lo": -0.0061864144080112085,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "visual blurring",
+     "j": "partial paresis",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.03209651523374002,
+     "excludes_zero": false
+    },
+    {
+     "i": "visual blurring",
+     "j": "muscle stiffness",
+     "I": -0.031502451072524536,
+     "lo": -0.05320566046605763,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "visual blurring",
+     "j": "Alopecia",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.03020174364649235,
+     "excludes_zero": false
+    },
+    {
+     "i": "visual blurring",
+     "j": "Obesity",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Itching",
+     "j": "Irritability",
+     "I": 0.0,
+     "lo": -0.03253892583077269,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Itching",
+     "j": "delayed healing",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.013630920266406393,
+     "excludes_zero": false
+    },
+    {
+     "i": "Itching",
+     "j": "partial paresis",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.022174953453697674,
+     "excludes_zero": false
+    },
+    {
+     "i": "Itching",
+     "j": "muscle stiffness",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.009319342054584009,
+     "excludes_zero": false
+    },
+    {
+     "i": "Itching",
+     "j": "Alopecia",
+     "I": -0.03225999365166992,
+     "lo": -0.06849394820969275,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Itching",
+     "j": "Obesity",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Irritability",
+     "j": "delayed healing",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Irritability",
+     "j": "partial paresis",
+     "I": 0.0,
+     "lo": -0.02480687136842778,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Irritability",
+     "j": "muscle stiffness",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Irritability",
+     "j": "Alopecia",
+     "I": 0.0,
+     "lo": -0.020161466774126894,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Irritability",
+     "j": "Obesity",
+     "I": 0.0,
+     "lo": -0.007593309718180179,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "delayed healing",
+     "j": "partial paresis",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "delayed healing",
+     "j": "muscle stiffness",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "delayed healing",
+     "j": "Alopecia",
+     "I": 0.033988503924675464,
+     "lo": 0.0,
+     "hi": 0.06181458933080863,
+     "excludes_zero": false
+    },
+    {
+     "i": "delayed healing",
+     "j": "Obesity",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "partial paresis",
+     "j": "muscle stiffness",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "partial paresis",
+     "j": "Alopecia",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.010440826163068047,
+     "excludes_zero": false
+    },
+    {
+     "i": "partial paresis",
+     "j": "Obesity",
+     "I": 0.0,
+     "lo": -0.00393613247189243,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "muscle stiffness",
+     "j": "Alopecia",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "muscle stiffness",
+     "j": "Obesity",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Alopecia",
+     "j": "Obesity",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    }
+   ],
+   "n_interactions_excluding_zero": 0
+  }
+ },
+ "diabetes|B": {
+  "indicators": [
+   "Polyuria",
+   "Polydipsia",
+   "sudden weight loss",
+   "weakness",
+   "Polyphagia",
+   "Genital thrush",
+   "visual blurring",
+   "Itching",
+   "Irritability",
+   "delayed healing",
+   "partial paresis",
+   "muscle stiffness",
+   "Alopecia",
+   "Obesity"
+  ],
+  "n": 251,
+  "add": {
+   "lambda": 0.01,
+   "gain": 8.831274447893845,
+   "degenerate": false,
+   "orientation_flipped": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    true,
+    false,
+    false,
+    false,
+    false,
+    true,
+    false
+   ],
+   "orientation_bootstrap_agreement": [
+    1.0,
+    1.0,
+    1.0,
+    0.987,
+    1.0,
+    1.0,
+    1.0,
+    0.7,
+    1.0,
+    0.783,
+    1.0,
+    0.967,
+    1.0,
+    0.923
+   ],
+   "shapley": [
+    0.21057803699389882,
+    0.2149865417993992,
+    0.07677065851764127,
+    0.009786433379196293,
+    0.06497727217493193,
+    0.10552892367517067,
+    0.04092935143210286,
+    0.07783226076754636,
+    0.09779253493394163,
+    0.0,
+    0.060753596089567895,
+    0.0,
+    0.02942719790850347,
+    0.010637192328099695
+   ],
+   "signed_shapley": [
+    0.21057803699389882,
+    0.2149865417993992,
+    0.07677065851764127,
+    0.009786433379196293,
+    0.06497727217493193,
+    0.10552892367517067,
+    0.04092935143210286,
+    -0.07783226076754636,
+    0.09779253493394163,
+    0.0,
+    0.060753596089567895,
+    0.0,
+    -0.02942719790850347,
+    0.010637192328099695
+   ],
+   "shapley_lo": [
+    0.14389356346912624,
+    0.1589899230768536,
+    0.029288340893038015,
+    0.0,
+    0.012562042477980389,
+    0.05660688923337933,
+    0.0,
+    0.021192918347714435,
+    0.04001575581647062,
+    0.0,
+    0.008190858241970843,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "shapley_hi": [
+    0.26898680303924516,
+    0.26510302842787986,
+    0.12853333444831014,
+    0.05567695615688259,
+    0.11652558859375212,
+    0.15120577912159783,
+    0.09216812454404658,
+    0.11818870395596741,
+    0.14485486433126532,
+    0.02039338127279056,
+    0.11567835644352699,
+    0.029536730363954655,
+    0.07618179342385621,
+    0.06471350928467422
+   ],
+   "n_shapley_ci_excluding_uniform": 6,
+   "shapley_range_max_minus_min": 0.2149865417993992,
+   "share_degenerate_bootstrap": 0.0,
+   "fold_kendall_tau_mean": 0.8349622016086644,
+   "fold_kendall_tau_sd": 0.06758974607270817,
+   "share_folds_degenerate": 0.0,
+   "interactions": [],
+   "n_interactions_excluding_zero": 0
+  },
+  "2add": {
+   "lambda": 0.01,
+   "gain": 9.670138182215455,
+   "degenerate": false,
+   "orientation_flipped": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    true,
+    false,
+    false,
+    false,
+    false,
+    true,
+    false
+   ],
+   "orientation_bootstrap_agreement": [
+    1.0,
+    1.0,
+    1.0,
+    0.987,
+    1.0,
+    1.0,
+    1.0,
+    0.7,
+    1.0,
+    0.783,
+    1.0,
+    0.967,
+    1.0,
+    0.923
+   ],
+   "shapley": [
+    0.19638115005309056,
+    0.19435431472022524,
+    0.0652834738500799,
+    0.009503709263087133,
+    0.05044383615636343,
+    0.10612134089114868,
+    0.04671064415410653,
+    0.10101777682587372,
+    0.09167941343721667,
+    0.012819734999134778,
+    0.04124471801712354,
+    0.019639573125208715,
+    0.04184839017153343,
+    0.022951924335807592
+   ],
+   "signed_shapley": [
+    0.19638115005309056,
+    0.19435431472022524,
+    0.0652834738500799,
+    0.009503709263087133,
+    0.05044383615636343,
+    0.10612134089114868,
+    0.04671064415410653,
+    -0.10101777682587372,
+    0.09167941343721667,
+    0.012819734999134778,
+    0.04124471801712354,
+    0.019639573125208715,
+    -0.04184839017153343,
+    0.022951924335807592
+   ],
+   "shapley_lo": [
+    0.1306679894335421,
+    0.13470816504928282,
+    0.01601645263092233,
+    0.0,
+    0.00540914486241232,
+    0.05748536217230239,
+    0.0019600941147644197,
+    0.03959936447758887,
+    0.03797612633744129,
+    0.0,
+    0.0007679779148334617,
+    0.0,
+    0.002748865282127683,
+    0.0
+   ],
+   "shapley_hi": [
+    0.2616039720488224,
+    0.25672530756785616,
+    0.11595036852650414,
+    0.057791216518538475,
+    0.10951810758711113,
+    0.14848315379295945,
+    0.10226104018714952,
+    0.1453352296972315,
+    0.14026132687806087,
+    0.03827057985266644,
+    0.10396898215401076,
+    0.03799839643698251,
+    0.08450422342117704,
+    0.07003189235675732
+   ],
+   "n_shapley_ci_excluding_uniform": 6,
+   "shapley_range_max_minus_min": 0.18687744079000343,
+   "share_degenerate_bootstrap": 0.0,
+   "fold_kendall_tau_mean": 0.7550985796331536,
+   "fold_kendall_tau_sd": 0.10697930273086777,
+   "share_folds_degenerate": 0.0,
+   "interactions": [
+    {
+     "i": "Polyuria",
+     "j": "Polydipsia",
+     "I": -0.03826335168847536,
+     "lo": -0.07518437555861882,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polyuria",
+     "j": "sudden weight loss",
+     "I": 0.0,
+     "lo": -0.01926823664052466,
+     "hi": 0.001773755632465721,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polyuria",
+     "j": "weakness",
+     "I": 0.0,
+     "lo": -0.0056001536374950265,
+     "hi": 0.020782799316746876,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polyuria",
+     "j": "Polyphagia",
+     "I": -0.013195014926502538,
+     "lo": -0.050441444847960606,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polyuria",
+     "j": "Genital thrush",
+     "I": -0.01101281834564398,
+     "lo": -0.04808367071416884,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polyuria",
+     "j": "visual blurring",
+     "I": -0.03125449101951584,
+     "lo": -0.06199948976715841,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polyuria",
+     "j": "Itching",
+     "I": 0.0,
+     "lo": -0.020460316237244945,
+     "hi": 0.022459908747495382,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polyuria",
+     "j": "Irritability",
+     "I": -0.03686908280974911,
+     "lo": -0.07693373067261139,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polyuria",
+     "j": "delayed healing",
+     "I": 0.0,
+     "lo": -0.022722640829511098,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polyuria",
+     "j": "partial paresis",
+     "I": 0.0,
+     "lo": -0.04410322538242572,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polyuria",
+     "j": "muscle stiffness",
+     "I": 0.0,
+     "lo": -0.016950013638302428,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polyuria",
+     "j": "Alopecia",
+     "I": 0.009094514150239487,
+     "lo": 0.0,
+     "hi": 0.032280777054049956,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polyuria",
+     "j": "Obesity",
+     "I": -0.045903848671615184,
+     "lo": -0.07884741423243284,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polydipsia",
+     "j": "sudden weight loss",
+     "I": -0.022267172608680958,
+     "lo": -0.05392396704324197,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polydipsia",
+     "j": "weakness",
+     "I": 0.0,
+     "lo": -0.010150884000924247,
+     "hi": 0.011342430126131939,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polydipsia",
+     "j": "Polyphagia",
+     "I": -0.003098938703992823,
+     "lo": -0.03873068512321,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polydipsia",
+     "j": "Genital thrush",
+     "I": -0.02288730408339488,
+     "lo": -0.05341096369883019,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polydipsia",
+     "j": "visual blurring",
+     "I": -0.00788024182276659,
+     "lo": -0.03902034252440132,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polydipsia",
+     "j": "Itching",
+     "I": 0.0,
+     "lo": -0.034787857640137615,
+     "hi": 0.004977963718605894,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polydipsia",
+     "j": "Irritability",
+     "I": -0.010124328638078385,
+     "lo": -0.04938557541282285,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polydipsia",
+     "j": "delayed healing",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.01456134657733467,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polydipsia",
+     "j": "partial paresis",
+     "I": -0.03588863469722763,
+     "lo": -0.07067765699349994,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polydipsia",
+     "j": "muscle stiffness",
+     "I": 0.0,
+     "lo": -0.012917109428860117,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polydipsia",
+     "j": "Alopecia",
+     "I": 0.0,
+     "lo": -0.03343052134543036,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polydipsia",
+     "j": "Obesity",
+     "I": 0.0,
+     "lo": -0.016739479567799958,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "sudden weight loss",
+     "j": "weakness",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0075917029093602985,
+     "excludes_zero": false
+    },
+    {
+     "i": "sudden weight loss",
+     "j": "Polyphagia",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.014433072512543247,
+     "excludes_zero": false
+    },
+    {
+     "i": "sudden weight loss",
+     "j": "Genital thrush",
+     "I": -0.01643320430756669,
+     "lo": -0.05040800901988772,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "sudden weight loss",
+     "j": "visual blurring",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "sudden weight loss",
+     "j": "Itching",
+     "I": -0.014825432388069467,
+     "lo": -0.04557399071050038,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "sudden weight loss",
+     "j": "Irritability",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "sudden weight loss",
+     "j": "delayed healing",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "sudden weight loss",
+     "j": "partial paresis",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "sudden weight loss",
+     "j": "muscle stiffness",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "sudden weight loss",
+     "j": "Alopecia",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "sudden weight loss",
+     "j": "Obesity",
+     "I": 0.0,
+     "lo": -0.0024873738641266333,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "weakness",
+     "j": "Polyphagia",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.022737106197760946,
+     "excludes_zero": false
+    },
+    {
+     "i": "weakness",
+     "j": "Genital thrush",
+     "I": 0.0,
+     "lo": -0.026989319698886776,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "weakness",
+     "j": "visual blurring",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "weakness",
+     "j": "Itching",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.012713918391185635,
+     "excludes_zero": false
+    },
+    {
+     "i": "weakness",
+     "j": "Irritability",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "weakness",
+     "j": "delayed healing",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "weakness",
+     "j": "partial paresis",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "weakness",
+     "j": "muscle stiffness",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "weakness",
+     "j": "Alopecia",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "weakness",
+     "j": "Obesity",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polyphagia",
+     "j": "Genital thrush",
+     "I": 0.0,
+     "lo": -0.012984631972854504,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polyphagia",
+     "j": "visual blurring",
+     "I": 0.0,
+     "lo": -0.028589977249631842,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polyphagia",
+     "j": "Itching",
+     "I": 0.0,
+     "lo": -0.008838992677803383,
+     "hi": 0.002737050191419955,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polyphagia",
+     "j": "Irritability",
+     "I": 0.0,
+     "lo": -0.0036602736415486947,
+     "hi": 0.005459929659251982,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polyphagia",
+     "j": "delayed healing",
+     "I": 0.0,
+     "lo": -0.0008520863422849489,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polyphagia",
+     "j": "partial paresis",
+     "I": 0.0,
+     "lo": -0.006302786557871981,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polyphagia",
+     "j": "muscle stiffness",
+     "I": 0.0,
+     "lo": -0.0018749516990456557,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polyphagia",
+     "j": "Alopecia",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0032161102151479896,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polyphagia",
+     "j": "Obesity",
+     "I": 0.0,
+     "lo": -0.00013352334735029813,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Genital thrush",
+     "j": "visual blurring",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Genital thrush",
+     "j": "Itching",
+     "I": -0.01805746209194901,
+     "lo": -0.04889880202606931,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Genital thrush",
+     "j": "Irritability",
+     "I": 0.010061888869802471,
+     "lo": 0.0,
+     "hi": 0.035031426151745246,
+     "excludes_zero": false
+    },
+    {
+     "i": "Genital thrush",
+     "j": "delayed healing",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Genital thrush",
+     "j": "partial paresis",
+     "I": 0.0,
+     "lo": -0.023021670280544262,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Genital thrush",
+     "j": "muscle stiffness",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Genital thrush",
+     "j": "Alopecia",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.00014185018009694737,
+     "excludes_zero": false
+    },
+    {
+     "i": "Genital thrush",
+     "j": "Obesity",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "visual blurring",
+     "j": "Itching",
+     "I": 0.011185867359316645,
+     "lo": 0.0,
+     "hi": 0.03669245941980845,
+     "excludes_zero": false
+    },
+    {
+     "i": "visual blurring",
+     "j": "Irritability",
+     "I": 0.0,
+     "lo": -0.016752425324149965,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "visual blurring",
+     "j": "delayed healing",
+     "I": 0.0,
+     "lo": -0.008441716104316897,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "visual blurring",
+     "j": "partial paresis",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.02936512924336616,
+     "excludes_zero": false
+    },
+    {
+     "i": "visual blurring",
+     "j": "muscle stiffness",
+     "I": -0.03927914625041743,
+     "lo": -0.058956050524310674,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "visual blurring",
+     "j": "Alopecia",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.009605927263230703,
+     "excludes_zero": false
+    },
+    {
+     "i": "visual blurring",
+     "j": "Obesity",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Itching",
+     "j": "Irritability",
+     "I": -0.004636476763569111,
+     "lo": -0.039743534676815975,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Itching",
+     "j": "delayed healing",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.025801537770605416,
+     "excludes_zero": false
+    },
+    {
+     "i": "Itching",
+     "j": "partial paresis",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.021360198434016726,
+     "excludes_zero": false
+    },
+    {
+     "i": "Itching",
+     "j": "muscle stiffness",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.007370650659801508,
+     "excludes_zero": false
+    },
+    {
+     "i": "Itching",
+     "j": "Alopecia",
+     "I": -0.030933968709174482,
+     "lo": -0.05951968071026997,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Itching",
+     "j": "Obesity",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Irritability",
+     "j": "delayed healing",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Irritability",
+     "j": "partial paresis",
+     "I": 0.0,
+     "lo": -0.01734534701672713,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Irritability",
+     "j": "muscle stiffness",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Irritability",
+     "j": "Alopecia",
+     "I": 0.0,
+     "lo": -0.009893704819595254,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Irritability",
+     "j": "Obesity",
+     "I": 0.0,
+     "lo": -0.012028326703373839,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "delayed healing",
+     "j": "partial paresis",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "delayed healing",
+     "j": "muscle stiffness",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "delayed healing",
+     "j": "Alopecia",
+     "I": 0.025639469998269555,
+     "lo": 0.0,
+     "hi": 0.04660246282117238,
+     "excludes_zero": false
+    },
+    {
+     "i": "delayed healing",
+     "j": "Obesity",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "partial paresis",
+     "j": "muscle stiffness",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "partial paresis",
+     "j": "Alopecia",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "partial paresis",
+     "j": "Obesity",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "muscle stiffness",
+     "j": "Alopecia",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "muscle stiffness",
+     "j": "Obesity",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Alopecia",
+     "j": "Obesity",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    }
+   ],
+   "n_interactions_excluding_zero": 0
+  }
+ },
+ "diabetes_raw|A": {
+  "indicators": [
+   "Polyuria",
+   "Polydipsia",
+   "sudden weight loss",
+   "weakness",
+   "Polyphagia",
+   "Genital thrush",
+   "visual blurring",
+   "Itching",
+   "Irritability",
+   "delayed healing",
+   "partial paresis",
+   "muscle stiffness",
+   "Alopecia",
+   "Obesity"
+  ],
+  "n": 520,
+  "add": {
+   "lambda": 0.001,
+   "gain": 13.846850511219042,
+   "degenerate": false,
+   "orientation_flipped": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    true,
+    false,
+    false,
+    false,
+    false,
+    true,
+    false
+   ],
+   "orientation_bootstrap_agreement": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.603,
+    1.0,
+    0.86,
+    1.0,
+    0.997,
+    1.0,
+    0.947
+   ],
+   "shapley": [
+    0.18398386097016836,
+    0.20279262838524362,
+    0.06246760193916276,
+    0.03186721123880074,
+    0.040948840549113304,
+    0.07859530446305914,
+    0.04725938574128784,
+    0.12605105191986526,
+    0.08160084854394548,
+    0.0,
+    0.0744877676682522,
+    0.0,
+    0.06994549858110123,
+    0.0
+   ],
+   "signed_shapley": [
+    0.18398386097016836,
+    0.20279262838524362,
+    0.06246760193916276,
+    0.03186721123880074,
+    0.040948840549113304,
+    0.07859530446305914,
+    0.04725938574128784,
+    -0.12605105191986526,
+    0.08160084854394548,
+    0.0,
+    0.0744877676682522,
+    0.0,
+    -0.06994549858110123,
+    0.0
+   ],
+   "shapley_lo": [
+    0.1435621054402839,
+    0.1468614933607641,
+    0.018903655309523617,
+    0.0,
+    0.0,
+    0.03626743311863098,
+    0.0021913869375233107,
+    0.06846737790921607,
+    0.037276377521443776,
+    0.0,
+    0.029693934065736033,
+    0.0,
+    0.024527760425458567,
+    0.0
+   ],
+   "shapley_hi": [
+    0.24212566005719077,
+    0.2555599178617961,
+    0.09982316824675722,
+    0.07156946677493893,
+    0.08815443669247035,
+    0.12458816434271555,
+    0.09021232678740719,
+    0.17364409484963916,
+    0.12585002817385632,
+    0.006254512102968747,
+    0.12321197356134804,
+    0.0,
+    0.1168818078430877,
+    0.022132645075822487
+   ],
+   "n_shapley_ci_excluding_uniform": 5,
+   "shapley_range_max_minus_min": 0.20279262838524362,
+   "share_degenerate_bootstrap": 0.0,
+   "fold_kendall_tau_mean": 0.8796106052088193,
+   "fold_kendall_tau_sd": 0.051512881471134,
+   "share_folds_degenerate": 0.0,
+   "interactions": [],
+   "n_interactions_excluding_zero": 0
+  },
+  "2add": {
+   "lambda": 0.0001,
+   "gain": 64.66697108419312,
+   "degenerate": false,
+   "orientation_flipped": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    true,
+    false,
+    false,
+    false,
+    false,
+    true,
+    false
+   ],
+   "orientation_bootstrap_agreement": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.603,
+    1.0,
+    0.86,
+    1.0,
+    0.997,
+    1.0,
+    0.947
+   ],
+   "shapley": [
+    0.12180490156502546,
+    0.16688632658019312,
+    0.04644632933182533,
+    0.02557148299570282,
+    0.05671379241381862,
+    0.10736908749385565,
+    0.044676488414221144,
+    0.1305738877802865,
+    0.07113220745579571,
+    0.06365190414250499,
+    0.03044219586323098,
+    0.03547990954547441,
+    0.05771910157780818,
+    0.041532384840257085
+   ],
+   "signed_shapley": [
+    0.12180490156502546,
+    0.16688632658019312,
+    0.04644632933182533,
+    0.02557148299570282,
+    0.05671379241381862,
+    0.10736908749385565,
+    0.044676488414221144,
+    -0.1305738877802865,
+    0.07113220745579571,
+    0.06365190414250499,
+    0.03044219586323098,
+    0.03547990954547441,
+    -0.05771910157780818,
+    0.041532384840257085
+   ],
+   "shapley_lo": [
+    0.09676018493974171,
+    0.104721885629637,
+    0.026794402732576442,
+    0.007699689769153192,
+    0.03345600426087291,
+    0.06737821810365198,
+    0.03104904312127685,
+    0.0973852382725116,
+    0.037487855264622734,
+    0.02790169955740091,
+    0.02207297051707609,
+    0.0019399775715810842,
+    0.04876230855456185,
+    0.0012125647768025695
+   ],
+   "shapley_hi": [
+    0.1605122859716821,
+    0.19057575506579233,
+    0.07589244311216474,
+    0.055807324655686864,
+    0.08207232612968691,
+    0.14087333008362846,
+    0.07738150646408111,
+    0.1526057985404137,
+    0.09358563548208872,
+    0.08631979958408413,
+    0.0519795744548303,
+    0.05272220853124623,
+    0.10268684992396128,
+    0.0737069038744275
+   ],
+   "n_shapley_ci_excluding_uniform": 6,
+   "shapley_range_max_minus_min": 0.1413148435844903,
+   "share_degenerate_bootstrap": 0.0,
+   "fold_kendall_tau_mean": 0.8100018557655523,
+   "fold_kendall_tau_sd": 0.0779265130931309,
+   "share_folds_degenerate": 0.0,
+   "interactions": [
+    {
+     "i": "Polyuria",
+     "j": "Polydipsia",
+     "I": 0.0686573300170505,
+     "lo": 0.013648870511110533,
+     "hi": 0.10109426924334447,
+     "excludes_zero": true
+    },
+    {
+     "i": "Polyuria",
+     "j": "sudden weight loss",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.04477692812052782,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polyuria",
+     "j": "weakness",
+     "I": 0.017744273773144383,
+     "lo": 0.0,
+     "hi": 0.06484496047093428,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polyuria",
+     "j": "Polyphagia",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.007741902671750281,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polyuria",
+     "j": "Genital thrush",
+     "I": 0.013697485193747241,
+     "lo": 0.0,
+     "hi": 0.06775281695807057,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polyuria",
+     "j": "visual blurring",
+     "I": -0.023350920887782792,
+     "lo": -0.040612828478126146,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polyuria",
+     "j": "Itching",
+     "I": 0.05567336176986988,
+     "lo": 0.021165266083133166,
+     "hi": 0.07640766123504317,
+     "excludes_zero": true
+    },
+    {
+     "i": "Polyuria",
+     "j": "Irritability",
+     "I": 0.0,
+     "lo": -0.00030248959912352046,
+     "hi": 0.038145151116363726,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polyuria",
+     "j": "delayed healing",
+     "I": 0.0,
+     "lo": -0.018784951632247575,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polyuria",
+     "j": "partial paresis",
+     "I": 0.0,
+     "lo": -0.009734393988974584,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polyuria",
+     "j": "muscle stiffness",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polyuria",
+     "j": "Alopecia",
+     "I": 0.011302682844972677,
+     "lo": 0.0,
+     "hi": 0.04683061764624468,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polyuria",
+     "j": "Obesity",
+     "I": 0.0,
+     "lo": -0.03055581359686806,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polydipsia",
+     "j": "sudden weight loss",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.008277120574988629,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polydipsia",
+     "j": "weakness",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.015800801069628185,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polydipsia",
+     "j": "Polyphagia",
+     "I": 0.004057149156609283,
+     "lo": 0.0,
+     "hi": 0.03780938863114157,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polydipsia",
+     "j": "Genital thrush",
+     "I": 0.03168871274846724,
+     "lo": 0.0049425361463045995,
+     "hi": 0.0635830332263253,
+     "excludes_zero": true
+    },
+    {
+     "i": "Polydipsia",
+     "j": "visual blurring",
+     "I": 0.0,
+     "lo": -0.01391995488206927,
+     "hi": 0.014524653876819171,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polydipsia",
+     "j": "Itching",
+     "I": 0.07029621203952258,
+     "lo": 0.012461077346852084,
+     "hi": 0.08400196737558496,
+     "excludes_zero": true
+    },
+    {
+     "i": "Polydipsia",
+     "j": "Irritability",
+     "I": 0.0076867903793985184,
+     "lo": 0.0,
+     "hi": 0.029748795905159803,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polydipsia",
+     "j": "delayed healing",
+     "I": 0.054896634479611454,
+     "lo": 0.0,
+     "hi": 0.09067433112643739,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polydipsia",
+     "j": "partial paresis",
+     "I": -9.296240519487274e-06,
+     "lo": -0.012026554134318112,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polydipsia",
+     "j": "muscle stiffness",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polydipsia",
+     "j": "Alopecia",
+     "I": -0.021335594912672985,
+     "lo": -0.05010592289043554,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polydipsia",
+     "j": "Obesity",
+     "I": 0.07514493318653415,
+     "lo": 0.0,
+     "hi": 0.1296847668850368,
+     "excludes_zero": false
+    },
+    {
+     "i": "sudden weight loss",
+     "j": "weakness",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.008901411502151357,
+     "excludes_zero": false
+    },
+    {
+     "i": "sudden weight loss",
+     "j": "Polyphagia",
+     "I": 0.05975066050591007,
+     "lo": 0.020623046422413194,
+     "hi": 0.0729242629628641,
+     "excludes_zero": true
+    },
+    {
+     "i": "sudden weight loss",
+     "j": "Genital thrush",
+     "I": 0.0,
+     "lo": -0.0012391566703059149,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "sudden weight loss",
+     "j": "visual blurring",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.026173691191641094,
+     "excludes_zero": false
+    },
+    {
+     "i": "sudden weight loss",
+     "j": "Itching",
+     "I": 0.0,
+     "lo": -0.005146022934621137,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "sudden weight loss",
+     "j": "Irritability",
+     "I": 0.0331419981577406,
+     "lo": 0.007242308313277205,
+     "hi": 0.06617805047447047,
+     "excludes_zero": true
+    },
+    {
+     "i": "sudden weight loss",
+     "j": "delayed healing",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.006983383101317046,
+     "excludes_zero": false
+    },
+    {
+     "i": "sudden weight loss",
+     "j": "partial paresis",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.01926489177194337,
+     "excludes_zero": false
+    },
+    {
+     "i": "sudden weight loss",
+     "j": "muscle stiffness",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.00754181310191868,
+     "excludes_zero": false
+    },
+    {
+     "i": "sudden weight loss",
+     "j": "Alopecia",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.014241383960537203,
+     "excludes_zero": false
+    },
+    {
+     "i": "sudden weight loss",
+     "j": "Obesity",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.00657158561152117,
+     "excludes_zero": false
+    },
+    {
+     "i": "weakness",
+     "j": "Polyphagia",
+     "I": 0.013213878804107286,
+     "lo": 0.0,
+     "hi": 0.06015946798822571,
+     "excludes_zero": false
+    },
+    {
+     "i": "weakness",
+     "j": "Genital thrush",
+     "I": 0.0,
+     "lo": -0.011771030000156679,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "weakness",
+     "j": "visual blurring",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "weakness",
+     "j": "Itching",
+     "I": 0.02018481341415397,
+     "lo": 0.0,
+     "hi": 0.034707579902343806,
+     "excludes_zero": false
+    },
+    {
+     "i": "weakness",
+     "j": "Irritability",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "weakness",
+     "j": "delayed healing",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.014085433053061385,
+     "excludes_zero": false
+    },
+    {
+     "i": "weakness",
+     "j": "partial paresis",
+     "I": 0.0,
+     "lo": -0.0032729161580217574,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "weakness",
+     "j": "muscle stiffness",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "weakness",
+     "j": "Alopecia",
+     "I": 0.0,
+     "lo": -0.01832115217124091,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "weakness",
+     "j": "Obesity",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.01378585526104124,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polyphagia",
+     "j": "Genital thrush",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polyphagia",
+     "j": "visual blurring",
+     "I": 0.0,
+     "lo": -0.010189753442590172,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polyphagia",
+     "j": "Itching",
+     "I": 0.0,
+     "lo": -0.026133842845022275,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polyphagia",
+     "j": "Irritability",
+     "I": 0.021370231500598157,
+     "lo": 0.0,
+     "hi": 0.043183024242233414,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polyphagia",
+     "j": "delayed healing",
+     "I": 0.0,
+     "lo": -0.005774883229994979,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polyphagia",
+     "j": "partial paresis",
+     "I": 0.015035664860412445,
+     "lo": 0.0,
+     "hi": 0.03924581989304474,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polyphagia",
+     "j": "muscle stiffness",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polyphagia",
+     "j": "Alopecia",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.004295182174233561,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polyphagia",
+     "j": "Obesity",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Genital thrush",
+     "j": "visual blurring",
+     "I": 0.020162625315129468,
+     "lo": 0.0,
+     "hi": 0.04765828417661971,
+     "excludes_zero": false
+    },
+    {
+     "i": "Genital thrush",
+     "j": "Itching",
+     "I": -0.03302652822283204,
+     "lo": -0.05226695988841314,
+     "hi": -0.005786214754806521,
+     "excludes_zero": true
+    },
+    {
+     "i": "Genital thrush",
+     "j": "Irritability",
+     "I": 0.06263419964522034,
+     "lo": 0.015228107566304185,
+     "hi": 0.08835002052653652,
+     "excludes_zero": true
+    },
+    {
+     "i": "Genital thrush",
+     "j": "delayed healing",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Genital thrush",
+     "j": "partial paresis",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Genital thrush",
+     "j": "muscle stiffness",
+     "I": 0.05352862386231501,
+     "lo": 0.0,
+     "hi": 0.0859635436981387,
+     "excludes_zero": false
+    },
+    {
+     "i": "Genital thrush",
+     "j": "Alopecia",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0266860578760259,
+     "excludes_zero": false
+    },
+    {
+     "i": "Genital thrush",
+     "j": "Obesity",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0030148521640611914,
+     "excludes_zero": false
+    },
+    {
+     "i": "visual blurring",
+     "j": "Itching",
+     "I": 0.0,
+     "lo": -0.0003083480460186062,
+     "hi": 0.014333427978283849,
+     "excludes_zero": false
+    },
+    {
+     "i": "visual blurring",
+     "j": "Irritability",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "visual blurring",
+     "j": "delayed healing",
+     "I": 0.0,
+     "lo": -0.00868042101487803,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "visual blurring",
+     "j": "partial paresis",
+     "I": 0.045839430625530024,
+     "lo": 0.024664314226843547,
+     "hi": 0.06970612874021925,
+     "excludes_zero": true
+    },
+    {
+     "i": "visual blurring",
+     "j": "muscle stiffness",
+     "I": 0.0,
+     "lo": -0.021171341781493755,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "visual blurring",
+     "j": "Alopecia",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.014566802158455263,
+     "excludes_zero": false
+    },
+    {
+     "i": "visual blurring",
+     "j": "Obesity",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.03316511430929207,
+     "excludes_zero": false
+    },
+    {
+     "i": "Itching",
+     "j": "Irritability",
+     "I": 0.0,
+     "lo": -0.00801708516509057,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Itching",
+     "j": "delayed healing",
+     "I": 0.031827136013821186,
+     "lo": 0.0,
+     "hi": 0.06429279992152351,
+     "excludes_zero": false
+    },
+    {
+     "i": "Itching",
+     "j": "partial paresis",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.014075598711125204,
+     "excludes_zero": false
+    },
+    {
+     "i": "Itching",
+     "j": "muscle stiffness",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Itching",
+     "j": "Alopecia",
+     "I": -0.04221988760639332,
+     "lo": -0.09927189309968576,
+     "hi": -0.011528735903277373,
+     "excludes_zero": true
+    },
+    {
+     "i": "Itching",
+     "j": "Obesity",
+     "I": 0.007919836493980025,
+     "lo": 0.0,
+     "hi": 0.024697461183534965,
+     "excludes_zero": false
+    },
+    {
+     "i": "Irritability",
+     "j": "delayed healing",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Irritability",
+     "j": "partial paresis",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Irritability",
+     "j": "muscle stiffness",
+     "I": 0.01743119522863382,
+     "lo": 0.0,
+     "hi": 0.03976986965880104,
+     "excludes_zero": false
+    },
+    {
+     "i": "Irritability",
+     "j": "Alopecia",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Irritability",
+     "j": "Obesity",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "delayed healing",
+     "j": "partial paresis",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "delayed healing",
+     "j": "muscle stiffness",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "delayed healing",
+     "j": "Alopecia",
+     "I": 0.04058003779157736,
+     "lo": 0.0,
+     "hi": 0.07961018193311072,
+     "excludes_zero": false
+    },
+    {
+     "i": "delayed healing",
+     "j": "Obesity",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "partial paresis",
+     "j": "muscle stiffness",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "partial paresis",
+     "j": "Alopecia",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.016350796129759988,
+     "excludes_zero": false
+    },
+    {
+     "i": "partial paresis",
+     "j": "Obesity",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "muscle stiffness",
+     "j": "Alopecia",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "muscle stiffness",
+     "j": "Obesity",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.013339224749251553,
+     "excludes_zero": false
+    },
+    {
+     "i": "Alopecia",
+     "j": "Obesity",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    }
+   ],
+   "n_interactions_excluding_zero": 10
+  }
+ },
+ "diabetes_raw|B": {
+  "indicators": [
+   "Polyuria",
+   "Polydipsia",
+   "sudden weight loss",
+   "weakness",
+   "Polyphagia",
+   "Genital thrush",
+   "visual blurring",
+   "Itching",
+   "Irritability",
+   "delayed healing",
+   "partial paresis",
+   "muscle stiffness",
+   "Alopecia",
+   "Obesity"
+  ],
+  "n": 520,
+  "add": {
+   "lambda": 0.0001,
+   "gain": 19.6796316645952,
+   "degenerate": false,
+   "orientation_flipped": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    true,
+    false,
+    false,
+    false,
+    false,
+    true,
+    false
+   ],
+   "orientation_bootstrap_agreement": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.603,
+    1.0,
+    0.86,
+    1.0,
+    0.997,
+    1.0,
+    0.947
+   ],
+   "shapley": [
+    0.20873964182551447,
+    0.24091494251375495,
+    0.02500030813445245,
+    0.020383677550036693,
+    0.051806695600822114,
+    0.09648276110765844,
+    0.04489302302194087,
+    0.14134849292047627,
+    0.11075561247318025,
+    0.0,
+    0.05559391074760567,
+    0.0,
+    0.004080934104557919,
+    0.0
+   ],
+   "signed_shapley": [
+    0.20873964182551447,
+    0.24091494251375495,
+    0.02500030813445245,
+    0.020383677550036693,
+    0.051806695600822114,
+    0.09648276110765844,
+    0.04489302302194087,
+    -0.14134849292047627,
+    0.11075561247318025,
+    0.0,
+    0.05559391074760567,
+    0.0,
+    -0.004080934104557919,
+    0.0
+   ],
+   "shapley_lo": [
+    0.1658694745998714,
+    0.18062991678188708,
+    0.0,
+    0.0,
+    0.0,
+    0.06007948767416852,
+    0.0,
+    0.08834080116900608,
+    0.05549363699222608,
+    0.0,
+    0.014394727001250558,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "shapley_hi": [
+    0.26119659632947356,
+    0.2866859158962016,
+    0.06315679171897287,
+    0.06441231363008926,
+    0.09501722904053074,
+    0.14097456209499476,
+    0.08141478968388509,
+    0.183220142296341,
+    0.15109680233151265,
+    0.032513542856516545,
+    0.09699657377922902,
+    0.021869585595615755,
+    0.06081214368949869,
+    0.0362514091354663
+   ],
+   "n_shapley_ci_excluding_uniform": 9,
+   "shapley_range_max_minus_min": 0.24091494251375495,
+   "share_degenerate_bootstrap": 0.0,
+   "fold_kendall_tau_mean": 0.8758174919593582,
+   "fold_kendall_tau_sd": 0.05673083180207159,
+   "share_folds_degenerate": 0.0,
+   "interactions": [],
+   "n_interactions_excluding_zero": 0
+  },
+  "2add": {
+   "lambda": 0.0001,
+   "gain": 71.29924009278092,
+   "degenerate": false,
+   "orientation_flipped": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    true,
+    false,
+    false,
+    false,
+    false,
+    true,
+    false
+   ],
+   "orientation_bootstrap_agreement": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.603,
+    1.0,
+    0.86,
+    1.0,
+    0.997,
+    1.0,
+    0.947
+   ],
+   "shapley": [
+    0.12722032373820732,
+    0.17156521170017797,
+    0.035704070851514114,
+    0.029715559845446105,
+    0.037685961215421844,
+    0.10260500697280936,
+    0.05322291976572868,
+    0.15012337430612094,
+    0.06729632953375596,
+    0.061086421591634785,
+    0.02006176683814412,
+    0.042980462326903904,
+    0.052046024476821905,
+    0.04868656683731289
+   ],
+   "signed_shapley": [
+    0.12722032373820732,
+    0.17156521170017797,
+    0.035704070851514114,
+    0.029715559845446105,
+    0.037685961215421844,
+    0.10260500697280936,
+    0.05322291976572868,
+    -0.15012337430612094,
+    0.06729632953375596,
+    0.061086421591634785,
+    0.02006176683814412,
+    0.042980462326903904,
+    -0.052046024476821905,
+    0.04868656683731289
+   ],
+   "shapley_lo": [
+    0.0942934728438609,
+    0.1136049451483507,
+    0.017489230205500667,
+    0.008003682354896912,
+    0.026723130091993844,
+    0.0632858211542245,
+    0.025808328569974576,
+    0.12007397112259789,
+    0.04346209544298438,
+    0.02291711654785985,
+    0.010624552172882298,
+    0.004843694268358912,
+    0.029990420726016168,
+    0.01321450747061259
+   ],
+   "shapley_hi": [
+    0.15373005530024839,
+    0.19186670648398113,
+    0.06695005483479767,
+    0.05842509937666789,
+    0.07615035365978959,
+    0.13048754093402387,
+    0.07934973803251717,
+    0.18054414528029222,
+    0.09926608740627063,
+    0.08534199890343684,
+    0.04937617431236018,
+    0.05956686021174487,
+    0.08248476923872351,
+    0.06757058303083778
+   ],
+   "n_shapley_ci_excluding_uniform": 8,
+   "shapley_range_max_minus_min": 0.15150344486203385,
+   "share_degenerate_bootstrap": 0.0,
+   "fold_kendall_tau_mean": 0.7319203827362901,
+   "fold_kendall_tau_sd": 0.10851641050193354,
+   "share_folds_degenerate": 0.0,
+   "interactions": [
+    {
+     "i": "Polyuria",
+     "j": "Polydipsia",
+     "I": 0.05893035611906467,
+     "lo": -0.022480529132436294,
+     "hi": 0.0749288588572121,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polyuria",
+     "j": "sudden weight loss",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.04857161226958949,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polyuria",
+     "j": "weakness",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.03073963630074565,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polyuria",
+     "j": "Polyphagia",
+     "I": 0.0,
+     "lo": -0.03507197972136703,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polyuria",
+     "j": "Genital thrush",
+     "I": 0.011329284154113968,
+     "lo": -0.012489485739668762,
+     "hi": 0.05182211887200144,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polyuria",
+     "j": "visual blurring",
+     "I": -0.017909515558570267,
+     "lo": -0.0473528220710804,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polyuria",
+     "j": "Itching",
+     "I": 0.026258376891941607,
+     "lo": -0.01648583051963033,
+     "hi": 0.04537298995886338,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polyuria",
+     "j": "Irritability",
+     "I": 0.0,
+     "lo": -0.04384894782539646,
+     "hi": 0.01809528512835155,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polyuria",
+     "j": "delayed healing",
+     "I": 0.0,
+     "lo": -0.033241830494994594,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polyuria",
+     "j": "partial paresis",
+     "I": 0.0,
+     "lo": -0.011050830266156816,
+     "hi": 0.010495494023470794,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polyuria",
+     "j": "muscle stiffness",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polyuria",
+     "j": "Alopecia",
+     "I": 0.007236217183819299,
+     "lo": 0.0,
+     "hi": 0.03911417576766048,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polyuria",
+     "j": "Obesity",
+     "I": -0.025009765189420406,
+     "lo": -0.04886459955113099,
+     "hi": -0.007404868201583952,
+     "excludes_zero": true
+    },
+    {
+     "i": "Polydipsia",
+     "j": "sudden weight loss",
+     "I": 0.0,
+     "lo": -0.0003084569190529968,
+     "hi": 0.011149435361688314,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polydipsia",
+     "j": "weakness",
+     "I": 0.0,
+     "lo": -0.0042058841556476345,
+     "hi": 0.0033384236250648402,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polydipsia",
+     "j": "Polyphagia",
+     "I": 0.0,
+     "lo": -0.023179117259968803,
+     "hi": 0.024772946193525852,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polydipsia",
+     "j": "Genital thrush",
+     "I": 0.0171191563930017,
+     "lo": -0.012499320005130331,
+     "hi": 0.04756321312049395,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polydipsia",
+     "j": "visual blurring",
+     "I": 0.0,
+     "lo": -0.015304114705823301,
+     "hi": 0.00909395424234948,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polydipsia",
+     "j": "Itching",
+     "I": 0.0654373702263385,
+     "lo": 0.011375357386095993,
+     "hi": 0.08420241919678707,
+     "excludes_zero": true
+    },
+    {
+     "i": "Polydipsia",
+     "j": "Irritability",
+     "I": 0.020594303509807094,
+     "lo": -0.014775959849924448,
+     "hi": 0.02894790574458763,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polydipsia",
+     "j": "delayed healing",
+     "I": 0.01964319448879052,
+     "lo": 0.0,
+     "hi": 0.05504193921456681,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polydipsia",
+     "j": "partial paresis",
+     "I": -0.008559994104386761,
+     "lo": -0.059827085209846836,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polydipsia",
+     "j": "muscle stiffness",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polydipsia",
+     "j": "Alopecia",
+     "I": 0.0,
+     "lo": -0.02555207497147407,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polydipsia",
+     "j": "Obesity",
+     "I": 0.06727677161026852,
+     "lo": 0.0,
+     "hi": 0.10111628114278855,
+     "excludes_zero": false
+    },
+    {
+     "i": "sudden weight loss",
+     "j": "weakness",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.000272798402408932,
+     "excludes_zero": false
+    },
+    {
+     "i": "sudden weight loss",
+     "j": "Polyphagia",
+     "I": 0.03062328674097916,
+     "lo": 0.0,
+     "hi": 0.04749921999178063,
+     "excludes_zero": false
+    },
+    {
+     "i": "sudden weight loss",
+     "j": "Genital thrush",
+     "I": 0.0,
+     "lo": -0.0015270168620120355,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "sudden weight loss",
+     "j": "visual blurring",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.015862743084229684,
+     "excludes_zero": false
+    },
+    {
+     "i": "sudden weight loss",
+     "j": "Itching",
+     "I": 0.0,
+     "lo": -0.014893268972633097,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "sudden weight loss",
+     "j": "Irritability",
+     "I": 0.04078485496204906,
+     "lo": 0.011897842154680793,
+     "hi": 0.06678279350926017,
+     "excludes_zero": true
+    },
+    {
+     "i": "sudden weight loss",
+     "j": "delayed healing",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "sudden weight loss",
+     "j": "partial paresis",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.005506797413427978,
+     "excludes_zero": false
+    },
+    {
+     "i": "sudden weight loss",
+     "j": "muscle stiffness",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "sudden weight loss",
+     "j": "Alopecia",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.016175390204637527,
+     "excludes_zero": false
+    },
+    {
+     "i": "sudden weight loss",
+     "j": "Obesity",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0008940921979091581,
+     "excludes_zero": false
+    },
+    {
+     "i": "weakness",
+     "j": "Polyphagia",
+     "I": 0.03836720376548366,
+     "lo": 0.0,
+     "hi": 0.07060569528627107,
+     "excludes_zero": false
+    },
+    {
+     "i": "weakness",
+     "j": "Genital thrush",
+     "I": 0.0,
+     "lo": -0.022253046250011347,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "weakness",
+     "j": "visual blurring",
+     "I": 0.0,
+     "lo": -0.00976323584058373,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "weakness",
+     "j": "Itching",
+     "I": 0.021063915925408547,
+     "lo": 0.0,
+     "hi": 0.06015840482071765,
+     "excludes_zero": false
+    },
+    {
+     "i": "weakness",
+     "j": "Irritability",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.008366696002467925,
+     "excludes_zero": false
+    },
+    {
+     "i": "weakness",
+     "j": "delayed healing",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.016226875707017925,
+     "excludes_zero": false
+    },
+    {
+     "i": "weakness",
+     "j": "partial paresis",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "weakness",
+     "j": "muscle stiffness",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "weakness",
+     "j": "Alopecia",
+     "I": 0.0,
+     "lo": -0.003963626456575688,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "weakness",
+     "j": "Obesity",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polyphagia",
+     "j": "Genital thrush",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.018926382136680717,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polyphagia",
+     "j": "visual blurring",
+     "I": 0.0,
+     "lo": -0.017909032219758644,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polyphagia",
+     "j": "Itching",
+     "I": -0.001917361200617697,
+     "lo": -0.03572396408174921,
+     "hi": 0.012748343778290086,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polyphagia",
+     "j": "Irritability",
+     "I": 0.004464070723763169,
+     "lo": 0.0,
+     "hi": 0.038304873418087,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polyphagia",
+     "j": "delayed healing",
+     "I": 0.0,
+     "lo": -0.01212314409538107,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polyphagia",
+     "j": "partial paresis",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.026282730826821223,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polyphagia",
+     "j": "muscle stiffness",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polyphagia",
+     "j": "Alopecia",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.02039504349333805,
+     "excludes_zero": false
+    },
+    {
+     "i": "Polyphagia",
+     "j": "Obesity",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Genital thrush",
+     "j": "visual blurring",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.02274526631083951,
+     "excludes_zero": false
+    },
+    {
+     "i": "Genital thrush",
+     "j": "Itching",
+     "I": -0.05406024129872903,
+     "lo": -0.06973972876942434,
+     "hi": -0.018206513925055953,
+     "excludes_zero": true
+    },
+    {
+     "i": "Genital thrush",
+     "j": "Irritability",
+     "I": 0.05361858523785448,
+     "lo": 0.018130773705192064,
+     "hi": 0.08334683676355105,
+     "excludes_zero": true
+    },
+    {
+     "i": "Genital thrush",
+     "j": "delayed healing",
+     "I": 0.0,
+     "lo": -0.01888161824133871,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Genital thrush",
+     "j": "partial paresis",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Genital thrush",
+     "j": "muscle stiffness",
+     "I": 0.03315863767213035,
+     "lo": 0.0,
+     "hi": 0.06214286322676429,
+     "excludes_zero": false
+    },
+    {
+     "i": "Genital thrush",
+     "j": "Alopecia",
+     "I": 0.03592410918978921,
+     "lo": 0.0,
+     "hi": 0.05574079273686256,
+     "excludes_zero": false
+    },
+    {
+     "i": "Genital thrush",
+     "j": "Obesity",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.009481083670969488,
+     "excludes_zero": false
+    },
+    {
+     "i": "visual blurring",
+     "j": "Itching",
+     "I": 0.01930134205334626,
+     "lo": 0.0,
+     "hi": 0.049484223717337864,
+     "excludes_zero": false
+    },
+    {
+     "i": "visual blurring",
+     "j": "Irritability",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "visual blurring",
+     "j": "delayed healing",
+     "I": 0.0,
+     "lo": -0.021604618885492758,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "visual blurring",
+     "j": "partial paresis",
+     "I": 0.03156353957190148,
+     "lo": 0.0,
+     "hi": 0.05951611531333062,
+     "excludes_zero": false
+    },
+    {
+     "i": "visual blurring",
+     "j": "muscle stiffness",
+     "I": -0.03767144234763936,
+     "lo": -0.05979023991692832,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "visual blurring",
+     "j": "Alopecia",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.020226501921256183,
+     "excludes_zero": false
+    },
+    {
+     "i": "visual blurring",
+     "j": "Obesity",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Itching",
+     "j": "Irritability",
+     "I": 0.0,
+     "lo": -0.038481972092526684,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Itching",
+     "j": "delayed healing",
+     "I": 0.06809807698224289,
+     "lo": 0.0,
+     "hi": 0.09624783186568614,
+     "excludes_zero": false
+    },
+    {
+     "i": "Itching",
+     "j": "partial paresis",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.034014447167025785,
+     "excludes_zero": false
+    },
+    {
+     "i": "Itching",
+     "j": "muscle stiffness",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.01800571159255971,
+     "excludes_zero": false
+    },
+    {
+     "i": "Itching",
+     "j": "Alopecia",
+     "I": -0.02650015086779916,
+     "lo": -0.06757496142776735,
+     "hi": -0.0086904818963966,
+     "excludes_zero": true
+    },
+    {
+     "i": "Itching",
+     "j": "Obesity",
+     "I": 0.005086596874936865,
+     "lo": 0.0,
+     "hi": 0.0225304055727125,
+     "excludes_zero": false
+    },
+    {
+     "i": "Irritability",
+     "j": "delayed healing",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Irritability",
+     "j": "partial paresis",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Irritability",
+     "j": "muscle stiffness",
+     "I": 0.015130844634038104,
+     "lo": 0.0,
+     "hi": 0.04818260421828756,
+     "excludes_zero": false
+    },
+    {
+     "i": "Irritability",
+     "j": "Alopecia",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Irritability",
+     "j": "Obesity",
+     "I": 0.0,
+     "lo": -0.0024180614316160263,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "delayed healing",
+     "j": "partial paresis",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "delayed healing",
+     "j": "muscle stiffness",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "delayed healing",
+     "j": "Alopecia",
+     "I": 0.034431571712236146,
+     "lo": 0.0002684566679869178,
+     "hi": 0.067060070364979,
+     "excludes_zero": true
+    },
+    {
+     "i": "delayed healing",
+     "j": "Obesity",
+     "I": 0.0,
+     "lo": -0.0007528422421801416,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "partial paresis",
+     "j": "muscle stiffness",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "partial paresis",
+     "j": "Alopecia",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "partial paresis",
+     "j": "Obesity",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 6.666946535115428e-05,
+     "excludes_zero": false
+    },
+    {
+     "i": "muscle stiffness",
+     "j": "Alopecia",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "muscle stiffness",
+     "j": "Obesity",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Alopecia",
+     "j": "Obesity",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0025446100499687562,
+     "excludes_zero": false
+    }
+   ],
+   "n_interactions_excluding_zero": 7
+  }
+ },
+ "hesp_at_risk|A": {
+  "indicators": [
+   "additional_work",
+   "sports_arts",
+   "partner",
+   "seminars",
+   "attends_always"
+  ],
+  "n": 145,
+  "add": {
+   "lambda": 0.1,
+   "gain": 0.6781028763634744,
+   "degenerate": false,
+   "orientation_flipped": [
+    false,
+    true,
+    false,
+    true,
+    true
+   ],
+   "orientation_bootstrap_agreement": [
+    0.89,
+    0.5,
+    0.647,
+    0.95,
+    0.927
+   ],
+   "shapley": [
+    0.26479064050535767,
+    0.03221721533453565,
+    0.08347987984880104,
+    0.3178009183639261,
+    0.3017113459473796
+   ],
+   "signed_shapley": [
+    0.26479064050535767,
+    -0.03221721533453565,
+    0.08347987984880104,
+    -0.3178009183639261,
+    -0.3017113459473796
+   ],
+   "shapley_lo": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "shapley_hi": [
+    0.5449760870788282,
+    0.327062530946093,
+    0.41239461153367907,
+    0.6375743349049716,
+    0.6042143644501875
+   ],
+   "n_shapley_ci_excluding_uniform": 0,
+   "shapley_range_max_minus_min": 0.28558370302939046,
+   "share_degenerate_bootstrap": 0.0,
+   "fold_kendall_tau_mean": 0.7404509124302883,
+   "fold_kendall_tau_sd": 0.1862480229872598,
+   "share_folds_degenerate": 0.0,
+   "interactions": [],
+   "n_interactions_excluding_zero": 0
+  },
+  "2add": {
+   "lambda": 0.1,
+   "gain": 0.6781027560052352,
+   "degenerate": false,
+   "orientation_flipped": [
+    false,
+    true,
+    false,
+    true,
+    true
+   ],
+   "orientation_bootstrap_agreement": [
+    0.89,
+    0.5,
+    0.647,
+    0.95,
+    0.927
+   ],
+   "shapley": [
+    0.2647908310330645,
+    0.032217115085079594,
+    0.0834797861999291,
+    0.3178007270301589,
+    0.3017115406517679
+   ],
+   "signed_shapley": [
+    0.2647908310330645,
+    -0.032217115085079594,
+    0.0834797861999291,
+    -0.3178007270301589,
+    -0.3017115406517679
+   ],
+   "shapley_lo": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "shapley_hi": [
+    0.544975702563997,
+    0.32706260948434646,
+    0.41239502406056056,
+    0.6375742214681754,
+    0.6042142922575328
+   ],
+   "n_shapley_ci_excluding_uniform": 0,
+   "shapley_range_max_minus_min": 0.2855836119450793,
+   "share_degenerate_bootstrap": 0.0,
+   "fold_kendall_tau_mean": 0.7055757575757574,
+   "fold_kendall_tau_sd": 0.20108097222786356,
+   "share_folds_degenerate": 0.0,
+   "interactions": [
+    {
+     "i": "additional_work",
+     "j": "sports_arts",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "additional_work",
+     "j": "partner",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "additional_work",
+     "j": "seminars",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "additional_work",
+     "j": "attends_always",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "sports_arts",
+     "j": "partner",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "sports_arts",
+     "j": "seminars",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "sports_arts",
+     "j": "attends_always",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "partner",
+     "j": "seminars",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "partner",
+     "j": "attends_always",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "seminars",
+     "j": "attends_always",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    }
+   ],
+   "n_interactions_excluding_zero": 0
+  }
+ },
+ "hesp_at_risk|B": {
+  "indicators": [
+   "additional_work",
+   "sports_arts",
+   "partner",
+   "seminars",
+   "attends_always"
+  ],
+  "n": 145,
+  "add": {
+   "lambda": 0.01,
+   "gain": 1.0263613302712609,
+   "degenerate": false,
+   "orientation_flipped": [
+    false,
+    true,
+    false,
+    true,
+    true
+   ],
+   "orientation_bootstrap_agreement": [
+    0.89,
+    0.5,
+    0.647,
+    0.95,
+    0.927
+   ],
+   "shapley": [
+    0.498863520651981,
+    0.0,
+    0.17067035571596328,
+    0.3304661236320558,
+    0.0
+   ],
+   "signed_shapley": [
+    0.498863520651981,
+    -0.0,
+    0.17067035571596328,
+    -0.3304661236320558,
+    -0.0
+   ],
+   "shapley_lo": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "shapley_hi": [
+    1.0,
+    0.2746758445724855,
+    0.7128474889931117,
+    0.7340295901924675,
+    0.5576516229570504
+   ],
+   "n_shapley_ci_excluding_uniform": 0,
+   "shapley_range_max_minus_min": 0.498863520651981,
+   "share_degenerate_bootstrap": 0.0,
+   "fold_kendall_tau_mean": 0.6496587392612646,
+   "fold_kendall_tau_sd": 0.26253178905007757,
+   "share_folds_degenerate": 0.0,
+   "interactions": [],
+   "n_interactions_excluding_zero": 0
+  },
+  "2add": {
+   "lambda": 0.01,
+   "gain": 1.0263462691763099,
+   "degenerate": false,
+   "orientation_flipped": [
+    false,
+    true,
+    false,
+    true,
+    true
+   ],
+   "orientation_bootstrap_agreement": [
+    0.89,
+    0.5,
+    0.647,
+    0.95,
+    0.927
+   ],
+   "shapley": [
+    0.4988657395401706,
+    0.0,
+    0.17066757996857745,
+    0.33046668049125205,
+    0.0
+   ],
+   "signed_shapley": [
+    0.4988657395401706,
+    -0.0,
+    0.17066757996857745,
+    -0.33046668049125205,
+    -0.0
+   ],
+   "shapley_lo": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "shapley_hi": [
+    1.0,
+    0.2710854696227414,
+    0.7038365101431145,
+    0.7340251759910279,
+    0.5462952696029831
+   ],
+   "n_shapley_ci_excluding_uniform": 0,
+   "shapley_range_max_minus_min": 0.4988657395401706,
+   "share_degenerate_bootstrap": 0.0,
+   "fold_kendall_tau_mean": 0.6379146540864652,
+   "fold_kendall_tau_sd": 0.2667886349270795,
+   "share_folds_degenerate": 0.0,
+   "interactions": [
+    {
+     "i": "additional_work",
+     "j": "sports_arts",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.14951660148988904,
+     "excludes_zero": false
+    },
+    {
+     "i": "additional_work",
+     "j": "partner",
+     "I": 0.0,
+     "lo": -0.06430562260532688,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "additional_work",
+     "j": "seminars",
+     "I": 0.0,
+     "lo": -0.06715392307771428,
+     "hi": 0.012920751201616433,
+     "excludes_zero": false
+    },
+    {
+     "i": "additional_work",
+     "j": "attends_always",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "sports_arts",
+     "j": "partner",
+     "I": 0.0,
+     "lo": -0.016167600917064213,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "sports_arts",
+     "j": "seminars",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "sports_arts",
+     "j": "attends_always",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "partner",
+     "j": "seminars",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.08834083988340681,
+     "excludes_zero": false
+    },
+    {
+     "i": "partner",
+     "j": "attends_always",
+     "I": 0.0,
+     "lo": -0.02981272830506444,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "seminars",
+     "j": "attends_always",
+     "I": 0.0,
+     "lo": -0.13498324891617497,
+     "hi": 0.0,
+     "excludes_zero": false
+    }
+   ],
+   "n_interactions_excluding_zero": 0
+  }
+ },
+ "hesp_below_median|A": {
+  "indicators": [
+   "additional_work",
+   "sports_arts",
+   "partner",
+   "seminars",
+   "attends_always"
+  ],
+  "n": 145,
+  "add": {
+   "lambda": 0.1,
+   "gain": 0.8948647550104429,
+   "degenerate": false,
+   "orientation_flipped": [
+    false,
+    true,
+    true,
+    true,
+    true
+   ],
+   "orientation_bootstrap_agreement": [
+    0.883,
+    0.6,
+    0.907,
+    0.983,
+    0.993
+   ],
+   "shapley": [
+    0.1787000026557864,
+    0.04565205951894219,
+    0.18526822531881043,
+    0.29586808138488563,
+    0.2945116311215753
+   ],
+   "signed_shapley": [
+    0.1787000026557864,
+    -0.04565205951894219,
+    -0.18526822531881043,
+    -0.29586808138488563,
+    -0.2945116311215753
+   ],
+   "shapley_lo": [
+    0.0,
+    0.0,
+    0.0,
+    0.03174779042427299,
+    0.057797976425460494
+   ],
+   "shapley_hi": [
+    0.4434650295873426,
+    0.3159069789826639,
+    0.43489073001556855,
+    0.5135871658862803,
+    0.5298189502116936
+   ],
+   "n_shapley_ci_excluding_uniform": 0,
+   "shapley_range_max_minus_min": 0.25021602186594344,
+   "share_degenerate_bootstrap": 0.0,
+   "fold_kendall_tau_mean": 0.7596363636363636,
+   "fold_kendall_tau_sd": 0.19730269287842953,
+   "share_folds_degenerate": 0.0,
+   "interactions": [],
+   "n_interactions_excluding_zero": 0
+  },
+  "2add": {
+   "lambda": 0.1,
+   "gain": 0.8948646436123646,
+   "degenerate": false,
+   "orientation_flipped": [
+    false,
+    true,
+    true,
+    true,
+    true
+   ],
+   "orientation_bootstrap_agreement": [
+    0.883,
+    0.6,
+    0.907,
+    0.983,
+    0.993
+   ],
+   "shapley": [
+    0.17869967045720628,
+    0.045652378683514995,
+    0.18526805357608345,
+    0.29586857171650677,
+    0.2945113255666886
+   ],
+   "signed_shapley": [
+    0.17869967045720628,
+    -0.045652378683514995,
+    -0.18526805357608345,
+    -0.29586857171650677,
+    -0.2945113255666886
+   ],
+   "shapley_lo": [
+    0.0,
+    0.0,
+    0.0,
+    0.0317481803649161,
+    0.057801057063858685
+   ],
+   "shapley_hi": [
+    0.4434650061993915,
+    0.3159070492718437,
+    0.4348909778488032,
+    0.513587367061954,
+    0.5298187682136289
+   ],
+   "n_shapley_ci_excluding_uniform": 0,
+   "shapley_range_max_minus_min": 0.25021619303299175,
+   "share_degenerate_bootstrap": 0.0,
+   "fold_kendall_tau_mean": 0.7046464646464645,
+   "fold_kendall_tau_sd": 0.22543028724351388,
+   "share_folds_degenerate": 0.0,
+   "interactions": [
+    {
+     "i": "additional_work",
+     "j": "sports_arts",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "additional_work",
+     "j": "partner",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "additional_work",
+     "j": "seminars",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "additional_work",
+     "j": "attends_always",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "sports_arts",
+     "j": "partner",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "sports_arts",
+     "j": "seminars",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "sports_arts",
+     "j": "attends_always",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "partner",
+     "j": "seminars",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "partner",
+     "j": "attends_always",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "seminars",
+     "j": "attends_always",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    }
+   ],
+   "n_interactions_excluding_zero": 0
+  }
+ },
+ "hesp_below_median|B": {
+  "indicators": [
+   "additional_work",
+   "sports_arts",
+   "partner",
+   "seminars",
+   "attends_always"
+  ],
+  "n": 145,
+  "add": {
+   "lambda": 0.0001,
+   "gain": 17.109061743657634,
+   "degenerate": false,
+   "orientation_flipped": [
+    false,
+    true,
+    true,
+    true,
+    true
+   ],
+   "orientation_bootstrap_agreement": [
+    0.883,
+    0.6,
+    0.907,
+    0.983,
+    0.993
+   ],
+   "shapley": [
+    0.44713043376333517,
+    0.0,
+    0.3135114377529066,
+    0.23935812848375826,
+    0.0
+   ],
+   "signed_shapley": [
+    0.44713043376333517,
+    -0.0,
+    -0.3135114377529066,
+    -0.23935812848375826,
+    -0.0
+   ],
+   "shapley_lo": [
+    0.14591727901395107,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "shapley_hi": [
+    0.777109877936472,
+    0.24921412404527335,
+    0.5113658636665018,
+    0.39866725483447946,
+    0.28152397699066284
+   ],
+   "n_shapley_ci_excluding_uniform": 0,
+   "shapley_range_max_minus_min": 0.44713043376333517,
+   "share_degenerate_bootstrap": 0.0,
+   "fold_kendall_tau_mean": 0.7771137236171365,
+   "fold_kendall_tau_sd": 0.18780698790533779,
+   "share_folds_degenerate": 0.0,
+   "interactions": [],
+   "n_interactions_excluding_zero": 0
+  },
+  "2add": {
+   "lambda": 0.1,
+   "gain": 0.5441301596288896,
+   "degenerate": false,
+   "orientation_flipped": [
+    false,
+    true,
+    true,
+    true,
+    true
+   ],
+   "orientation_bootstrap_agreement": [
+    0.883,
+    0.6,
+    0.907,
+    0.983,
+    0.993
+   ],
+   "shapley": [
+    0.3304371281674601,
+    0.0,
+    0.26834493470174176,
+    0.2408547951055931,
+    0.16036314202520502
+   ],
+   "signed_shapley": [
+    0.3304371281674601,
+    -0.0,
+    -0.26834493470174176,
+    -0.2408547951055931,
+    -0.16036314202520502
+   ],
+   "shapley_lo": [
+    0.06205492164436296,
+    0.0,
+    0.0,
+    0.02791691787142029,
+    0.0
+   ],
+   "shapley_hi": [
+    0.6503488892645511,
+    0.2549868668252348,
+    0.5486236993601654,
+    0.4877761695947093,
+    0.38583604257483517
+   ],
+   "n_shapley_ci_excluding_uniform": 0,
+   "shapley_range_max_minus_min": 0.3304371281674601,
+   "share_degenerate_bootstrap": 0.0,
+   "fold_kendall_tau_mean": 0.7746666666666665,
+   "fold_kendall_tau_sd": 0.194958270593292,
+   "share_folds_degenerate": 0.0,
+   "interactions": [
+    {
+     "i": "additional_work",
+     "j": "sports_arts",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "additional_work",
+     "j": "partner",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "additional_work",
+     "j": "seminars",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "additional_work",
+     "j": "attends_always",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "sports_arts",
+     "j": "partner",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "sports_arts",
+     "j": "seminars",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "sports_arts",
+     "j": "attends_always",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "partner",
+     "j": "seminars",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "partner",
+     "j": "attends_always",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "seminars",
+     "j": "attends_always",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    }
+   ],
+   "n_interactions_excluding_zero": 0
+  }
+ },
+ "hesp_fail|A": {
+  "indicators": [
+   "additional_work",
+   "sports_arts",
+   "partner",
+   "seminars",
+   "attends_always"
+  ],
+  "n": 145,
+  "add": {
+   "lambda": 0.1,
+   "gain": 1.5481125160363904,
+   "degenerate": false,
+   "orientation_flipped": [
+    false,
+    false,
+    false,
+    true,
+    true
+   ],
+   "orientation_bootstrap_agreement": [
+    0.963,
+    0.943,
+    0.983,
+    0.947,
+    0.497
+   ],
+   "shapley": [
+    0.2394508184102313,
+    0.17784678949188593,
+    0.2992890104488393,
+    0.250095026193735,
+    0.03331835545530848
+   ],
+   "signed_shapley": [
+    0.2394508184102313,
+    0.17784678949188593,
+    0.2992890104488393,
+    -0.250095026193735,
+    -0.03331835545530848
+   ],
+   "shapley_lo": [
+    0.0,
+    0.0,
+    0.010916572684036008,
+    0.0,
+    0.0
+   ],
+   "shapley_hi": [
+    0.5474349129414114,
+    0.4483808229664521,
+    0.49991211894196935,
+    0.5100440113953548,
+    0.274700345606736
+   ],
+   "n_shapley_ci_excluding_uniform": 0,
+   "shapley_range_max_minus_min": 0.26597065499353084,
+   "share_degenerate_bootstrap": 0.0,
+   "fold_kendall_tau_mean": 0.749201150636547,
+   "fold_kendall_tau_sd": 0.23666594008856665,
+   "share_folds_degenerate": 0.0,
+   "interactions": [],
+   "n_interactions_excluding_zero": 0
+  },
+  "2add": {
+   "lambda": 0.0001,
+   "gain": 7.7469628467036,
+   "degenerate": false,
+   "orientation_flipped": [
+    false,
+    false,
+    false,
+    true,
+    true
+   ],
+   "orientation_bootstrap_agreement": [
+    0.963,
+    0.943,
+    0.983,
+    0.947,
+    0.497
+   ],
+   "shapley": [
+    0.12317179845120994,
+    0.17468035270955493,
+    0.3672203618094903,
+    0.17163624616537632,
+    0.16329124086436864
+   ],
+   "signed_shapley": [
+    0.12317179845120994,
+    0.17468035270955493,
+    0.3672203618094903,
+    -0.17163624616537632,
+    -0.16329124086436864
+   ],
+   "shapley_lo": [
+    0.0,
+    0.06237567946909996,
+    0.1309332060833143,
+    0.008898565469077701,
+    0.0
+   ],
+   "shapley_hi": [
+    0.34775923986989515,
+    0.3500882434899279,
+    0.4701897716913234,
+    0.36802950958607017,
+    0.27744665076117137
+   ],
+   "n_shapley_ci_excluding_uniform": 0,
+   "shapley_range_max_minus_min": 0.24404856335828035,
+   "share_degenerate_bootstrap": 0.0,
+   "fold_kendall_tau_mean": 0.6630362133513514,
+   "fold_kendall_tau_sd": 0.23883940053094377,
+   "share_folds_degenerate": 0.0,
+   "interactions": [
+    {
+     "i": "additional_work",
+     "j": "sports_arts",
+     "I": 0.2463435969024199,
+     "lo": -0.17499492891482865,
+     "hi": 0.500646871446901,
+     "excludes_zero": false
+    },
+    {
+     "i": "additional_work",
+     "j": "partner",
+     "I": 0.0,
+     "lo": -0.22158708344408032,
+     "hi": 0.19154614954141044,
+     "excludes_zero": false
+    },
+    {
+     "i": "additional_work",
+     "j": "seminars",
+     "I": 0.0,
+     "lo": -0.16823292346070726,
+     "hi": 0.21725029037074162,
+     "excludes_zero": false
+    },
+    {
+     "i": "additional_work",
+     "j": "attends_always",
+     "I": 0.0,
+     "lo": -0.21014230386591562,
+     "hi": 0.06869492619228397,
+     "excludes_zero": false
+    },
+    {
+     "i": "sports_arts",
+     "j": "partner",
+     "I": 0.08380142903809032,
+     "lo": -0.17457084645706028,
+     "hi": 0.29821578752322786,
+     "excludes_zero": false
+    },
+    {
+     "i": "sports_arts",
+     "j": "seminars",
+     "I": 0.019215679478599625,
+     "lo": -0.07021603148089078,
+     "hi": 0.22778559091942024,
+     "excludes_zero": false
+    },
+    {
+     "i": "sports_arts",
+     "j": "attends_always",
+     "I": 0.0,
+     "lo": -0.3253146453185828,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "partner",
+     "j": "seminars",
+     "I": 0.324056812852153,
+     "lo": -0.009906706229967375,
+     "hi": 0.6388718092244655,
+     "excludes_zero": false
+    },
+    {
+     "i": "partner",
+     "j": "attends_always",
+     "I": 0.3265824817287373,
+     "lo": -0.06460671989341568,
+     "hi": 0.4727454351555633,
+     "excludes_zero": false
+    },
+    {
+     "i": "seminars",
+     "j": "attends_always",
+     "I": 0.0,
+     "lo": -0.07489498986428163,
+     "hi": 0.17162247325668903,
+     "excludes_zero": false
+    }
+   ],
+   "n_interactions_excluding_zero": 0
+  }
+ },
+ "hesp_fail|B": {
+  "indicators": [
+   "additional_work",
+   "sports_arts",
+   "partner",
+   "seminars",
+   "attends_always"
+  ],
+  "n": 145,
+  "add": {
+   "lambda": 0.1,
+   "gain": 0.33694990410496267,
+   "degenerate": false,
+   "orientation_flipped": [
+    false,
+    false,
+    false,
+    true,
+    true
+   ],
+   "orientation_bootstrap_agreement": [
+    0.963,
+    0.943,
+    0.983,
+    0.947,
+    0.497
+   ],
+   "shapley": [
+    0.0037903299661302273,
+    0.0909044196718561,
+    0.5964904190047536,
+    0.21034583808796478,
+    0.09846899326929526
+   ],
+   "signed_shapley": [
+    0.0037903299661302273,
+    0.0909044196718561,
+    0.5964904190047536,
+    -0.21034583808796478,
+    -0.09846899326929526
+   ],
+   "shapley_lo": [
+    0.0,
+    0.0,
+    0.05900095676926827,
+    0.0,
+    0.0
+   ],
+   "shapley_hi": [
+    0.44503718907365847,
+    0.37434575533219655,
+    0.7584611775257684,
+    0.5599162284950469,
+    0.47110981545582165
+   ],
+   "n_shapley_ci_excluding_uniform": 0,
+   "shapley_range_max_minus_min": 0.5927000890386234,
+   "share_degenerate_bootstrap": 0.0,
+   "fold_kendall_tau_mean": 0.6866369277983728,
+   "fold_kendall_tau_sd": 0.27718393425990645,
+   "share_folds_degenerate": 0.0,
+   "interactions": [],
+   "n_interactions_excluding_zero": 0
+  },
+  "2add": {
+   "lambda": 0.1,
+   "gain": 0.336953570590227,
+   "degenerate": false,
+   "orientation_flipped": [
+    false,
+    false,
+    false,
+    true,
+    true
+   ],
+   "orientation_bootstrap_agreement": [
+    0.963,
+    0.943,
+    0.983,
+    0.947,
+    0.497
+   ],
+   "shapley": [
+    0.0037923163075846765,
+    0.09090689559220859,
+    0.5964850584444407,
+    0.21034487276848504,
+    0.09847085688728101
+   ],
+   "signed_shapley": [
+    0.0037923163075846765,
+    0.09090689559220859,
+    0.5964850584444407,
+    -0.21034487276848504,
+    -0.09847085688728101
+   ],
+   "shapley_lo": [
+    0.0,
+    0.0,
+    0.05900518179849378,
+    0.0,
+    0.0
+   ],
+   "shapley_hi": [
+    0.44503668766424437,
+    0.37434591162749564,
+    0.7584617172240098,
+    0.5599190693449738,
+    0.47110993270474755
+   ],
+   "n_shapley_ci_excluding_uniform": 0,
+   "shapley_range_max_minus_min": 0.592692742136856,
+   "share_degenerate_bootstrap": 0.0,
+   "fold_kendall_tau_mean": 0.6859916700461323,
+   "fold_kendall_tau_sd": 0.27701231431873197,
+   "share_folds_degenerate": 0.0,
+   "interactions": [
+    {
+     "i": "additional_work",
+     "j": "sports_arts",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "additional_work",
+     "j": "partner",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "additional_work",
+     "j": "seminars",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "additional_work",
+     "j": "attends_always",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "sports_arts",
+     "j": "partner",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "sports_arts",
+     "j": "seminars",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "sports_arts",
+     "j": "attends_always",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "partner",
+     "j": "seminars",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "partner",
+     "j": "attends_always",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "seminars",
+     "j": "attends_always",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    }
+   ],
+   "n_interactions_excluding_zero": 0
+  }
+ },
+ "pcos|A": {
+  "indicators": [
+   "Pregnant(Y/N)",
+   "Weight gain(Y/N)",
+   "hair growth(Y/N)",
+   "Skin darkening (Y/N)",
+   "Hair loss(Y/N)",
+   "Pimples(Y/N)",
+   "Fast food (Y/N)",
+   "Reg.Exercise(Y/N)"
+  ],
+  "n": 541,
+  "add": {
+   "lambda": 0.01,
+   "gain": 4.960966424331268,
+   "degenerate": false,
+   "orientation_flipped": [
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "orientation_bootstrap_agreement": [
+    0.743,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.937
+   ],
+   "shapley": [
+    0.02314652549397997,
+    0.2028632516484704,
+    0.23933307535625176,
+    0.22749227586162582,
+    0.0,
+    0.13385638381868534,
+    0.1245611607833238,
+    0.048747327037662914
+   ],
+   "signed_shapley": [
+    -0.02314652549397997,
+    0.2028632516484704,
+    0.23933307535625176,
+    0.22749227586162582,
+    0.0,
+    0.13385638381868534,
+    0.1245611607833238,
+    0.048747327037662914
+   ],
+   "shapley_lo": [
+    0.0,
+    0.13734081213541408,
+    0.17291191890987884,
+    0.16749988034206145,
+    0.0,
+    0.06765385906622058,
+    0.052604070066550476,
+    0.0
+   ],
+   "shapley_hi": [
+    0.09303181746015964,
+    0.26440638323288973,
+    0.3018422476705624,
+    0.2872156180015728,
+    0.055557581879197536,
+    0.1892087091359231,
+    0.191632235273461,
+    0.12315046838022577
+   ],
+   "n_shapley_ci_excluding_uniform": 6,
+   "shapley_range_max_minus_min": 0.23933307535625176,
+   "share_degenerate_bootstrap": 0.0,
+   "fold_kendall_tau_mean": 0.8439920786343965,
+   "fold_kendall_tau_sd": 0.09398747651665434,
+   "share_folds_degenerate": 0.0,
+   "interactions": [],
+   "n_interactions_excluding_zero": 0
+  },
+  "2add": {
+   "lambda": 0.01,
+   "gain": 5.154283744609048,
+   "degenerate": false,
+   "orientation_flipped": [
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "orientation_bootstrap_agreement": [
+    0.743,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.937
+   ],
+   "shapley": [
+    0.02292823653736098,
+    0.1858250896176354,
+    0.2335429370006961,
+    0.21700942787588828,
+    0.009974155386462864,
+    0.1364038818035802,
+    0.1359261952300046,
+    0.058390076548371514
+   ],
+   "signed_shapley": [
+    -0.02292823653736098,
+    0.1858250896176354,
+    0.2335429370006961,
+    0.21700942787588828,
+    0.009974155386462864,
+    0.1364038818035802,
+    0.1359261952300046,
+    0.058390076548371514
+   ],
+   "shapley_lo": [
+    0.0,
+    0.12439667796973945,
+    0.1671552310216776,
+    0.16057494714909734,
+    0.0,
+    0.06739250221636563,
+    0.06093553668908242,
+    0.00018210865949342737
+   ],
+   "shapley_hi": [
+    0.08914708788617515,
+    0.24877653565853097,
+    0.29478268277454883,
+    0.27747958645536835,
+    0.05921634517661804,
+    0.1882627444073098,
+    0.2083568750886814,
+    0.1341197069995124
+   ],
+   "n_shapley_ci_excluding_uniform": 4,
+   "shapley_range_max_minus_min": 0.22356878161423321,
+   "share_degenerate_bootstrap": 0.0,
+   "fold_kendall_tau_mean": 0.8422212539244295,
+   "fold_kendall_tau_sd": 0.0925168313335368,
+   "share_folds_degenerate": 0.0,
+   "interactions": [
+    {
+     "i": "Pregnant(Y/N)",
+     "j": "Weight gain(Y/N)",
+     "I": 0.0,
+     "lo": -0.02282177275513612,
+     "hi": 0.002767914133222405,
+     "excludes_zero": false
+    },
+    {
+     "i": "Pregnant(Y/N)",
+     "j": "hair growth(Y/N)",
+     "I": 0.0,
+     "lo": -0.03575475099281956,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Pregnant(Y/N)",
+     "j": "Skin darkening (Y/N)",
+     "I": 0.0,
+     "lo": -0.023700093841435538,
+     "hi": 0.0053339950492982255,
+     "excludes_zero": false
+    },
+    {
+     "i": "Pregnant(Y/N)",
+     "j": "Hair loss(Y/N)",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Pregnant(Y/N)",
+     "j": "Pimples(Y/N)",
+     "I": 0.0,
+     "lo": -0.009408615623595608,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Pregnant(Y/N)",
+     "j": "Fast food (Y/N)",
+     "I": 0.0,
+     "lo": -0.014124844908673785,
+     "hi": 0.0023191412933938867,
+     "excludes_zero": false
+    },
+    {
+     "i": "Pregnant(Y/N)",
+     "j": "Reg.Exercise(Y/N)",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Weight gain(Y/N)",
+     "j": "hair growth(Y/N)",
+     "I": -0.009525261580388442,
+     "lo": -0.06943950325244187,
+     "hi": 0.03061141268775873,
+     "excludes_zero": false
+    },
+    {
+     "i": "Weight gain(Y/N)",
+     "j": "Skin darkening (Y/N)",
+     "I": 0.0,
+     "lo": -0.05719761569576748,
+     "hi": 0.05083944898267085,
+     "excludes_zero": false
+    },
+    {
+     "i": "Weight gain(Y/N)",
+     "j": "Hair loss(Y/N)",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.03313647556093727,
+     "excludes_zero": false
+    },
+    {
+     "i": "Weight gain(Y/N)",
+     "j": "Pimples(Y/N)",
+     "I": 0.0,
+     "lo": -0.03981026992354829,
+     "hi": 0.04287536407711171,
+     "excludes_zero": false
+    },
+    {
+     "i": "Weight gain(Y/N)",
+     "j": "Fast food (Y/N)",
+     "I": 0.006062895468837668,
+     "lo": -0.005068336904111514,
+     "hi": 0.06012241648113596,
+     "excludes_zero": false
+    },
+    {
+     "i": "Weight gain(Y/N)",
+     "j": "Reg.Exercise(Y/N)",
+     "I": -0.0070517496089363765,
+     "lo": -0.06144540740166487,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "hair growth(Y/N)",
+     "j": "Skin darkening (Y/N)",
+     "I": -0.035137078632986575,
+     "lo": -0.08781936397809048,
+     "hi": 0.015827400422878096,
+     "excludes_zero": false
+    },
+    {
+     "i": "hair growth(Y/N)",
+     "j": "Hair loss(Y/N)",
+     "I": 0.019948310772925727,
+     "lo": 0.0,
+     "hi": 0.07764795248471831,
+     "excludes_zero": false
+    },
+    {
+     "i": "hair growth(Y/N)",
+     "j": "Pimples(Y/N)",
+     "I": 0.0,
+     "lo": -0.013751038010258652,
+     "hi": 0.05433289715891026,
+     "excludes_zero": false
+    },
+    {
+     "i": "hair growth(Y/N)",
+     "j": "Fast food (Y/N)",
+     "I": 0.06884410882305697,
+     "lo": 0.0,
+     "hi": 0.12493949442252784,
+     "excludes_zero": false
+    },
+    {
+     "i": "hair growth(Y/N)",
+     "j": "Reg.Exercise(Y/N)",
+     "I": 0.0,
+     "lo": -0.05273349570566736,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Skin darkening (Y/N)",
+     "j": "Hair loss(Y/N)",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.027225472355995387,
+     "excludes_zero": false
+    },
+    {
+     "i": "Skin darkening (Y/N)",
+     "j": "Pimples(Y/N)",
+     "I": 0.040292227669957485,
+     "lo": 0.0,
+     "hi": 0.10378089290785014,
+     "excludes_zero": false
+    },
+    {
+     "i": "Skin darkening (Y/N)",
+     "j": "Fast food (Y/N)",
+     "I": 0.00981898075128468,
+     "lo": -0.003209999808706236,
+     "hi": 0.06445095586673479,
+     "excludes_zero": false
+    },
+    {
+     "i": "Skin darkening (Y/N)",
+     "j": "Reg.Exercise(Y/N)",
+     "I": 0.0,
+     "lo": -0.017665090341189474,
+     "hi": 0.012079177564870923,
+     "excludes_zero": false
+    },
+    {
+     "i": "Hair loss(Y/N)",
+     "j": "Pimples(Y/N)",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Hair loss(Y/N)",
+     "j": "Fast food (Y/N)",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.024210657130395306,
+     "excludes_zero": false
+    },
+    {
+     "i": "Hair loss(Y/N)",
+     "j": "Reg.Exercise(Y/N)",
+     "I": 0.0,
+     "lo": -0.005204663491904681,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Pimples(Y/N)",
+     "j": "Fast food (Y/N)",
+     "I": 0.00693703550454031,
+     "lo": 0.0,
+     "hi": 0.0751432734513583,
+     "excludes_zero": false
+    },
+    {
+     "i": "Pimples(Y/N)",
+     "j": "Reg.Exercise(Y/N)",
+     "I": -0.05940477370446989,
+     "lo": -0.12151336721869646,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Fast food (Y/N)",
+     "j": "Reg.Exercise(Y/N)",
+     "I": 0.0,
+     "lo": -0.05377108834098261,
+     "hi": 0.0,
+     "excludes_zero": false
+    }
+   ],
+   "n_interactions_excluding_zero": 0
+  }
+ },
+ "pcos|B": {
+  "indicators": [
+   "Pregnant(Y/N)",
+   "Weight gain(Y/N)",
+   "hair growth(Y/N)",
+   "Skin darkening (Y/N)",
+   "Hair loss(Y/N)",
+   "Pimples(Y/N)",
+   "Fast food (Y/N)",
+   "Reg.Exercise(Y/N)"
+  ],
+  "n": 541,
+  "add": {
+   "lambda": 0.1,
+   "gain": 1.7185570608335432,
+   "degenerate": false,
+   "orientation_flipped": [
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "orientation_bootstrap_agreement": [
+    0.743,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.937
+   ],
+   "shapley": [
+    0.014475975427025252,
+    0.18079526675252594,
+    0.20740849519495413,
+    0.2115420196609978,
+    0.06184946477807719,
+    0.1340218211942487,
+    0.15325250422146172,
+    0.03665445277070918
+   ],
+   "signed_shapley": [
+    -0.014475975427025252,
+    0.18079526675252594,
+    0.20740849519495413,
+    0.2115420196609978,
+    0.06184946477807719,
+    0.1340218211942487,
+    0.15325250422146172,
+    0.03665445277070918
+   ],
+   "shapley_lo": [
+    0.0,
+    0.13449234743439692,
+    0.15590278583379968,
+    0.16546929764282597,
+    0.009040583140959407,
+    0.07342590787664104,
+    0.10300472713246918,
+    0.0
+   ],
+   "shapley_hi": [
+    0.06294327495062636,
+    0.22254799127112693,
+    0.25626122475227847,
+    0.2635806231585764,
+    0.11543519943404863,
+    0.18330842236568687,
+    0.20193034581148606,
+    0.08825159776254678
+   ],
+   "n_shapley_ci_excluding_uniform": 6,
+   "shapley_range_max_minus_min": 0.19706604423397256,
+   "share_degenerate_bootstrap": 0.0,
+   "fold_kendall_tau_mean": 0.8733766233766233,
+   "fold_kendall_tau_sd": 0.08471834927082045,
+   "share_folds_degenerate": 0.0,
+   "interactions": [],
+   "n_interactions_excluding_zero": 0
+  },
+  "2add": {
+   "lambda": 0.1,
+   "gain": 1.7185533852904777,
+   "degenerate": false,
+   "orientation_flipped": [
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "orientation_bootstrap_agreement": [
+    0.743,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.937
+   ],
+   "shapley": [
+    0.014475780902775764,
+    0.18079536188339038,
+    0.2074089097949152,
+    0.2115424825841845,
+    0.061849433039551586,
+    0.13402159146966586,
+    0.15325241372262643,
+    0.03665402660289031
+   ],
+   "signed_shapley": [
+    -0.014475780902775764,
+    0.18079536188339038,
+    0.2074089097949152,
+    0.2115424825841845,
+    0.061849433039551586,
+    0.13402159146966586,
+    0.15325241372262643,
+    0.03665402660289031
+   ],
+   "shapley_lo": [
+    0.0,
+    0.13449236466016912,
+    0.1559028328736829,
+    0.16546915805389792,
+    0.009040480211600591,
+    0.07342567032062058,
+    0.1030047788701473,
+    0.0
+   ],
+   "shapley_hi": [
+    0.06294321917503946,
+    0.222548122616551,
+    0.2562613353444033,
+    0.2635804766800727,
+    0.11543525110574672,
+    0.18330850619174435,
+    0.20193025078705232,
+    0.08825165194900579
+   ],
+   "n_shapley_ci_excluding_uniform": 6,
+   "shapley_range_max_minus_min": 0.19706670168140875,
+   "share_degenerate_bootstrap": 0.0,
+   "fold_kendall_tau_mean": 0.8703607503607502,
+   "fold_kendall_tau_sd": 0.08694696678647337,
+   "share_folds_degenerate": 0.0,
+   "interactions": [
+    {
+     "i": "Pregnant(Y/N)",
+     "j": "Weight gain(Y/N)",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Pregnant(Y/N)",
+     "j": "hair growth(Y/N)",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Pregnant(Y/N)",
+     "j": "Skin darkening (Y/N)",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Pregnant(Y/N)",
+     "j": "Hair loss(Y/N)",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Pregnant(Y/N)",
+     "j": "Pimples(Y/N)",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Pregnant(Y/N)",
+     "j": "Fast food (Y/N)",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Pregnant(Y/N)",
+     "j": "Reg.Exercise(Y/N)",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Weight gain(Y/N)",
+     "j": "hair growth(Y/N)",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Weight gain(Y/N)",
+     "j": "Skin darkening (Y/N)",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Weight gain(Y/N)",
+     "j": "Hair loss(Y/N)",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Weight gain(Y/N)",
+     "j": "Pimples(Y/N)",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Weight gain(Y/N)",
+     "j": "Fast food (Y/N)",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Weight gain(Y/N)",
+     "j": "Reg.Exercise(Y/N)",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "hair growth(Y/N)",
+     "j": "Skin darkening (Y/N)",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "hair growth(Y/N)",
+     "j": "Hair loss(Y/N)",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "hair growth(Y/N)",
+     "j": "Pimples(Y/N)",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "hair growth(Y/N)",
+     "j": "Fast food (Y/N)",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "hair growth(Y/N)",
+     "j": "Reg.Exercise(Y/N)",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Skin darkening (Y/N)",
+     "j": "Hair loss(Y/N)",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Skin darkening (Y/N)",
+     "j": "Pimples(Y/N)",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Skin darkening (Y/N)",
+     "j": "Fast food (Y/N)",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Skin darkening (Y/N)",
+     "j": "Reg.Exercise(Y/N)",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Hair loss(Y/N)",
+     "j": "Pimples(Y/N)",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Hair loss(Y/N)",
+     "j": "Fast food (Y/N)",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Hair loss(Y/N)",
+     "j": "Reg.Exercise(Y/N)",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Pimples(Y/N)",
+     "j": "Fast food (Y/N)",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Pimples(Y/N)",
+     "j": "Reg.Exercise(Y/N)",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    },
+    {
+     "i": "Fast food (Y/N)",
+     "j": "Reg.Exercise(Y/N)",
+     "I": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "excludes_zero": false
+    }
+   ],
+   "n_interactions_excluding_zero": 0
+  }
+ }
+}

@@ -1,0 +1,702 @@
+{
+ "records": [
+  {
+   "key": "fatima2026",
+   "doi": "10.1016/j.array.2026.101502",
+   "source": "crossref",
+   "title": "A fuzzy quantum computing framework for optimized decision making in student performance assessment",
+   "year": 2026,
+   "container": "Array",
+   "type": "journal-article",
+   "first_author": "Fatima",
+   "title_matches": true
+  },
+  {
+   "key": "khushal2025fqml",
+   "doi": "10.1016/j.compbiomed.2025.110315",
+   "source": "crossref",
+   "title": "Fuzzy quantum machine learning (FQML) logic for optimized disease prediction",
+   "year": 2025,
+   "container": "Computers in Biology and Medicine",
+   "type": "journal-article",
+   "first_author": "Khushal",
+   "title_matches": true
+  },
+  {
+   "key": "khushal2024",
+   "doi": "10.1016/j.compbiomed.2024.108429",
+   "source": "crossref",
+   "title": "Fuzzy machine learning logic utilization on hormonal imbalance dataset",
+   "year": 2024,
+   "container": "Computers in Biology and Medicine",
+   "type": "journal-article",
+   "first_author": "Khushal",
+   "title_matches": true
+  },
+  {
+   "key": "choquet1954",
+   "doi": "10.5802/aif.53",
+   "source": "crossref",
+   "title": "Theory of capacities",
+   "year": 1954,
+   "container": "Annales de l'Institut Fourier",
+   "type": "journal-article",
+   "first_author": "Choquet",
+   "title_matches": true
+  },
+  {
+   "key": "yager1988",
+   "doi": "10.1109/21.87068",
+   "source": "crossref",
+   "title": "On ordered weighted averaging aggregation operators in multicriteria decisionmaking",
+   "year": 1988,
+   "container": "IEEE Transactions on Systems, Man, and Cybernetics",
+   "type": "journal-article",
+   "first_author": "Yager",
+   "title_matches": true
+  },
+  {
+   "key": "grabisch1997",
+   "doi": "10.1016/S0165-0114(97)00168-1",
+   "source": "crossref",
+   "title": "k-order additive discrete fuzzy measures and their representation",
+   "year": 1997,
+   "container": "Fuzzy Sets and Systems",
+   "type": "journal-article",
+   "first_author": "Grabisch",
+   "title_matches": true
+  },
+  {
+   "key": "grabisch1996",
+   "doi": "10.1016/0377-2217(95)00176-X",
+   "source": "crossref",
+   "title": "The application of fuzzy integrals in multicriteria decision making",
+   "year": 1996,
+   "container": "European Journal of Operational Research",
+   "type": "journal-article",
+   "first_author": "Grabisch",
+   "title_matches": true
+  },
+  {
+   "key": "fodor1995",
+   "doi": "10.1109/91.388176",
+   "source": "crossref",
+   "title": "Characterization of the ordered weighted averaging operators",
+   "year": 1995,
+   "container": "IEEE Transactions on Fuzzy Systems",
+   "type": "journal-article",
+   "first_author": "Fodor",
+   "title_matches": true
+  },
+  {
+   "key": "murofushi1989",
+   "doi": "10.1016/0165-0114(89)90194-2",
+   "source": "crossref",
+   "title": "An interpretation of fuzzy measures and the Choquet integral as an integral with respect to a fuzzy measure",
+   "year": 1989,
+   "container": "Fuzzy Sets and Systems",
+   "type": "journal-article",
+   "first_author": "Murofushi",
+   "title_matches": true
+  },
+  {
+   "key": "marichal2000",
+   "doi": "10.1109/91.890347",
+   "source": "crossref",
+   "title": "An axiomatic approach of the discrete Choquet integral as a tool to aggregate interacting criteria",
+   "year": 2000,
+   "container": "IEEE Transactions on Fuzzy Systems",
+   "type": "journal-article",
+   "first_author": "Marichal",
+   "title_matches": true
+  },
+  {
+   "key": "grabisch2010",
+   "doi": "10.1007/s10479-009-0655-8",
+   "source": "crossref",
+   "title": "A decade of application of the Choquet and Sugeno integrals in multi-criteria decision aid",
+   "year": 2009,
+   "container": "Annals of Operations Research",
+   "type": "journal-article",
+   "first_author": "Grabisch",
+   "title_matches": true
+  },
+  {
+   "key": "grabisch2009book",
+   "doi": "10.1017/CBO9781139644150",
+   "source": "crossref",
+   "title": "Aggregation Functions",
+   "year": 2009,
+   "container": "",
+   "type": "monograph",
+   "first_author": "Grabisch",
+   "title_matches": true
+  },
+  {
+   "key": "beliakov2007",
+   "doi": "10.1007/978-3-540-73721-6",
+   "source": "crossref",
+   "title": "Aggregation Functions: A Guide for Practitioners",
+   "year": 2007,
+   "container": "Studies in Fuzziness and Soft Computing",
+   "type": "book",
+   "first_author": null,
+   "title_matches": true
+  },
+  {
+   "key": "lovasz1983",
+   "doi": "10.1007/978-3-642-68874-4_10",
+   "source": "crossref",
+   "title": "Submodular functions and convexity",
+   "year": 1983,
+   "container": "Mathematical Programming The State of the Art",
+   "type": "book-chapter",
+   "first_author": "Lov\u00e1sz",
+   "title_matches": true
+  },
+  {
+   "key": "shapley1953",
+   "doi": "10.1515/9781400881970-018",
+   "source": "crossref",
+   "title": "17. A Value for n-Person Games",
+   "year": 1953,
+   "container": "Contributions to the Theory of Games (AM-28), Volume II",
+   "type": "book-chapter",
+   "first_author": "Shapley",
+   "title_matches": true
+  },
+  {
+   "key": "tehrani2012",
+   "doi": "10.1007/s10994-012-5318-3",
+   "source": "crossref",
+   "title": "Learning monotone nonlinear models using the Choquet integral",
+   "year": 2012,
+   "container": "Machine Learning",
+   "type": "journal-article",
+   "first_author": "Fallah\u00a0Tehrani",
+   "title_matches": true
+  },
+  {
+   "key": "hullermeier2013",
+   "doi": "10.1007/978-3-642-32378-2_2",
+   "source": "crossref",
+   "title": "Efficient Learning of Classifiers Based on the 2-Additive Choquet Integral",
+   "year": 2013,
+   "container": "Studies in Computational Intelligence",
+   "type": "book-chapter",
+   "first_author": "H\u00fcllermeier",
+   "title_matches": true
+  },
+  {
+   "key": "bresson2020",
+   "doi": "10.24963/ijcai.2020/275",
+   "source": "crossref",
+   "title": "Neural Representation and Learning of Hierarchical 2-additive Choquet Integrals",
+   "year": 2020,
+   "container": "Proceedings of the Twenty-Ninth International Joint Conference on Artificial Intelligence",
+   "type": "proceedings-article",
+   "first_author": "Bresson",
+   "title_matches": true
+  },
+  {
+   "key": "gibson2026",
+   "doi": "10.1186/s12916-026-04981-y",
+   "source": "crossref",
+   "title": "Evidence of unreliable data and poor data provenance in clinical prediction model research and clinical practice",
+   "year": 2026,
+   "container": "BMC Medicine",
+   "type": "journal-article",
+   "first_author": "Gibson",
+   "title_matches": true
+  },
+  {
+   "key": "islam2020chimp",
+   "doi": "10.1109/TFUZZ.2019.2917124",
+   "source": "crossref",
+   "title": "Enabling Explainable Fusion in Deep Learning With Fuzzy Integral Neural Networks",
+   "year": 2020,
+   "container": "IEEE Transactions on Fuzzy Systems",
+   "type": "journal-article",
+   "first_author": "Islam",
+   "title_matches": true
+  },
+  {
+   "key": "pelegrina2025",
+   "doi": "10.1007/s11238-025-10062-y",
+   "source": "crossref",
+   "title": "Game-theoretic extensions of logistic regression",
+   "year": 2025,
+   "container": "Theory and Decision",
+   "type": "journal-article",
+   "first_author": "Pelegrina",
+   "title_matches": true
+  },
+  {
+   "key": "pelegrina2023",
+   "doi": "10.1016/j.artint.2023.104014",
+   "source": "crossref",
+   "title": "A k-additive Choquet integral-based approach to approximate the SHAP values for local interpretability in machine learning",
+   "year": 2023,
+   "container": "Artificial Intelligence",
+   "type": "journal-article",
+   "first_author": "Pelegrina",
+   "title_matches": true
+  },
+  {
+   "key": "shieh2009",
+   "doi": "10.1016/j.eswa.2008.06.003",
+   "source": "crossref",
+   "title": "Applying a complexity-based Choquet integral to evaluate students\u2019 performance",
+   "year": 2009,
+   "container": "Expert Systems with Applications",
+   "type": "journal-article",
+   "first_author": "Shieh",
+   "title_matches": true
+  },
+  {
+   "key": "sulku2019",
+   "doi": "10.21449/ijate.482527",
+   "source": "crossref",
+   "title": "Performance Evaluation Using the Discrete Choquet Integral: Higher Education Sector",
+   "year": 2019,
+   "container": "International Journal of Assessment Tools in Education",
+   "type": "journal-article",
+   "first_author": "S\u00dcLK\u00dc",
+   "title_matches": true
+  },
+  {
+   "key": "havlicek2019",
+   "doi": "10.1038/s41586-019-0980-2",
+   "source": "crossref",
+   "title": "Supervised learning with quantum-enhanced feature spaces",
+   "year": 2019,
+   "container": "Nature",
+   "type": "journal-article",
+   "first_author": "Havl\u00ed\u010dek",
+   "title_matches": true
+  },
+  {
+   "key": "schuld2019",
+   "doi": "10.1103/PhysRevLett.122.040504",
+   "source": "crossref",
+   "title": "Quantum Machine Learning in Feature Hilbert Spaces",
+   "year": 2019,
+   "container": "Physical Review Letters",
+   "type": "journal-article",
+   "first_author": "Schuld",
+   "title_matches": true
+  },
+  {
+   "key": "huang2021",
+   "doi": "10.1038/s41467-021-22539-9",
+   "source": "crossref",
+   "title": "Power of data in quantum machine learning",
+   "year": 2021,
+   "container": "Nature Communications",
+   "type": "journal-article",
+   "first_author": "Huang",
+   "title_matches": true
+  },
+  {
+   "key": "thanasilp2024",
+   "doi": "10.1038/s41467-024-49287-w",
+   "source": "crossref",
+   "title": "Exponential concentration in quantum kernel methods",
+   "year": 2024,
+   "container": "Nature Communications",
+   "type": "journal-article",
+   "first_author": "Thanasilp",
+   "title_matches": true
+  },
+  {
+   "key": "shaydulin2022",
+   "doi": "10.1103/PhysRevA.106.042407",
+   "source": "crossref",
+   "title": "Importance of kernel bandwidth in quantum machine learning",
+   "year": 2022,
+   "container": "Physical Review A",
+   "type": "journal-article",
+   "first_author": "Shaydulin",
+   "title_matches": true
+  },
+  {
+   "key": "schuld2022",
+   "doi": "10.1103/PRXQuantum.3.030101",
+   "source": "crossref",
+   "title": "Is Quantum Advantage the Right Goal for Quantum Machine Learning?",
+   "year": 2022,
+   "container": "PRX Quantum",
+   "type": "journal-article",
+   "first_author": "Schuld",
+   "title_matches": true
+  },
+  {
+   "key": "cerezo2022",
+   "doi": "10.1038/s43588-022-00311-3",
+   "source": "crossref",
+   "title": "Challenges and opportunities in quantum machine learning",
+   "year": 2022,
+   "container": "Nature Computational Science",
+   "type": "journal-article",
+   "first_author": "Cerezo",
+   "title_matches": true
+  },
+  {
+   "key": "huangqfsvm2023",
+   "doi": "10.32604/csse.2023.032190",
+   "source": "crossref",
+   "title": "Quantum Fuzzy Support Vector Machine for Binary Classification",
+   "year": 2023,
+   "container": "Computer Systems Science and Engineering",
+   "type": "journal-article",
+   "first_author": "Huang",
+   "title_matches": true
+  },
+  {
+   "key": "ramospulido2025",
+   "doi": "10.5220/0013154500003890",
+   "source": "crossref",
+   "title": "Implementation of Quantum Machine Learning on Educational Data",
+   "year": 2025,
+   "container": "Proceedings of the 17th International Conference on Agents and Artificial Intelligence",
+   "type": "proceedings-article",
+   "first_author": "Ramos-Pulido",
+   "title_matches": true
+  },
+  {
+   "key": "kapoor2023",
+   "doi": "10.1016/j.patter.2023.100804",
+   "source": "crossref",
+   "title": "Leakage and the reproducibility crisis in machine-learning-based science",
+   "year": 2023,
+   "container": "Patterns",
+   "type": "journal-article",
+   "first_author": "Kapoor",
+   "title_matches": true
+  },
+  {
+   "key": "kaufman2012",
+   "doi": "10.1145/2382577.2382579",
+   "source": "crossref",
+   "title": "Leakage in data mining",
+   "year": 2012,
+   "container": "ACM Transactions on Knowledge Discovery from Data",
+   "type": "journal-article",
+   "first_author": "Kaufman",
+   "title_matches": true
+  },
+  {
+   "key": "vabalas2019",
+   "doi": "10.1371/journal.pone.0224365",
+   "source": "crossref",
+   "title": "Machine learning algorithm validation with a limited sample size",
+   "year": 2019,
+   "container": "PLOS ONE",
+   "type": "journal-article",
+   "first_author": "Vabalas",
+   "title_matches": true
+  },
+  {
+   "key": "varma2006",
+   "doi": "10.1186/1471-2105-7-91",
+   "source": "crossref",
+   "title": "Bias in error estimation when using cross-validation for model selection",
+   "year": 2006,
+   "container": "BMC Bioinformatics",
+   "type": "journal-article",
+   "first_author": "Varma",
+   "title_matches": true
+  },
+  {
+   "key": "nadeau2003",
+   "doi": "10.1023/A:1024068626366",
+   "source": "crossref",
+   "title": "Inference for the Generalization Error",
+   "year": 2003,
+   "container": "Machine Learning",
+   "type": "journal-article",
+   "first_author": "Nadeau",
+   "title_matches": true
+  },
+  {
+   "key": "bouckaert2004",
+   "doi": "10.1007/978-3-540-24775-3_3",
+   "source": "crossref",
+   "title": "Evaluating the Replicability of Significance Tests for Comparing Learning Algorithms",
+   "year": 2004,
+   "container": "Lecture Notes in Computer Science",
+   "type": "book-chapter",
+   "first_author": "Bouckaert",
+   "title_matches": true
+  },
+  {
+   "key": "corani2015",
+   "doi": "10.1007/s10994-015-5486-z",
+   "source": "crossref",
+   "title": "A Bayesian approach for comparing cross-validated algorithms on multiple data sets",
+   "year": 2015,
+   "container": "Machine Learning",
+   "type": "journal-article",
+   "first_author": "Corani",
+   "title_matches": true
+  },
+  {
+   "key": "chicco2020",
+   "doi": "10.1186/s12864-019-6413-7",
+   "source": "crossref",
+   "title": "The advantages of the Matthews correlation coefficient (MCC) over F1 score and accuracy in binary classification evaluation",
+   "year": 2020,
+   "container": "BMC Genomics",
+   "type": "journal-article",
+   "first_author": "Chicco",
+   "title_matches": true
+  },
+  {
+   "key": "saito2015",
+   "doi": "10.1371/journal.pone.0118432",
+   "source": "crossref",
+   "title": "The Precision-Recall Plot Is More Informative than the ROC Plot When Evaluating Binary Classifiers on Imbalanced Datasets",
+   "year": 2015,
+   "container": "PLOS ONE",
+   "type": "journal-article",
+   "first_author": "Saito",
+   "title_matches": true
+  },
+  {
+   "key": "cover2006",
+   "doi": "10.1002/047174882X",
+   "source": "crossref",
+   "title": "Elements of Information Theory",
+   "year": 2005,
+   "container": "",
+   "type": "monograph",
+   "first_author": "Cover",
+   "title_matches": true
+  },
+  {
+   "key": "virtanen2020",
+   "doi": "10.1038/s41592-019-0686-2",
+   "source": "crossref",
+   "title": "SciPy 1.0: fundamental algorithms for scientific computing in Python",
+   "year": 2020,
+   "container": "Nature Methods",
+   "type": "journal-article",
+   "first_author": "Virtanen",
+   "title_matches": true
+  },
+  {
+   "key": "harris2020",
+   "doi": "10.1038/s41586-020-2649-2",
+   "source": "crossref",
+   "title": "Array programming with NumPy",
+   "year": 2020,
+   "container": "Nature",
+   "type": "journal-article",
+   "first_author": "Harris",
+   "title_matches": true
+  },
+  {
+   "key": "efron1994",
+   "doi": "10.1201/9780429246593",
+   "source": "crossref",
+   "title": "An Introduction to the Bootstrap",
+   "year": 1994,
+   "container": "",
+   "type": "book",
+   "first_author": "Efron",
+   "title_matches": true
+  },
+  {
+   "key": "gebru2021",
+   "doi": "10.1145/3458723",
+   "source": "crossref",
+   "title": "Datasheets for datasets",
+   "year": 2021,
+   "container": "Communications of the ACM",
+   "type": "journal-article",
+   "first_author": "Gebru",
+   "title_matches": true
+  },
+  {
+   "key": "yilmaz2020",
+   "doi": "10.1007/978-3-030-35249-3_76",
+   "source": "crossref",
+   "title": "Student Performance Classification Using Artificial Intelligence Techniques",
+   "year": 2019,
+   "container": "Advances in Intelligent Systems and Computing",
+   "type": "book-chapter",
+   "first_author": "Y\u0131lmaz",
+   "title_matches": true
+  },
+  {
+   "key": "islam2020diabetes",
+   "doi": "10.1007/978-981-13-8798-2_12",
+   "source": "crossref",
+   "title": "Likelihood Prediction of Diabetes at Early Stage Using Data Mining Techniques",
+   "year": 2019,
+   "container": "Advances in Intelligent Systems and Computing",
+   "type": "book-chapter",
+   "first_author": "Islam",
+   "title_matches": true
+  },
+  {
+   "key": "romero2020",
+   "doi": "10.1002/widm.1355",
+   "source": "crossref",
+   "title": "Educational data mining and learning analytics: An updated survey",
+   "year": 2020,
+   "container": "WIREs Data Mining and Knowledge Discovery",
+   "type": "journal-article",
+   "first_author": "Romero",
+   "title_matches": true
+  },
+  {
+   "key": "polyzou2019",
+   "doi": "10.1109/TLT.2019.2913358",
+   "source": "crossref",
+   "title": "Feature Extraction for Next-Term Prediction of Poor Student Performance",
+   "year": 2019,
+   "container": "IEEE Transactions on Learning Technologies",
+   "type": "journal-article",
+   "first_author": "Polyzou",
+   "title_matches": true
+  },
+  {
+   "key": "cristianini2001",
+   "doi": "10.7551/mitpress/1120.003.0052",
+   "source": "crossref",
+   "title": "On Kernel-Target Alignment",
+   "year": 2002,
+   "container": "Advances in Neural Information Processing Systems 14",
+   "type": "book-chapter",
+   "first_author": "Cristianini",
+   "title_matches": true
+  },
+  {
+   "key": "kuzilek2017",
+   "doi": "10.1038/sdata.2017.171",
+   "source": "crossref",
+   "title": "Open University Learning Analytics dataset",
+   "year": 2017,
+   "container": "Scientific Data",
+   "type": "journal-article",
+   "first_author": "Kuzilek",
+   "title_matches": true
+  },
+  {
+   "key": "floreza2025",
+   "doi": "10.1088/2058-9565/ade7ad",
+   "source": "crossref",
+   "title": "On the similarity of bandwidth-tuned quantum kernels and classical kernels",
+   "year": 2025,
+   "container": "Quantum Science and Technology",
+   "type": "journal-article",
+   "first_author": "Fl\u00f3rez-Ablan",
+   "title_matches": true
+  },
+  {
+   "key": "theerens2025",
+   "doi": "10.1016/j.patcog.2025.112424",
+   "source": "crossref",
+   "title": "Feature subset weighting for distance-based supervised learning",
+   "year": 2026,
+   "container": "Pattern Recognition",
+   "type": "journal-article",
+   "first_author": "Theerens",
+   "title_matches": true
+  },
+  {
+   "key": "cavus2024",
+   "doi": "10.21031/epod.1526704",
+   "source": "crossref",
+   "title": "An Effect Analysis of the Balancing Techniques on the Counterfactual Explanations of Student Success Prediction Models",
+   "year": 2024,
+   "container": "E\u011fitimde ve Psikolojide \u00d6l\u00e7me ve De\u011ferlendirme Dergisi",
+   "type": "journal-article",
+   "first_author": "\u00c7avu\u015f",
+   "title_matches": true
+  },
+  {
+   "key": "uci856",
+   "doi": "10.24432/C51G82",
+   "source": "datacite",
+   "title": "Higher Education Students Performance Evaluation",
+   "year": 2019,
+   "title_matches": true
+  },
+  {
+   "key": "uci320",
+   "doi": "10.24432/C5TG7T",
+   "source": "datacite",
+   "title": "Student Performance",
+   "year": 2008,
+   "title_matches": true
+  },
+  {
+   "key": "uci529",
+   "doi": "10.24432/C5VG8H",
+   "source": "datacite",
+   "title": "Early Stage Diabetes Risk Prediction",
+   "year": 2020,
+   "title_matches": true
+  },
+  {
+   "key": "uci349",
+   "doi": "10.24432/C5KK69",
+   "source": "datacite",
+   "title": "Open University Learning Analytics dataset",
+   "year": 2015,
+   "title_matches": true
+  },
+  {
+   "key": "javadi2024",
+   "arxiv": "2405.08810",
+   "source": "datacite (arXiv DOI)",
+   "title": "Quantum computing with Qiskit",
+   "year": "2024",
+   "title_matches": true
+  },
+  {
+   "key": "hqfnn2025",
+   "arxiv": "2506.11146",
+   "source": "datacite (arXiv DOI)",
+   "title": "HQFNN: A Compact Quantum-Fuzzy Neural Network for Accurate Image Classification",
+   "year": "2025",
+   "title_matches": true
+  },
+  {
+   "key": "kubler2021",
+   "page": "https://proceedings.neurips.cc/paper_files/paper/2021/file/69adc1e107f7f7d035d7baf04342e1ca-Bibtex.bib",
+   "source": "publisher page",
+   "title_matches": true,
+   "title": "inductive bias of quantum kernels"
+  },
+  {
+   "key": "northcutt2021",
+   "page": "https://datasets-benchmarks-proceedings.neurips.cc/paper_files/paper/2021/file/f2217062e9a397a1dca429e7d70bc6ca-Bibtex-round1.bib",
+   "source": "publisher page",
+   "title_matches": true,
+   "title": "pervasive label errors"
+  },
+  {
+   "key": "canatar2023",
+   "page": "https://jmlr.org/tmlr/papers/bib/A1N2qp4yAq.bib",
+   "source": "publisher page",
+   "title_matches": true,
+   "title": "bandwidth enables generalization"
+  }
+ ],
+ "manual_entries_without_registry_or_publisher_record": [
+  "sugeno1974",
+  "murofushi1993"
+ ],
+ "dataset_keys": [
+  "uci856",
+  "uci320",
+  "uci529",
+  "uci349",
+  "kaggle_student_classification",
+  "kaggle_haseeb",
+  "kaggle_pcos"
+ ]
+}

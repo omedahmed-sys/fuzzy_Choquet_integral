@@ -1,0 +1,13 @@
+# Versions used for the reported results (Python 3.14, Windows 10)
+numpy==2.4.6
+scipy==1.18.0
+pandas==3.0.3
+scikit-learn==1.9.0
+joblib==1.5.3
+matplotlib==3.11.0
+openpyxl
+qiskit==2.6.2
+python-docx==1.2.0
+pypandoc-binary==1.17
+# optional: GPU backend for the state-vector kernel (CUDA 12)
+cupy-cuda12x==14.2.0

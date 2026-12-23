@@ -1,0 +1,46 @@
+{
+  "device": "NVIDIA GeForce RTX 4060 (8.0 GB), CuPy 14.2.0",
+  "gpu_available": true,
+  "rows": [
+    {
+      "qubits": 4,
+      "points": 250,
+      "cpu_seconds": 0.01,
+      "gpu_seconds": 0.004,
+      "speedup": 2.3,
+      "max_abs_difference": 1.7763568394002505e-15
+    },
+    {
+      "qubits": 8,
+      "points": 250,
+      "cpu_seconds": 0.008,
+      "gpu_seconds": 0.005,
+      "speedup": 1.8,
+      "max_abs_difference": 9.103828801926284e-15
+    },
+    {
+      "qubits": 12,
+      "points": 250,
+      "cpu_seconds": 0.368,
+      "gpu_seconds": 0.027,
+      "speedup": 13.7,
+      "max_abs_difference": 1.554312234475219e-14
+    },
+    {
+      "qubits": 14,
+      "points": 250,
+      "cpu_seconds": 1.766,
+      "gpu_seconds": 0.119,
+      "speedup": 14.8,
+      "max_abs_difference": 3.530509218307998e-14
+    },
+    {
+      "qubits": 16,
+      "points": 250,
+      "cpu_seconds": 7.644,
+      "gpu_seconds": 0.525,
+      "speedup": 14.6,
+      "max_abs_difference": 1.580957587066223e-13
+    }
+  ]
+}

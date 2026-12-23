@@ -1,0 +1,113 @@
+[
+  {
+    "name": "uci856_hesp",
+    "url": "https://archive.ics.uci.edu/static/public/856/higher+education+students+performance+evaluation.zip",
+    "http_status": 200,
+    "content_type": null,
+    "bytes": 2212,
+    "sha256": "bbf757cd90b8312e9bfadb9192b05413f939a7c20e5f880a0d7e97064fecf557",
+    "files": [
+      "DATA (1).csv"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "uci320_student_performance",
+    "url": "https://archive.ics.uci.edu/static/public/320/student+performance.zip",
+    "http_status": 200,
+    "content_type": null,
+    "bytes": 40735,
+    "sha256": "82ae9d66437b9808df42e8c89d2bb179c46e9cfbcf06f38abc1d20b3b747e177",
+    "files": [
+      ".student.zip_old",
+      "student.zip",
+      "student.zip::student-mat.csv",
+      "student.zip::student-por.csv",
+      "student.zip::student-merge.R",
+      "student.zip::student.txt"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "uci529_early_diabetes",
+    "url": "https://archive.ics.uci.edu/static/public/529/early+stage+diabetes+risk+prediction+dataset.zip",
+    "http_status": 200,
+    "content_type": null,
+    "bytes": 34828,
+    "sha256": "67594c0f11257688b57493798e70737b7156ba37a2e6ac75507ae3a35221a388",
+    "files": [
+      "diabetes_data_upload.csv"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "kaggle_student_classification",
+    "url": "https://www.kaggle.com/api/v1/datasets/download/jacksondivakarr/student-classification-dataset",
+    "http_status": 200,
+    "content_type": "application/zip",
+    "bytes": 15528,
+    "sha256": "6c4ccce99b472e2f7218ae514815835cb57e13c61d4cbde29b8ded225ff6c995",
+    "files": [
+      "student.csv",
+      "student.xlsx"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "kaggle_students_performance_joebeach",
+    "url": "https://www.kaggle.com/api/v1/datasets/download/joebeachcapital/students-performance",
+    "http_status": 200,
+    "content_type": "application/zip",
+    "bytes": 5366,
+    "sha256": "100b0a99ddba3e599855e540a0b8fd7692977a20df33eec39ed524e37c1512ea",
+    "files": [
+      "StudentsPerformance_with_headers.csv",
+      "highereducationstudentsperformanceevaluation/DATA (1).csv"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "kaggle_haseeb_student_performance",
+    "url": "https://www.kaggle.com/api/v1/datasets/download/haseebindata/student-performance-predictions",
+    "http_status": 200,
+    "content_type": "application/zip",
+    "bytes": 21070,
+    "sha256": "e26b6f13f0edab314a2949fdf962ed2945d23443659bf2790b809165797b9c61",
+    "files": [
+      "student_performance_updated_1000.csv"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "kaggle_pcos",
+    "url": "https://www.kaggle.com/api/v1/datasets/download/prasoonkottarathil/polycystic-ovary-syndrome-pcos",
+    "http_status": 200,
+    "content_type": "application/zip",
+    "bytes": 122546,
+    "sha256": "380ce7ff504cb8aa89349a251c64841a09aadbfe410627df94e6a62e67a23891",
+    "files": [
+      "PCOS_data_without_infertility.xlsx",
+      "PCOS_infertility.csv"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "uci349_oulad",
+    "url": "https://archive.ics.uci.edu/static/public/349/open+university+learning+analytics+dataset.zip",
+    "http_status": 200,
+    "content_type": null,
+    "bytes": 46748244,
+    "sha256": "f2ed1902616c1fe8d2824d872c0b7d2d72be435bf0124d077044fe4be2c6d3e4",
+    "files": [
+      "assessments.csv",
+      "courses.csv",
+      "studentAssessment.csv",
+      "studentInfo.csv",
+      "studentRegistration.csv",
+      "studentVle.csv",
+      "vle.csv",
+      "OULAD.names"
+    ],
+    "status": "ok"
+  }
+]

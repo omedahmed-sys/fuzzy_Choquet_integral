@@ -1,0 +1,386 @@
+{
+  "n_rows": 145,
+  "uci_original_equals_headed_mirror": true,
+  "columns": [
+    {
+      "kaggle_column": "Student_Age",
+      "best_uci_column": "Student Age",
+      "best_uci_position": 1,
+      "purity_best": 0.6207,
+      "runner_up": "COURSE ID",
+      "purity_runner_up": 0.4897,
+      "value_map_best": {
+        "1": {
+          "18": 65
+        },
+        "2": {
+          "19": 17,
+          "20": 15,
+          "21": 21,
+          "22": 17
+        },
+        "3": {
+          "23": 1,
+          "24": 4,
+          "25": 3,
+          "26": 2
+        }
+      }
+    },
+    {
+      "kaggle_column": "Sex",
+      "best_uci_column": "Sex",
+      "best_uci_position": 2,
+      "purity_best": 1.0,
+      "runner_up": "COURSE ID",
+      "purity_runner_up": 0.8,
+      "value_map_best": {
+        "1": {
+          "Female": 58
+        },
+        "2": {
+          "Male": 87
+        }
+      }
+    },
+    {
+      "kaggle_column": "High_School_Type",
+      "best_uci_column": "Graduated high-school type",
+      "best_uci_position": 3,
+      "purity_best": 1.0,
+      "runner_up": "Mother\u00e2\u0080\u0099s education",
+      "purity_runner_up": 0.7241,
+      "value_map_best": {
+        "1": {
+          "Private": 25
+        },
+        "2": {
+          "State": 103
+        },
+        "3": {
+          "Other": 17
+        }
+      }
+    },
+    {
+      "kaggle_column": "Scholarship",
+      "best_uci_column": "Scholarship type",
+      "best_uci_position": 4,
+      "purity_best": 1.0,
+      "runner_up": "COURSE ID",
+      "purity_runner_up": 0.6483,
+      "value_map_best": {
+        "1": {
+          "NA": 1
+        },
+        "2": {
+          "25%": 3
+        },
+        "3": {
+          "50%": 76
+        },
+        "4": {
+          "75%": 42
+        },
+        "5": {
+          "100%": 23
+        }
+      }
+    },
+    {
+      "kaggle_column": "Additional_Work",
+      "best_uci_column": "Additional work",
+      "best_uci_position": 5,
+      "purity_best": 1.0,
+      "runner_up": "Student Age",
+      "purity_runner_up": 0.6897,
+      "value_map_best": {
+        "1": {
+          "Yes": 49
+        },
+        "2": {
+          "No": 96
+        }
+      }
+    },
+    {
+      "kaggle_column": "Sports_activity",
+      "best_uci_column": "Regular artistic or sports activity",
+      "best_uci_position": 6,
+      "purity_best": 1.0,
+      "runner_up": "COURSE ID",
+      "purity_runner_up": 0.6828,
+      "value_map_best": {
+        "1": {
+          "Yes": 58
+        },
+        "2": {
+          "No": 87
+        }
+      }
+    },
+    {
+      "kaggle_column": "Transportation",
+      "best_uci_column": "Do you have a partner",
+      "best_uci_position": 7,
+      "purity_best": 1.0,
+      "runner_up": "Transportation to the university",
+      "purity_runner_up": 0.6414,
+      "value_map_best": {
+        "1": {
+          "Bus": 61
+        },
+        "2": {
+          "Private": 84
+        }
+      },
+      "claimed_uci_column": "Transportation to the university",
+      "purity_claimed": 0.6414,
+      "purity_claimed_permutation_p95": 0.6207
+    },
+    {
+      "kaggle_column": "Weekly_Study_Hours",
+      "best_uci_column": "Total salary if available",
+      "best_uci_position": 8,
+      "purity_best": 1.0,
+      "runner_up": "Scholarship type",
+      "purity_runner_up": 0.6552,
+      "value_map_best": {
+        "1": {
+          "0": 93
+        },
+        "2": {
+          "2": 27
+        },
+        "3": {
+          "12": 16
+        },
+        "4": {
+          "8": 4
+        },
+        "5": {
+          "12": 5
+        }
+      },
+      "claimed_uci_column": "Weekly study hours",
+      "purity_claimed": 0.6414,
+      "purity_claimed_permutation_p95": 0.6552
+    },
+    {
+      "kaggle_column": "Attendance",
+      "best_uci_column": "Transportation to the university",
+      "best_uci_position": 9,
+      "purity_best": 1.0,
+      "runner_up": "Accommodation type in Cyprus",
+      "purity_runner_up": 0.7172,
+      "value_map_best": {
+        "1": {
+          "Always": 98
+        },
+        "2": {
+          "Sometimes": 25
+        },
+        "3": {
+          "3": 1
+        },
+        "4": {
+          "Never": 21
+        }
+      },
+      "claimed_uci_column": "Attendance to classes",
+      "purity_claimed": 0.6759,
+      "purity_claimed_permutation_p95": 0.6759
+    },
+    {
+      "kaggle_column": "Reading",
+      "best_uci_column": "Accommodation type in Cyprus",
+      "best_uci_position": 10,
+      "purity_best": 1.0,
+      "runner_up": "Transportation to the university",
+      "purity_runner_up": 0.7172,
+      "value_map_best": {
+        "1": {
+          "Yes": 68
+        },
+        "2": {
+          "No": 49
+        },
+        "3": {
+          "No": 27
+        },
+        "4": {
+          "Yes": 1
+        }
+      },
+      "claimed_uci_column": "Reading frequency",
+      "purity_claimed": 0.5517,
+      "purity_claimed_permutation_p95": 0.5862
+    },
+    {
+      "kaggle_column": "Notes",
+      "best_uci_column": "Mother\u00e2\u0080\u0099s education",
+      "best_uci_position": 11,
+      "purity_best": 1.0,
+      "runner_up": "GRADE",
+      "purity_runner_up": 0.6207,
+      "value_map_best": {
+        "1": {
+          "Yes": 54
+        },
+        "2": {
+          "No": 27
+        },
+        "3": {
+          "No": 39
+        },
+        "4": {
+          "Yes": 21
+        },
+        "5": {
+          "Yes": 2
+        },
+        "6": {
+          "6": 2
+        }
+      },
+      "claimed_uci_column": "Taking notes in classes",
+      "purity_claimed": 0.5448,
+      "purity_claimed_permutation_p95": 0.5793
+    },
+    {
+      "kaggle_column": "Listening_in_Class",
+      "best_uci_column": "Father\u00e2\u0080\u0099s education ",
+      "best_uci_position": 12,
+      "purity_best": 1.0,
+      "runner_up": "Mother\u00e2\u0080\u0099s education",
+      "purity_runner_up": 0.6483,
+      "value_map_best": {
+        "1": {
+          "Yes": 29
+        },
+        "2": {
+          "No": 36
+        },
+        "3": {
+          "Yes": 46
+        },
+        "4": {
+          "No": 28
+        },
+        "5": {
+          "No": 5
+        },
+        "6": {
+          "6": 1
+        }
+      },
+      "claimed_uci_column": "Listening in classes",
+      "purity_claimed": 0.5517,
+      "purity_claimed_permutation_p95": 0.5862
+    },
+    {
+      "kaggle_column": "Project_work",
+      "best_uci_column": "Number of sisters/brothers",
+      "best_uci_position": 13,
+      "purity_best": 1.0,
+      "runner_up": "Mother\u00e2\u0080\u0099s occupation",
+      "purity_runner_up": 0.6966,
+      "value_map_best": {
+        "1": {
+          "Yes": 27
+        },
+        "2": {
+          "Yes": 45
+        },
+        "3": {
+          "No": 26
+        },
+        "4": {
+          "No": 23
+        },
+        "5": {
+          "No": 24
+        }
+      },
+      "claimed_uci_column": "Impact of your projects/activities on your success",
+      "purity_claimed": 0.5517,
+      "purity_claimed_permutation_p95": 0.5517
+    },
+    {
+      "kaggle_column": "Grade",
+      "best_uci_column": "GRADE",
+      "best_uci_position": 32,
+      "purity_best": 1.0,
+      "runner_up": "COURSE ID",
+      "purity_runner_up": 0.4138,
+      "value_map_best": {
+        "0": {
+          "Fail": 8
+        },
+        "1": {
+          "AA": 35
+        },
+        "2": {
+          "BA": 24
+        },
+        "3": {
+          "BB": 21
+        },
+        "4": {
+          "CB": 10
+        },
+        "5": {
+          "CC": 17
+        },
+        "6": {
+          "DC": 13
+        },
+        "7": {
+          "DD": 17
+        }
+      }
+    }
+  ],
+  "grade": {
+    "uci_code_to_kaggle_label": {
+      "0": {
+        "Fail": 8
+      },
+      "1": {
+        "AA": 35
+      },
+      "2": {
+        "BA": 24
+      },
+      "3": {
+        "BB": 21
+      },
+      "4": {
+        "CB": 10
+      },
+      "5": {
+        "CC": 17
+      },
+      "6": {
+        "DC": 13
+      },
+      "7": {
+        "DD": 17
+      }
+    },
+    "uci_documented_coding": "0: Fail, 1: DD, 2: DC, 3: CC, 4: CB, 5: BB, 6: BA, 7: AA",
+    "spearman_GRADE_vs_last_semester_GPA": [
+      0.351,
+      1.518628856835046e-05
+    ],
+    "spearman_GRADE_vs_expected_GPA": [
+      0.272,
+      0.0009357534515939682
+    ],
+    "spearman_GRADE_vs_last_semester_GPA_excluding_fail": [
+      0.309,
+      0.00023587952669891686
+    ]
+  },
+  "uci_variable_documentation": null
+}

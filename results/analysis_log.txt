@@ -1,0 +1,60 @@
+﻿metric implementations agree with scikit-learn on 300 random cases (including ties)
+merged the 16-qubit GPU pipelines into diabetes|B: ['RAW|QSVM', 'RAW|QSVM-1024']
+16 runs, 3112 metric rows, 495 comparisons
+cortez_mat             A  2add: lam=1e-02 tau=0.67 shapley CIs excluding 1/n: 0/8  interactions excluding 0: 0/28
+cortez_mat             B  2add: lam=1e-04 tau=0.63 shapley CIs excluding 1/n: 0/8  interactions excluding 0: 0/28
+cortez_por             A  2add: lam=1e-01 tau=0.77 shapley CIs excluding 1/n: 1/8  interactions excluding 0: 0/28
+cortez_por             B  2add: lam=1e-01 tau=0.77 shapley CIs excluding 1/n: 2/8  interactions excluding 0: 0/28
+diabetes               A  2add: lam=1e-02 tau=0.77 shapley CIs excluding 1/n: 6/14  interactions excluding 0: 0/91
+diabetes               B  2add: lam=1e-02 tau=0.76 shapley CIs excluding 1/n: 6/14  interactions excluding 0: 0/91
+diabetes_raw           A  2add: lam=1e-04 tau=0.81 shapley CIs excluding 1/n: 6/14  interactions excluding 0: 10/91
+diabetes_raw           B  2add: lam=1e-04 tau=0.73 shapley CIs excluding 1/n: 8/14  interactions excluding 0: 7/91
+hesp_at_risk           A  2add: lam=1e-01 tau=0.71 shapley CIs excluding 1/n: 0/5  interactions excluding 0: 0/10
+hesp_at_risk           B  2add: lam=1e-02 tau=0.64 shapley CIs excluding 1/n: 0/5  interactions excluding 0: 0/10
+hesp_below_median      A  2add: lam=1e-01 tau=0.70 shapley CIs excluding 1/n: 0/5  interactions excluding 0: 0/10
+hesp_below_median      B  2add: lam=1e-01 tau=0.77 shapley CIs excluding 1/n: 0/5  interactions excluding 0: 0/10
+hesp_fail              A  2add: lam=1e-04 tau=0.66 shapley CIs excluding 1/n: 0/5  interactions excluding 0: 0/10
+hesp_fail              B  2add: lam=1e-01 tau=0.69 shapley CIs excluding 1/n: 0/5  interactions excluding 0: 0/10
+pcos                   A  2add: lam=1e-02 tau=0.84 shapley CIs excluding 1/n: 4/8  interactions excluding 0: 0/28
+pcos                   B  2add: lam=1e-01 tau=0.87 shapley CIs excluding 1/n: 6/8  interactions excluding 0: 0/28
+             task                       kernel  qubits  bandwidth  offdiag_mean  offdiag_var  alignment  effective_rank
+     hesp_at_risk            RBF (gamma = 1/n)       0        NaN        0.6689       0.0216     0.0208          3.7288
+     hesp_at_risk ZZ fidelity (raw indicators)       5     0.2500        0.1493       0.0611     0.0247         15.7177
+     hesp_at_risk ZZ fidelity (raw indicators)       5     0.5000        0.1480       0.0562     0.0240         16.8092
+     hesp_at_risk ZZ fidelity (raw indicators)       5     1.0000        0.1536       0.0580     0.0226         16.2467
+     hesp_at_risk ZZ fidelity (raw indicators)       5     1.5708        0.1392       0.0663     0.0292         15.1588
+       cortez_por            RBF (gamma = 1/n)       0        NaN        0.7309       0.0131     0.0267          3.4675
+       cortez_por ZZ fidelity (raw indicators)       8     0.2500        0.1260       0.0374     0.0143         36.0648
+       cortez_por ZZ fidelity (raw indicators)       8     0.5000        0.1421       0.0459     0.0131         29.8477
+       cortez_por ZZ fidelity (raw indicators)       8     1.0000        0.0897       0.0380     0.0158         38.4628
+       cortez_por ZZ fidelity (raw indicators)       8     1.5708        0.0762       0.0371     0.0165         40.0169
+       cortez_mat            RBF (gamma = 1/n)       0        NaN        0.7097       0.0132     0.0161          3.7551
+       cortez_mat ZZ fidelity (raw indicators)       8     0.2500        0.1120       0.0289     0.0152         40.9190
+       cortez_mat ZZ fidelity (raw indicators)       8     0.5000        0.1186       0.0355     0.0124         34.9322
+       cortez_mat ZZ fidelity (raw indicators)       8     1.0000        0.0751       0.0289     0.0155         44.1210
+       cortez_mat ZZ fidelity (raw indicators)       8     1.5708        0.0690       0.0288     0.0155         45.1655
+             pcos            RBF (gamma = 1/n)       0        NaN        0.6476       0.0173     0.2675          4.8270
+             pcos ZZ fidelity (raw indicators)       8     0.2500        0.1283       0.0286     0.0876         61.1587
+             pcos ZZ fidelity (raw indicators)       8     0.5000        0.1211       0.0334     0.1081         48.9745
+             pcos ZZ fidelity (raw indicators)       8     1.0000        0.0886       0.0280     0.0943         66.7673
+             pcos ZZ fidelity (raw indicators)       8     1.5708        0.0686       0.0291     0.0928         69.3504
+         diabetes            RBF (gamma = 1/n)       0        NaN        0.6375       0.0107     0.3130          6.1059
+         diabetes ZZ fidelity (raw indicators)      14     0.2500        0.0465       0.0121     0.1236        125.9093
+         diabetes ZZ fidelity (raw indicators)      14     0.5000        0.0416       0.0071     0.1419        142.6591
+         diabetes ZZ fidelity (raw indicators)      14     1.0000        0.0378       0.0062     0.1250        155.8900
+         diabetes ZZ fidelity (raw indicators)      14     1.5708        0.0240       0.0057     0.1350        159.4103
+        hesp_fail            RBF (gamma = 1/n)       0        NaN        0.6689       0.0216     0.0396          3.7288
+        hesp_fail ZZ fidelity (raw indicators)       5     0.2500        0.1493       0.0611     0.0290         15.7177
+        hesp_fail ZZ fidelity (raw indicators)       5     0.5000        0.1480       0.0562     0.0296         16.8092
+        hesp_fail ZZ fidelity (raw indicators)       5     1.0000        0.1536       0.0580     0.0259         16.2467
+        hesp_fail ZZ fidelity (raw indicators)       5     1.5708        0.1392       0.0663     0.0289         15.1588
+hesp_below_median            RBF (gamma = 1/n)       0        NaN        0.6689       0.0216     0.0400          3.7288
+hesp_below_median ZZ fidelity (raw indicators)       5     0.2500        0.1493       0.0611     0.0280         15.7177
+hesp_below_median ZZ fidelity (raw indicators)       5     0.5000        0.1480       0.0562     0.0263         16.8092
+hesp_below_median ZZ fidelity (raw indicators)       5     1.0000        0.1536       0.0580     0.0223         16.2467
+hesp_below_median ZZ fidelity (raw indicators)       5     1.5708        0.1392       0.0663     0.0251         15.1588
+     diabetes_raw            RBF (gamma = 1/n)       0        NaN        0.6439       0.0129     0.3633          5.7157
+     diabetes_raw ZZ fidelity (raw indicators)      14     0.2500        0.0528       0.0203     0.1566         97.7094
+     diabetes_raw ZZ fidelity (raw indicators)      14     0.5000        0.0540       0.0167     0.1709        107.3152
+     diabetes_raw ZZ fidelity (raw indicators)      14     1.0000        0.0533       0.0161     0.1517        115.6315
+     diabetes_raw ZZ fidelity (raw indicators)      14     1.5708        0.0365       0.0158     0.1685        118.1808

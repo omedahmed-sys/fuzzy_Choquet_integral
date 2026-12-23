@@ -1,0 +1,4 @@
+﻿GPU: NVIDIA GeForce RTX 4060 (8.0 GB), CuPy 14.2.0 | qubit budget: 16
+RAW|QSVM: AUROC 0.8643
+RAW|QSVM-1024: AUROC 0.8589
+548 s on the GPU for 100 outer folds (1,600 kernel builds at 16 qubits)

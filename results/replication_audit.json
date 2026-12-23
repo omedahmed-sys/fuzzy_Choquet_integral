@@ -1,0 +1,1334 @@
+{
+  "n": 145,
+  "paper_table9": {
+    "SVM": {
+      "ML": 0.65,
+      "FML-3V": 0.99,
+      "FML-4V": 0.97,
+      "QML": 0.87,
+      "FQML-3V": 0.98,
+      "FQML-4V": 0.88
+    },
+    "KNN": {
+      "ML": 0.65,
+      "FML-3V": 0.99,
+      "FML-4V": 0.98,
+      "QML": 0.97,
+      "FQML-3V": 0.77,
+      "FQML-4V": 0.93
+    }
+  },
+  "attainability": {
+    "0.65": {
+      "n_test=43": {
+        "by_rounding": true,
+        "by_truncation": true
+      },
+      "n_test=44": {
+        "by_rounding": false,
+        "by_truncation": true
+      }
+    },
+    "0.77": {
+      "n_test=43": {
+        "by_rounding": true,
+        "by_truncation": false
+      },
+      "n_test=44": {
+        "by_rounding": true,
+        "by_truncation": true
+      }
+    },
+    "0.87": {
+      "n_test=43": {
+        "by_rounding": false,
+        "by_truncation": false
+      },
+      "n_test=44": {
+        "by_rounding": false,
+        "by_truncation": false
+      }
+    },
+    "0.88": {
+      "n_test=43": {
+        "by_rounding": true,
+        "by_truncation": true
+      },
+      "n_test=44": {
+        "by_rounding": false,
+        "by_truncation": true
+      }
+    },
+    "0.93": {
+      "n_test=43": {
+        "by_rounding": true,
+        "by_truncation": true
+      },
+      "n_test=44": {
+        "by_rounding": true,
+        "by_truncation": true
+      }
+    },
+    "0.97": {
+      "n_test=43": {
+        "by_rounding": false,
+        "by_truncation": true
+      },
+      "n_test=44": {
+        "by_rounding": false,
+        "by_truncation": true
+      }
+    },
+    "0.98": {
+      "n_test=43": {
+        "by_rounding": true,
+        "by_truncation": false
+      },
+      "n_test=44": {
+        "by_rounding": true,
+        "by_truncation": false
+      }
+    },
+    "0.99": {
+      "n_test=43": {
+        "by_rounding": false,
+        "by_truncation": false
+      },
+      "n_test=44": {
+        "by_rounding": false,
+        "by_truncation": false
+      }
+    }
+  },
+  "targets": [
+    {
+      "target": "pass = AA",
+      "n_pass": 35,
+      "majority_accuracy": 0.7586,
+      "ceiling RAW (6 features)": 0.869,
+      "ceiling FUSED-3V": 0.8276,
+      "ceiling FUSED-4V": 0.8069
+    },
+    {
+      "target": "pass = AA/BA",
+      "n_pass": 59,
+      "majority_accuracy": 0.5931,
+      "ceiling RAW (6 features)": 0.7793,
+      "ceiling FUSED-3V": 0.731,
+      "ceiling FUSED-4V": 0.7379
+    },
+    {
+      "target": "pass = AA/BA/BB",
+      "n_pass": 80,
+      "majority_accuracy": 0.5517,
+      "ceiling RAW (6 features)": 0.7862,
+      "ceiling FUSED-3V": 0.7379,
+      "ceiling FUSED-4V": 0.7586
+    },
+    {
+      "target": "pass = AA/BA/BB/CB",
+      "n_pass": 90,
+      "majority_accuracy": 0.6207,
+      "ceiling RAW (6 features)": 0.8,
+      "ceiling FUSED-3V": 0.7586,
+      "ceiling FUSED-4V": 0.7793
+    },
+    {
+      "target": "pass = AA/BA/BB/CB/CC",
+      "n_pass": 107,
+      "majority_accuracy": 0.7379,
+      "ceiling RAW (6 features)": 0.8483,
+      "ceiling FUSED-3V": 0.8069,
+      "ceiling FUSED-4V": 0.8345
+    },
+    {
+      "target": "pass = AA/BA/BB/CB/CC/DC",
+      "n_pass": 120,
+      "majority_accuracy": 0.8276,
+      "ceiling RAW (6 features)": 0.8828,
+      "ceiling FUSED-3V": 0.8621,
+      "ceiling FUSED-4V": 0.9034
+    },
+    {
+      "target": "pass = AA/BA/BB/CB/CC/DC/DD",
+      "n_pass": 137,
+      "majority_accuracy": 0.9448,
+      "ceiling RAW (6 features)": 0.9793,
+      "ceiling FUSED-3V": 0.9655,
+      "ceiling FUSED-4V": 0.9793
+    }
+  ],
+  "single_holdout_distribution": {
+    "pass = AA | RAW (6 features) | SVM": {
+      "mean": 0.7594,
+      "sd": 0.0539,
+      "min": 0.6136,
+      "q05": 0.6591,
+      "q95": 0.8409,
+      "max": 0.9318,
+      "share_ge_0.97": 0.0,
+      "share_le_0.66": 0.0505,
+      "n_splits": 2000
+    },
+    "pass = AA | RAW (6 features) | KNN": {
+      "mean": 0.7183,
+      "sd": 0.0537,
+      "min": 0.5227,
+      "q05": 0.6364,
+      "q95": 0.7955,
+      "max": 0.9091,
+      "share_ge_0.97": 0.0,
+      "share_le_0.66": 0.184,
+      "n_splits": 2000
+    },
+    "pass = AA | FUSED-3V | SVM": {
+      "mean": 0.7594,
+      "sd": 0.0539,
+      "min": 0.6136,
+      "q05": 0.6591,
+      "q95": 0.8409,
+      "max": 0.9318,
+      "share_ge_0.97": 0.0,
+      "share_le_0.66": 0.0505,
+      "n_splits": 2000
+    },
+    "pass = AA | FUSED-3V | KNN": {
+      "mean": 0.718,
+      "sd": 0.0574,
+      "min": 0.5,
+      "q05": 0.6136,
+      "q95": 0.8182,
+      "max": 0.9091,
+      "share_ge_0.97": 0.0,
+      "share_le_0.66": 0.198,
+      "n_splits": 2000
+    },
+    "pass = AA | FUSED-4V | SVM": {
+      "mean": 0.7594,
+      "sd": 0.0539,
+      "min": 0.6136,
+      "q05": 0.6591,
+      "q95": 0.8409,
+      "max": 0.9318,
+      "share_ge_0.97": 0.0,
+      "share_le_0.66": 0.0505,
+      "n_splits": 2000
+    },
+    "pass = AA | FUSED-4V | KNN": {
+      "mean": 0.7228,
+      "sd": 0.0568,
+      "min": 0.5455,
+      "q05": 0.6364,
+      "q95": 0.8182,
+      "max": 0.9091,
+      "share_ge_0.97": 0.0,
+      "share_le_0.66": 0.178,
+      "n_splits": 2000
+    },
+    "pass = AA/BA | RAW (6 features) | SVM": {
+      "mean": 0.5661,
+      "sd": 0.0673,
+      "min": 0.3409,
+      "q05": 0.4545,
+      "q95": 0.6818,
+      "max": 0.7955,
+      "share_ge_0.97": 0.0,
+      "share_le_0.66": 0.937,
+      "n_splits": 2000
+    },
+    "pass = AA/BA | RAW (6 features) | KNN": {
+      "mean": 0.5712,
+      "sd": 0.0647,
+      "min": 0.2955,
+      "q05": 0.4545,
+      "q95": 0.6818,
+      "max": 0.7727,
+      "share_ge_0.97": 0.0,
+      "share_le_0.66": 0.9335,
+      "n_splits": 2000
+    },
+    "pass = AA/BA | FUSED-3V | SVM": {
+      "mean": 0.5598,
+      "sd": 0.0605,
+      "min": 0.3636,
+      "q05": 0.4773,
+      "q95": 0.6591,
+      "max": 0.7727,
+      "share_ge_0.97": 0.0,
+      "share_le_0.66": 0.956,
+      "n_splits": 2000
+    },
+    "pass = AA/BA | FUSED-3V | KNN": {
+      "mean": 0.5484,
+      "sd": 0.065,
+      "min": 0.25,
+      "q05": 0.4318,
+      "q95": 0.6591,
+      "max": 0.7955,
+      "share_ge_0.97": 0.0,
+      "share_le_0.66": 0.9745,
+      "n_splits": 2000
+    },
+    "pass = AA/BA | FUSED-4V | SVM": {
+      "mean": 0.557,
+      "sd": 0.0559,
+      "min": 0.3182,
+      "q05": 0.4773,
+      "q95": 0.6364,
+      "max": 0.7273,
+      "share_ge_0.97": 0.0,
+      "share_le_0.66": 0.985,
+      "n_splits": 2000
+    },
+    "pass = AA/BA | FUSED-4V | KNN": {
+      "mean": 0.538,
+      "sd": 0.0691,
+      "min": 0.2727,
+      "q05": 0.4091,
+      "q95": 0.6364,
+      "max": 0.7727,
+      "share_ge_0.97": 0.0,
+      "share_le_0.66": 0.981,
+      "n_splits": 2000
+    },
+    "pass = AA/BA/BB | RAW (6 features) | SVM": {
+      "mean": 0.5236,
+      "sd": 0.0688,
+      "min": 0.2955,
+      "q05": 0.4091,
+      "q95": 0.6364,
+      "max": 0.7955,
+      "share_ge_0.97": 0.0,
+      "share_le_0.66": 0.9805,
+      "n_splits": 2000
+    },
+    "pass = AA/BA/BB | RAW (6 features) | KNN": {
+      "mean": 0.5732,
+      "sd": 0.07,
+      "min": 0.3409,
+      "q05": 0.4545,
+      "q95": 0.6818,
+      "max": 0.7727,
+      "share_ge_0.97": 0.0,
+      "share_le_0.66": 0.916,
+      "n_splits": 2000
+    },
+    "pass = AA/BA/BB | FUSED-3V | SVM": {
+      "mean": 0.5403,
+      "sd": 0.0691,
+      "min": 0.2955,
+      "q05": 0.4318,
+      "q95": 0.6591,
+      "max": 0.7955,
+      "share_ge_0.97": 0.0,
+      "share_le_0.66": 0.9705,
+      "n_splits": 2000
+    },
+    "pass = AA/BA/BB | FUSED-3V | KNN": {
+      "mean": 0.5866,
+      "sd": 0.0673,
+      "min": 0.3409,
+      "q05": 0.4773,
+      "q95": 0.7045,
+      "max": 0.7955,
+      "share_ge_0.97": 0.0,
+      "share_le_0.66": 0.904,
+      "n_splits": 2000
+    },
+    "pass = AA/BA/BB | FUSED-4V | SVM": {
+      "mean": 0.524,
+      "sd": 0.0688,
+      "min": 0.25,
+      "q05": 0.4091,
+      "q95": 0.6364,
+      "max": 0.7727,
+      "share_ge_0.97": 0.0,
+      "share_le_0.66": 0.9795,
+      "n_splits": 2000
+    },
+    "pass = AA/BA/BB | FUSED-4V | KNN": {
+      "mean": 0.5865,
+      "sd": 0.0709,
+      "min": 0.3409,
+      "q05": 0.4773,
+      "q95": 0.7045,
+      "max": 0.7955,
+      "share_ge_0.97": 0.0,
+      "share_le_0.66": 0.887,
+      "n_splits": 2000
+    },
+    "pass = AA/BA/BB/CB | RAW (6 features) | SVM": {
+      "mean": 0.5815,
+      "sd": 0.0612,
+      "min": 0.3409,
+      "q05": 0.4773,
+      "q95": 0.6818,
+      "max": 0.7727,
+      "share_ge_0.97": 0.0,
+      "share_le_0.66": 0.9425,
+      "n_splits": 2000
+    },
+    "pass = AA/BA/BB/CB | RAW (6 features) | KNN": {
+      "mean": 0.6058,
+      "sd": 0.0702,
+      "min": 0.3182,
+      "q05": 0.4773,
+      "q95": 0.7273,
+      "max": 0.8409,
+      "share_ge_0.97": 0.0,
+      "share_le_0.66": 0.8245,
+      "n_splits": 2000
+    },
+    "pass = AA/BA/BB/CB | FUSED-3V | SVM": {
+      "mean": 0.5935,
+      "sd": 0.0577,
+      "min": 0.3409,
+      "q05": 0.5,
+      "q95": 0.6818,
+      "max": 0.7727,
+      "share_ge_0.97": 0.0,
+      "share_le_0.66": 0.913,
+      "n_splits": 2000
+    },
+    "pass = AA/BA/BB/CB | FUSED-3V | KNN": {
+      "mean": 0.6416,
+      "sd": 0.0664,
+      "min": 0.4091,
+      "q05": 0.5227,
+      "q95": 0.75,
+      "max": 0.8636,
+      "share_ge_0.97": 0.0,
+      "share_le_0.66": 0.6515,
+      "n_splits": 2000
+    },
+    "pass = AA/BA/BB/CB | FUSED-4V | SVM": {
+      "mean": 0.6004,
+      "sd": 0.0584,
+      "min": 0.3409,
+      "q05": 0.5,
+      "q95": 0.6818,
+      "max": 0.75,
+      "share_ge_0.97": 0.0,
+      "share_le_0.66": 0.892,
+      "n_splits": 2000
+    },
+    "pass = AA/BA/BB/CB | FUSED-4V | KNN": {
+      "mean": 0.6342,
+      "sd": 0.0725,
+      "min": 0.3636,
+      "q05": 0.5,
+      "q95": 0.75,
+      "max": 0.8864,
+      "share_ge_0.97": 0.0,
+      "share_le_0.66": 0.681,
+      "n_splits": 2000
+    },
+    "pass = AA/BA/BB/CB/CC | RAW (6 features) | SVM": {
+      "mean": 0.7343,
+      "sd": 0.0577,
+      "min": 0.4545,
+      "q05": 0.6364,
+      "q95": 0.8182,
+      "max": 0.9091,
+      "share_ge_0.97": 0.0,
+      "share_le_0.66": 0.1305,
+      "n_splits": 2000
+    },
+    "pass = AA/BA/BB/CB/CC | RAW (6 features) | KNN": {
+      "mean": 0.7108,
+      "sd": 0.0631,
+      "min": 0.4773,
+      "q05": 0.6136,
+      "q95": 0.8182,
+      "max": 0.8864,
+      "share_ge_0.97": 0.0,
+      "share_le_0.66": 0.249,
+      "n_splits": 2000
+    },
+    "pass = AA/BA/BB/CB/CC | FUSED-3V | SVM": {
+      "mean": 0.7353,
+      "sd": 0.0575,
+      "min": 0.4773,
+      "q05": 0.6364,
+      "q95": 0.8182,
+      "max": 0.9091,
+      "share_ge_0.97": 0.0,
+      "share_le_0.66": 0.1245,
+      "n_splits": 2000
+    },
+    "pass = AA/BA/BB/CB/CC | FUSED-3V | KNN": {
+      "mean": 0.7156,
+      "sd": 0.0622,
+      "min": 0.4773,
+      "q05": 0.6136,
+      "q95": 0.8182,
+      "max": 0.9091,
+      "share_ge_0.97": 0.0,
+      "share_le_0.66": 0.217,
+      "n_splits": 2000
+    },
+    "pass = AA/BA/BB/CB/CC | FUSED-4V | SVM": {
+      "mean": 0.7356,
+      "sd": 0.0574,
+      "min": 0.4773,
+      "q05": 0.6364,
+      "q95": 0.8193,
+      "max": 0.9091,
+      "share_ge_0.97": 0.0,
+      "share_le_0.66": 0.124,
+      "n_splits": 2000
+    },
+    "pass = AA/BA/BB/CB/CC | FUSED-4V | KNN": {
+      "mean": 0.7274,
+      "sd": 0.0633,
+      "min": 0.4773,
+      "q05": 0.6136,
+      "q95": 0.8182,
+      "max": 0.9773,
+      "share_ge_0.97": 0.0005,
+      "share_le_0.66": 0.1775,
+      "n_splits": 2000
+    },
+    "pass = AA/BA/BB/CB/CC/DC | RAW (6 features) | SVM": {
+      "mean": 0.8288,
+      "sd": 0.0472,
+      "min": 0.6364,
+      "q05": 0.75,
+      "q95": 0.9091,
+      "max": 0.9773,
+      "share_ge_0.97": 0.0005,
+      "share_le_0.66": 0.001,
+      "n_splits": 2000
+    },
+    "pass = AA/BA/BB/CB/CC/DC | RAW (6 features) | KNN": {
+      "mean": 0.8119,
+      "sd": 0.0527,
+      "min": 0.6136,
+      "q05": 0.7273,
+      "q95": 0.8864,
+      "max": 0.9545,
+      "share_ge_0.97": 0.0,
+      "share_le_0.66": 0.007,
+      "n_splits": 2000
+    },
+    "pass = AA/BA/BB/CB/CC/DC | FUSED-3V | SVM": {
+      "mean": 0.8288,
+      "sd": 0.0472,
+      "min": 0.6364,
+      "q05": 0.75,
+      "q95": 0.9091,
+      "max": 0.9773,
+      "share_ge_0.97": 0.0005,
+      "share_le_0.66": 0.001,
+      "n_splits": 2000
+    },
+    "pass = AA/BA/BB/CB/CC/DC | FUSED-3V | KNN": {
+      "mean": 0.7997,
+      "sd": 0.0535,
+      "min": 0.5909,
+      "q05": 0.7045,
+      "q95": 0.8864,
+      "max": 0.9545,
+      "share_ge_0.97": 0.0,
+      "share_le_0.66": 0.0115,
+      "n_splits": 2000
+    },
+    "pass = AA/BA/BB/CB/CC/DC | FUSED-4V | SVM": {
+      "mean": 0.8288,
+      "sd": 0.0472,
+      "min": 0.6364,
+      "q05": 0.75,
+      "q95": 0.9091,
+      "max": 0.9773,
+      "share_ge_0.97": 0.0005,
+      "share_le_0.66": 0.001,
+      "n_splits": 2000
+    },
+    "pass = AA/BA/BB/CB/CC/DC | FUSED-4V | KNN": {
+      "mean": 0.8208,
+      "sd": 0.0576,
+      "min": 0.5227,
+      "q05": 0.7273,
+      "q95": 0.9091,
+      "max": 0.9545,
+      "share_ge_0.97": 0.0,
+      "share_le_0.66": 0.01,
+      "n_splits": 2000
+    },
+    "pass = AA/BA/BB/CB/CC/DC/DD | RAW (6 features) | SVM": {
+      "mean": 0.9453,
+      "sd": 0.0283,
+      "min": 0.8182,
+      "q05": 0.8864,
+      "q95": 0.9773,
+      "max": 1.0,
+      "share_ge_0.97": 0.232,
+      "share_le_0.66": 0.0,
+      "n_splits": 2000
+    },
+    "pass = AA/BA/BB/CB/CC/DC/DD | RAW (6 features) | KNN": {
+      "mean": 0.9411,
+      "sd": 0.029,
+      "min": 0.8409,
+      "q05": 0.8864,
+      "q95": 0.9773,
+      "max": 1.0,
+      "share_ge_0.97": 0.2015,
+      "share_le_0.66": 0.0,
+      "n_splits": 2000
+    },
+    "pass = AA/BA/BB/CB/CC/DC/DD | FUSED-3V | SVM": {
+      "mean": 0.9457,
+      "sd": 0.0283,
+      "min": 0.8409,
+      "q05": 0.8864,
+      "q95": 1.0,
+      "max": 1.0,
+      "share_ge_0.97": 0.24,
+      "share_le_0.66": 0.0,
+      "n_splits": 2000
+    },
+    "pass = AA/BA/BB/CB/CC/DC/DD | FUSED-3V | KNN": {
+      "mean": 0.9409,
+      "sd": 0.0309,
+      "min": 0.7955,
+      "q05": 0.8864,
+      "q95": 0.9773,
+      "max": 1.0,
+      "share_ge_0.97": 0.1995,
+      "share_le_0.66": 0.0,
+      "n_splits": 2000
+    },
+    "pass = AA/BA/BB/CB/CC/DC/DD | FUSED-4V | SVM": {
+      "mean": 0.9457,
+      "sd": 0.0283,
+      "min": 0.8409,
+      "q05": 0.8864,
+      "q95": 1.0,
+      "max": 1.0,
+      "share_ge_0.97": 0.24,
+      "share_le_0.66": 0.0,
+      "n_splits": 2000
+    },
+    "pass = AA/BA/BB/CB/CC/DC/DD | FUSED-4V | KNN": {
+      "mean": 0.9383,
+      "sd": 0.031,
+      "min": 0.7955,
+      "q05": 0.8864,
+      "q95": 0.9773,
+      "max": 1.0,
+      "share_ge_0.97": 0.1765,
+      "share_le_0.66": 0.0,
+      "n_splits": 2000
+    }
+  },
+  "pattern_check": [
+    {
+      "target": "pass = AA",
+      "raw_mean_accuracy": [
+        0.7594,
+        0.7183
+      ],
+      "fused_mean_accuracy": [
+        0.7594,
+        0.718,
+        0.7594,
+        0.7228
+      ],
+      "max_fused_accuracy_over_all_splits": 0.9318,
+      "share_fused_splits_ge_0.97": 0.0,
+      "mean_gain_fused_minus_raw": 0.001
+    },
+    {
+      "target": "pass = AA/BA",
+      "raw_mean_accuracy": [
+        0.5661,
+        0.5712
+      ],
+      "fused_mean_accuracy": [
+        0.5598,
+        0.5484,
+        0.557,
+        0.538
+      ],
+      "max_fused_accuracy_over_all_splits": 0.7955,
+      "share_fused_splits_ge_0.97": 0.0,
+      "mean_gain_fused_minus_raw": -0.0179
+    },
+    {
+      "target": "pass = AA/BA/BB",
+      "raw_mean_accuracy": [
+        0.5236,
+        0.5732
+      ],
+      "fused_mean_accuracy": [
+        0.5403,
+        0.5866,
+        0.524,
+        0.5865
+      ],
+      "max_fused_accuracy_over_all_splits": 0.7955,
+      "share_fused_splits_ge_0.97": 0.0,
+      "mean_gain_fused_minus_raw": 0.011
+    },
+    {
+      "target": "pass = AA/BA/BB/CB",
+      "raw_mean_accuracy": [
+        0.5815,
+        0.6058
+      ],
+      "fused_mean_accuracy": [
+        0.5935,
+        0.6416,
+        0.6004,
+        0.6342
+      ],
+      "max_fused_accuracy_over_all_splits": 0.8864,
+      "share_fused_splits_ge_0.97": 0.0,
+      "mean_gain_fused_minus_raw": 0.0238
+    },
+    {
+      "target": "pass = AA/BA/BB/CB/CC",
+      "raw_mean_accuracy": [
+        0.7343,
+        0.7108
+      ],
+      "fused_mean_accuracy": [
+        0.7353,
+        0.7156,
+        0.7356,
+        0.7274
+      ],
+      "max_fused_accuracy_over_all_splits": 0.9773,
+      "share_fused_splits_ge_0.97": 0.0005,
+      "mean_gain_fused_minus_raw": 0.0059
+    },
+    {
+      "target": "pass = AA/BA/BB/CB/CC/DC",
+      "raw_mean_accuracy": [
+        0.8288,
+        0.8119
+      ],
+      "fused_mean_accuracy": [
+        0.8288,
+        0.7997,
+        0.8288,
+        0.8208
+      ],
+      "max_fused_accuracy_over_all_splits": 0.9773,
+      "share_fused_splits_ge_0.97": 0.0005,
+      "mean_gain_fused_minus_raw": -0.0008
+    },
+    {
+      "target": "pass = AA/BA/BB/CB/CC/DC/DD",
+      "raw_mean_accuracy": [
+        0.9453,
+        0.9411
+      ],
+      "fused_mean_accuracy": [
+        0.9457,
+        0.9409,
+        0.9457,
+        0.9383
+      ],
+      "max_fused_accuracy_over_all_splits": 1.0,
+      "share_fused_splits_ge_0.97": 0.24,
+      "mean_gain_fused_minus_raw": -0.0006
+    }
+  ],
+  "rule_generated_label_illustration": {
+    "label": "1[attendance = always] (a deterministic function of the inputs; illustrative only)",
+    "mean_accuracy": {
+      "RAW (6 features)": {
+        "SVM": 1.0,
+        "KNN": 0.8989
+      },
+      "FUSED-3V": {
+        "SVM": 1.0,
+        "KNN": 0.9456
+      },
+      "FUSED-4V": {
+        "SVM": 1.0,
+        "KNN": 0.9637
+      }
+    }
+  },
+  "nested_cv_of_paper_pipelines": [
+    {
+      "target": "pass = AA/BA/BB/CB",
+      "group": "3V",
+      "pipeline": "PAPER|KNN",
+      "auroc": 0.6128,
+      "auprc": 0.4808,
+      "mcc": 0.1934,
+      "bal_acc": 0.5897,
+      "f1": 0.4543,
+      "accuracy": 0.6355,
+      "accuracy_sd": 0.0264
+    },
+    {
+      "target": "pass = AA/BA/BB/CB",
+      "group": "3V",
+      "pipeline": "PAPER|QKNN",
+      "auroc": 0.6026,
+      "auprc": 0.4918,
+      "mcc": 0.1755,
+      "bal_acc": 0.5801,
+      "f1": 0.4331,
+      "accuracy": 0.6293,
+      "accuracy_sd": 0.0318
+    },
+    {
+      "target": "pass = AA/BA/BB/CB",
+      "group": "3V",
+      "pipeline": "PAPER|QKNN-1024",
+      "auroc": 0.603,
+      "auprc": 0.4898,
+      "mcc": 0.1989,
+      "bal_acc": 0.5948,
+      "f1": 0.4727,
+      "accuracy": 0.6334,
+      "accuracy_sd": 0.0344
+    },
+    {
+      "target": "pass = AA/BA/BB/CB",
+      "group": "3V",
+      "pipeline": "PAPER|QSVM",
+      "auroc": 0.6313,
+      "auprc": 0.5064,
+      "mcc": 0.2195,
+      "bal_acc": 0.6095,
+      "f1": 0.5155,
+      "accuracy": 0.6307,
+      "accuracy_sd": 0.026
+    },
+    {
+      "target": "pass = AA/BA/BB/CB",
+      "group": "3V",
+      "pipeline": "PAPER|QSVM-1024",
+      "auroc": 0.6245,
+      "auprc": 0.4892,
+      "mcc": 0.2123,
+      "bal_acc": 0.6063,
+      "f1": 0.5139,
+      "accuracy": 0.6262,
+      "accuracy_sd": 0.0282
+    },
+    {
+      "target": "pass = AA/BA/BB/CB",
+      "group": "3V",
+      "pipeline": "PAPER|SVMLIN",
+      "auroc": 0.6069,
+      "auprc": 0.4435,
+      "mcc": 0.158,
+      "bal_acc": 0.5813,
+      "f1": 0.521,
+      "accuracy": 0.5741,
+      "accuracy_sd": 0.0334
+    },
+    {
+      "target": "pass = AA/BA/BB/CB",
+      "group": "3V",
+      "pipeline": "RAW|KNN",
+      "auroc": 0.5654,
+      "auprc": 0.449,
+      "mcc": 0.0937,
+      "bal_acc": 0.5439,
+      "f1": 0.3803,
+      "accuracy": 0.5948,
+      "accuracy_sd": 0.0393
+    },
+    {
+      "target": "pass = AA/BA/BB/CB",
+      "group": "3V",
+      "pipeline": "RAW|QKNN",
+      "auroc": 0.5961,
+      "auprc": 0.4487,
+      "mcc": 0.1353,
+      "bal_acc": 0.5651,
+      "f1": 0.437,
+      "accuracy": 0.6034,
+      "accuracy_sd": 0.033
+    },
+    {
+      "target": "pass = AA/BA/BB/CB",
+      "group": "3V",
+      "pipeline": "RAW|QKNN-1024",
+      "auroc": 0.5811,
+      "auprc": 0.4385,
+      "mcc": 0.1079,
+      "bal_acc": 0.552,
+      "f1": 0.42,
+      "accuracy": 0.5907,
+      "accuracy_sd": 0.0421
+    },
+    {
+      "target": "pass = AA/BA/BB/CB",
+      "group": "3V",
+      "pipeline": "RAW|QSVM",
+      "auroc": 0.5847,
+      "auprc": 0.466,
+      "mcc": 0.1206,
+      "bal_acc": 0.5569,
+      "f1": 0.4068,
+      "accuracy": 0.6007,
+      "accuracy_sd": 0.0223
+    },
+    {
+      "target": "pass = AA/BA/BB/CB",
+      "group": "3V",
+      "pipeline": "RAW|QSVM-1024",
+      "auroc": 0.5806,
+      "auprc": 0.455,
+      "mcc": 0.11,
+      "bal_acc": 0.552,
+      "f1": 0.4035,
+      "accuracy": 0.5948,
+      "accuracy_sd": 0.0295
+    },
+    {
+      "target": "pass = AA/BA/BB/CB",
+      "group": "3V",
+      "pipeline": "RAW|SVMLIN",
+      "auroc": 0.5517,
+      "auprc": 0.4108,
+      "mcc": 0.0834,
+      "bal_acc": 0.5429,
+      "f1": 0.4792,
+      "accuracy": 0.5383,
+      "accuracy_sd": 0.0278
+    },
+    {
+      "target": "pass = AA/BA/BB/CB",
+      "group": "4V",
+      "pipeline": "PAPER|KNN",
+      "auroc": 0.5986,
+      "auprc": 0.4748,
+      "mcc": 0.1621,
+      "bal_acc": 0.5725,
+      "f1": 0.4153,
+      "accuracy": 0.6262,
+      "accuracy_sd": 0.0349
+    },
+    {
+      "target": "pass = AA/BA/BB/CB",
+      "group": "4V",
+      "pipeline": "PAPER|QKNN",
+      "auroc": 0.5761,
+      "auprc": 0.4639,
+      "mcc": 0.1712,
+      "bal_acc": 0.5761,
+      "f1": 0.4112,
+      "accuracy": 0.6331,
+      "accuracy_sd": 0.0363
+    },
+    {
+      "target": "pass = AA/BA/BB/CB",
+      "group": "4V",
+      "pipeline": "PAPER|QKNN-1024",
+      "auroc": 0.5867,
+      "auprc": 0.4788,
+      "mcc": 0.2012,
+      "bal_acc": 0.5914,
+      "f1": 0.4434,
+      "accuracy": 0.6431,
+      "accuracy_sd": 0.0367
+    },
+    {
+      "target": "pass = AA/BA/BB/CB",
+      "group": "4V",
+      "pipeline": "PAPER|QSVM",
+      "auroc": 0.6263,
+      "auprc": 0.5146,
+      "mcc": 0.1845,
+      "bal_acc": 0.588,
+      "f1": 0.4673,
+      "accuracy": 0.6241,
+      "accuracy_sd": 0.0292
+    },
+    {
+      "target": "pass = AA/BA/BB/CB",
+      "group": "4V",
+      "pipeline": "PAPER|QSVM-1024",
+      "auroc": 0.6224,
+      "auprc": 0.5095,
+      "mcc": 0.1883,
+      "bal_acc": 0.5901,
+      "f1": 0.4725,
+      "accuracy": 0.6248,
+      "accuracy_sd": 0.0314
+    },
+    {
+      "target": "pass = AA/BA/BB/CB",
+      "group": "4V",
+      "pipeline": "PAPER|SVMLIN",
+      "auroc": 0.5922,
+      "auprc": 0.4378,
+      "mcc": 0.1517,
+      "bal_acc": 0.5777,
+      "f1": 0.5261,
+      "accuracy": 0.5624,
+      "accuracy_sd": 0.044
+    },
+    {
+      "target": "pass = AA/BA/BB/CB",
+      "group": "4V",
+      "pipeline": "RAW|KNN",
+      "auroc": 0.5473,
+      "auprc": 0.4165,
+      "mcc": 0.0503,
+      "bal_acc": 0.524,
+      "f1": 0.3658,
+      "accuracy": 0.571,
+      "accuracy_sd": 0.0232
+    },
+    {
+      "target": "pass = AA/BA/BB/CB",
+      "group": "4V",
+      "pipeline": "RAW|QKNN",
+      "auroc": 0.5403,
+      "auprc": 0.4037,
+      "mcc": -0.0039,
+      "bal_acc": 0.4984,
+      "f1": 0.264,
+      "accuracy": 0.5686,
+      "accuracy_sd": 0.0275
+    },
+    {
+      "target": "pass = AA/BA/BB/CB",
+      "group": "4V",
+      "pipeline": "RAW|QKNN-1024",
+      "auroc": 0.541,
+      "auprc": 0.4078,
+      "mcc": -0.0148,
+      "bal_acc": 0.4936,
+      "f1": 0.2498,
+      "accuracy": 0.5662,
+      "accuracy_sd": 0.0263
+    },
+    {
+      "target": "pass = AA/BA/BB/CB",
+      "group": "4V",
+      "pipeline": "RAW|QSVM",
+      "auroc": 0.5939,
+      "auprc": 0.4658,
+      "mcc": 0.0718,
+      "bal_acc": 0.5327,
+      "f1": 0.3421,
+      "accuracy": 0.5903,
+      "accuracy_sd": 0.0247
+    },
+    {
+      "target": "pass = AA/BA/BB/CB",
+      "group": "4V",
+      "pipeline": "RAW|QSVM-1024",
+      "auroc": 0.594,
+      "auprc": 0.4777,
+      "mcc": 0.0744,
+      "bal_acc": 0.5338,
+      "f1": 0.3464,
+      "accuracy": 0.5907,
+      "accuracy_sd": 0.0253
+    },
+    {
+      "target": "pass = AA/BA/BB/CB",
+      "group": "4V",
+      "pipeline": "RAW|SVMLIN",
+      "auroc": 0.5515,
+      "auprc": 0.4084,
+      "mcc": 0.0718,
+      "bal_acc": 0.5369,
+      "f1": 0.4743,
+      "accuracy": 0.5317,
+      "accuracy_sd": 0.0285
+    },
+    {
+      "target": "pass = AA/BA/BB/CB/CC/DC/DD",
+      "group": "3V",
+      "pipeline": "PAPER|KNN",
+      "auroc": 0.8402,
+      "auprc": 0.2126,
+      "mcc": -0.0065,
+      "bal_acc": 0.4987,
+      "f1": 0.0,
+      "accuracy": 0.9424,
+      "accuracy_sd": 0.0039
+    },
+    {
+      "target": "pass = AA/BA/BB/CB/CC/DC/DD",
+      "group": "3V",
+      "pipeline": "PAPER|QKNN",
+      "auroc": 0.8105,
+      "auprc": 0.2183,
+      "mcc": -0.001,
+      "bal_acc": 0.4998,
+      "f1": 0.0,
+      "accuracy": 0.9445,
+      "accuracy_sd": 0.0015
+    },
+    {
+      "target": "pass = AA/BA/BB/CB/CC/DC/DD",
+      "group": "3V",
+      "pipeline": "PAPER|QKNN-1024",
+      "auroc": 0.808,
+      "auprc": 0.2079,
+      "mcc": -0.001,
+      "bal_acc": 0.4998,
+      "f1": 0.0,
+      "accuracy": 0.9445,
+      "accuracy_sd": 0.0015
+    },
+    {
+      "target": "pass = AA/BA/BB/CB/CC/DC/DD",
+      "group": "3V",
+      "pipeline": "PAPER|QSVM",
+      "auroc": 0.7983,
+      "auprc": 0.1966,
+      "mcc": 0.2993,
+      "bal_acc": 0.7568,
+      "f1": 0.3042,
+      "accuracy": 0.8297,
+      "accuracy_sd": 0.0151
+    },
+    {
+      "target": "pass = AA/BA/BB/CB/CC/DC/DD",
+      "group": "3V",
+      "pipeline": "PAPER|QSVM-1024",
+      "auroc": 0.8057,
+      "auprc": 0.2273,
+      "mcc": 0.3005,
+      "bal_acc": 0.7559,
+      "f1": 0.3061,
+      "accuracy": 0.8334,
+      "accuracy_sd": 0.0152
+    },
+    {
+      "target": "pass = AA/BA/BB/CB/CC/DC/DD",
+      "group": "3V",
+      "pipeline": "PAPER|SVMLIN",
+      "auroc": 0.8878,
+      "auprc": 0.3887,
+      "mcc": 0.2867,
+      "bal_acc": 0.7634,
+      "f1": 0.2824,
+      "accuracy": 0.7921,
+      "accuracy_sd": 0.0338
+    },
+    {
+      "target": "pass = AA/BA/BB/CB/CC/DC/DD",
+      "group": "3V",
+      "pipeline": "RAW|KNN",
+      "auroc": 0.8351,
+      "auprc": 0.2833,
+      "mcc": 0.0044,
+      "bal_acc": 0.5015,
+      "f1": 0.0091,
+      "accuracy": 0.9421,
+      "accuracy_sd": 0.0067
+    },
+    {
+      "target": "pass = AA/BA/BB/CB/CC/DC/DD",
+      "group": "3V",
+      "pipeline": "RAW|QKNN",
+      "auroc": 0.6219,
+      "auprc": 0.0918,
+      "mcc": -0.0048,
+      "bal_acc": 0.4989,
+      "f1": 0.0,
+      "accuracy": 0.9428,
+      "accuracy_sd": 0.0049
+    },
+    {
+      "target": "pass = AA/BA/BB/CB/CC/DC/DD",
+      "group": "3V",
+      "pipeline": "RAW|QKNN-1024",
+      "auroc": 0.6123,
+      "auprc": 0.0925,
+      "mcc": -0.0044,
+      "bal_acc": 0.4991,
+      "f1": 0.0,
+      "accuracy": 0.9431,
+      "accuracy_sd": 0.0037
+    },
+    {
+      "target": "pass = AA/BA/BB/CB/CC/DC/DD",
+      "group": "3V",
+      "pipeline": "RAW|QSVM",
+      "auroc": 0.6822,
+      "auprc": 0.1664,
+      "mcc": 0.1455,
+      "bal_acc": 0.5813,
+      "f1": 0.196,
+      "accuracy": 0.8983,
+      "accuracy_sd": 0.0212
+    },
+    {
+      "target": "pass = AA/BA/BB/CB/CC/DC/DD",
+      "group": "3V",
+      "pipeline": "RAW|QSVM-1024",
+      "auroc": 0.6625,
+      "auprc": 0.1679,
+      "mcc": 0.1475,
+      "bal_acc": 0.5831,
+      "f1": 0.1983,
+      "accuracy": 0.8962,
+      "accuracy_sd": 0.0256
+    },
+    {
+      "target": "pass = AA/BA/BB/CB/CC/DC/DD",
+      "group": "3V",
+      "pipeline": "RAW|SVMLIN",
+      "auroc": 0.832,
+      "auprc": 0.325,
+      "mcc": 0.3272,
+      "bal_acc": 0.7781,
+      "f1": 0.3261,
+      "accuracy": 0.8366,
+      "accuracy_sd": 0.0225
+    },
+    {
+      "target": "pass = AA/BA/BB/CB/CC/DC/DD",
+      "group": "4V",
+      "pipeline": "PAPER|KNN",
+      "auroc": 0.8467,
+      "auprc": 0.2861,
+      "mcc": 0.0,
+      "bal_acc": 0.5,
+      "f1": 0.0,
+      "accuracy": 0.9448,
+      "accuracy_sd": 0.0
+    },
+    {
+      "target": "pass = AA/BA/BB/CB/CC/DC/DD",
+      "group": "4V",
+      "pipeline": "PAPER|QKNN",
+      "auroc": 0.817,
+      "auprc": 0.2174,
+      "mcc": -0.0059,
+      "bal_acc": 0.4987,
+      "f1": 0.0,
+      "accuracy": 0.9424,
+      "accuracy_sd": 0.0045
+    },
+    {
+      "target": "pass = AA/BA/BB/CB/CC/DC/DD",
+      "group": "4V",
+      "pipeline": "PAPER|QKNN-1024",
+      "auroc": 0.8191,
+      "auprc": 0.2163,
+      "mcc": 0.0066,
+      "bal_acc": 0.5018,
+      "f1": 0.01,
+      "accuracy": 0.9428,
+      "accuracy_sd": 0.0044
+    },
+    {
+      "target": "pass = AA/BA/BB/CB/CC/DC/DD",
+      "group": "4V",
+      "pipeline": "PAPER|QSVM",
+      "auroc": 0.8535,
+      "auprc": 0.3575,
+      "mcc": 0.3249,
+      "bal_acc": 0.7573,
+      "f1": 0.3362,
+      "accuracy": 0.8583,
+      "accuracy_sd": 0.0278
+    },
+    {
+      "target": "pass = AA/BA/BB/CB/CC/DC/DD",
+      "group": "4V",
+      "pipeline": "PAPER|QSVM-1024",
+      "auroc": 0.8484,
+      "auprc": 0.372,
+      "mcc": 0.3295,
+      "bal_acc": 0.7608,
+      "f1": 0.3401,
+      "accuracy": 0.8593,
+      "accuracy_sd": 0.0254
+    },
+    {
+      "target": "pass = AA/BA/BB/CB/CC/DC/DD",
+      "group": "4V",
+      "pipeline": "PAPER|SVMLIN",
+      "auroc": 0.8525,
+      "auprc": 0.4034,
+      "mcc": 0.2329,
+      "bal_acc": 0.7109,
+      "f1": 0.2481,
+      "accuracy": 0.7872,
+      "accuracy_sd": 0.0389
+    },
+    {
+      "target": "pass = AA/BA/BB/CB/CC/DC/DD",
+      "group": "4V",
+      "pipeline": "RAW|KNN",
+      "auroc": 0.789,
+      "auprc": 0.2589,
+      "mcc": -0.0034,
+      "bal_acc": 0.4993,
+      "f1": 0.0,
+      "accuracy": 0.9434,
+      "accuracy_sd": 0.0035
+    },
+    {
+      "target": "pass = AA/BA/BB/CB/CC/DC/DD",
+      "group": "4V",
+      "pipeline": "RAW|QKNN",
+      "auroc": 0.5828,
+      "auprc": 0.0823,
+      "mcc": -0.0075,
+      "bal_acc": 0.4985,
+      "f1": 0.0,
+      "accuracy": 0.9421,
+      "accuracy_sd": 0.004
+    },
+    {
+      "target": "pass = AA/BA/BB/CB/CC/DC/DD",
+      "group": "4V",
+      "pipeline": "RAW|QKNN-1024",
+      "auroc": 0.5792,
+      "auprc": 0.0857,
+      "mcc": -0.0055,
+      "bal_acc": 0.4989,
+      "f1": 0.0,
+      "accuracy": 0.9428,
+      "accuracy_sd": 0.0038
+    },
+    {
+      "target": "pass = AA/BA/BB/CB/CC/DC/DD",
+      "group": "4V",
+      "pipeline": "RAW|QSVM",
+      "auroc": 0.7469,
+      "auprc": 0.2656,
+      "mcc": 0.2297,
+      "bal_acc": 0.5986,
+      "f1": 0.2603,
+      "accuracy": 0.931,
+      "accuracy_sd": 0.0062
+    },
+    {
+      "target": "pass = AA/BA/BB/CB/CC/DC/DD",
+      "group": "4V",
+      "pipeline": "RAW|QSVM-1024",
+      "auroc": 0.7192,
+      "auprc": 0.2828,
+      "mcc": 0.2294,
+      "bal_acc": 0.5986,
+      "f1": 0.2601,
+      "accuracy": 0.931,
+      "accuracy_sd": 0.0058
+    },
+    {
+      "target": "pass = AA/BA/BB/CB/CC/DC/DD",
+      "group": "4V",
+      "pipeline": "RAW|SVMLIN",
+      "auroc": 0.8136,
+      "auprc": 0.3253,
+      "mcc": 0.3173,
+      "bal_acc": 0.7566,
+      "f1": 0.3275,
+      "accuracy": 0.8514,
+      "accuracy_sd": 0.0215
+    }
+  ]
+}

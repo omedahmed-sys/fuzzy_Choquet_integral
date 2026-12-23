@@ -1,0 +1,277 @@
+﻿==============================================================================================================
+kaggle_student_classification\student.csv
+shape (145, 16)
+  Unnamed: 0                             int64    n_unique=145  min=np.int64(0) max=np.int64(144) na=0
+  Id                                     int64    n_unique=145  min=np.int64(5001) max=np.int64(5145) na=0
+  Student_Age                            int64    n_unique=  9  {18: 65, 21: 21, 22: 17, 19: 17, 20: 15, 24: 4, 25: 3, 26: 2, 23: 1}
+  Sex                                    str      n_unique=  2  {'Male': 87, 'Female': 58}
+  High_School_Type                       str      n_unique=  3  {'State': 103, 'Private': 25, 'Other': 17}
+  Scholarship                            str      n_unique=  5  {'50%': 76, '75%': 42, '100%': 23, '25%': 3, nan: 1}
+  Additional_Work                        str      n_unique=  2  {'No': 96, 'Yes': 49}
+  Sports_activity                        str      n_unique=  2  {'No': 87, 'Yes': 58}
+  Transportation                         str      n_unique=  2  {'Private': 84, 'Bus': 61}
+  Weekly_Study_Hours                     int64    n_unique=  4  {0: 93, 2: 27, 12: 21, 8: 4}
+  Attendance                             str      n_unique=  4  {'Always': 98, 'Sometimes': 25, 'Never': 21, '3': 1}
+  Reading                                str      n_unique=  2  {'No': 76, 'Yes': 69}
+  Notes                                  str      n_unique=  3  {'Yes': 77, 'No': 66, '6': 2}
+  Listening_in_Class                     str      n_unique=  3  {'Yes': 75, 'No': 69, '6': 1}
+  Project_work                           str      n_unique=  2  {'No': 73, 'Yes': 72}
+  Grade                                  str      n_unique=  8  {'AA': 35, 'BA': 24, 'BB': 21, 'CC': 17, 'DD': 17, 'DC': 13, 'CB': 10, 'Fail': 8}
+==============================================================================================================
+uci856_hesp\DATA (1).csv
+shape (145, 33)
+  STUDENT ID                             str      n_unique=145  min='STUDENT1' max='STUDENT99' na=0
+  1                                      int64    n_unique=  3  {2: 70, 1: 65, 3: 10}
+  2                                      int64    n_unique=  2  {2: 87, 1: 58}
+  3                                      int64    n_unique=  3  {2: 103, 1: 25, 3: 17}
+  4                                      int64    n_unique=  5  {3: 76, 4: 42, 5: 23, 2: 3, 1: 1}
+  5                                      int64    n_unique=  2  {2: 96, 1: 49}
+  6                                      int64    n_unique=  2  {2: 87, 1: 58}
+  7                                      int64    n_unique=  2  {2: 84, 1: 61}
+  8                                      int64    n_unique=  5  {1: 93, 2: 27, 3: 16, 5: 5, 4: 4}
+  9                                      int64    n_unique=  4  {1: 98, 2: 25, 4: 21, 3: 1}
+  10                                     int64    n_unique=  4  {1: 68, 2: 49, 3: 27, 4: 1}
+  11                                     int64    n_unique=  6  {1: 54, 3: 39, 2: 27, 4: 21, 5: 2, 6: 2}
+  12                                     int64    n_unique=  6  {3: 46, 2: 36, 1: 29, 4: 28, 5: 5, 6: 1}
+  13                                     int64    n_unique=  5  {2: 45, 1: 27, 3: 26, 5: 24, 4: 23}
+  14                                     int64    n_unique=  3  {1: 127, 2: 11, 3: 7}
+  15                                     int64    n_unique=  5  {2: 103, 4: 18, 3: 16, 1: 6, 5: 2}
+  16                                     int64    n_unique=  5  {4: 38, 1: 36, 3: 35, 2: 22, 5: 14}
+  17                                     int64    n_unique=  5  {2: 74, 3: 30, 1: 29, 4: 8, 5: 4}
+  18                                     int64    n_unique=  3  {2: 99, 1: 27, 3: 19}
+  19                                     int64    n_unique=  3  {2: 103, 3: 22, 1: 20}
+  20                                     int64    n_unique=  2  {1: 114, 2: 31}
+  21                                     int64    n_unique=  3  {1: 128, 3: 13, 2: 4}
+  22                                     int64    n_unique=  2  {1: 110, 2: 35}
+  23                                     int64    n_unique=  3  {1: 107, 2: 27, 3: 11}
+  24                                     int64    n_unique=  3  {1: 123, 2: 20, 3: 2}
+  25                                     int64    n_unique=  3  {3: 84, 2: 56, 1: 5}
+  26                                     int64    n_unique=  3  {2: 79, 3: 37, 1: 29}
+  27                                     int64    n_unique=  3  {2: 70, 3: 66, 1: 9}
+  28                                     int64    n_unique=  3  {1: 64, 2: 45, 3: 36}
+  29                                     int64    n_unique=  5  {4: 40, 2: 38, 3: 25, 5: 25, 1: 17}
+  30                                     int64    n_unique=  4  {3: 61, 2: 38, 4: 30, 1: 16}
+  COURSE ID                              int64    n_unique=  9  {1: 66, 9: 21, 7: 15, 8: 14, 3: 8, 6: 8, 5: 7, 4: 4, 2: 2}
+  GRADE                                  int64    n_unique=  8  {1: 35, 2: 24, 3: 21, 5: 17, 7: 17, 6: 13, 4: 10, 0: 8}
+==============================================================================================================
+kaggle_students_performance_joebeach\StudentsPerformance_with_headers.csv
+shape (145, 33)
+  STUDENT ID                             str      n_unique=145  min='STUDENT1' max='STUDENT99' na=0
+  Student Age                            int64    n_unique=  3  {2: 70, 1: 65, 3: 10}
+  Sex                                    int64    n_unique=  2  {2: 87, 1: 58}
+  Graduated high-school type             int64    n_unique=  3  {2: 103, 1: 25, 3: 17}
+  Scholarship type                       int64    n_unique=  5  {3: 76, 4: 42, 5: 23, 2: 3, 1: 1}
+  Additional work                        int64    n_unique=  2  {2: 96, 1: 49}
+  Regular artistic or sports activity    int64    n_unique=  2  {2: 87, 1: 58}
+  Do you have a partner                  int64    n_unique=  2  {2: 84, 1: 61}
+  Total salary if available              int64    n_unique=  5  {1: 93, 2: 27, 3: 16, 5: 5, 4: 4}
+  Transportation to the university       int64    n_unique=  4  {1: 98, 2: 25, 4: 21, 3: 1}
+  Accommodation type in Cyprus           int64    n_unique=  4  {1: 68, 2: 49, 3: 27, 4: 1}
+  Mother�s education                     int64    n_unique=  6  {1: 54, 3: 39, 2: 27, 4: 21, 5: 2, 6: 2}
+  Father�s education                     int64    n_unique=  6  {3: 46, 2: 36, 1: 29, 4: 28, 5: 5, 6: 1}
+  Number of sisters/brothers             int64    n_unique=  5  {2: 45, 1: 27, 3: 26, 5: 24, 4: 23}
+  Parental status                        int64    n_unique=  3  {1: 127, 2: 11, 3: 7}
+  Mother�s occupation                    int64    n_unique=  5  {2: 103, 4: 18, 3: 16, 1: 6, 5: 2}
+  Father�s occupation                    int64    n_unique=  5  {4: 38, 1: 36, 3: 35, 2: 22, 5: 14}
+  Weekly study hours                     int64    n_unique=  5  {2: 74, 3: 30, 1: 29, 4: 8, 5: 4}
+  Reading frequency                      int64    n_unique=  3  {2: 99, 1: 27, 3: 19}
+  Reading frequency.1                    int64    n_unique=  3  {2: 103, 3: 22, 1: 20}
+  Attendance to the seminars/conferences int64    n_unique=  2  {1: 114, 2: 31}
+  Impact of your projects/activities on  int64    n_unique=  3  {1: 128, 3: 13, 2: 4}
+  Attendance to classes                  int64    n_unique=  2  {1: 110, 2: 35}
+  Preparation to midterm exams 1         int64    n_unique=  3  {1: 107, 2: 27, 3: 11}
+  Preparation to midterm exams 2         int64    n_unique=  3  {1: 123, 2: 20, 3: 2}
+  Taking notes in classes                int64    n_unique=  3  {3: 84, 2: 56, 1: 5}
+  Listening in classes                   int64    n_unique=  3  {2: 79, 3: 37, 1: 29}
+  Discussion improves my interest and su int64    n_unique=  3  {2: 70, 3: 66, 1: 9}
+  Flip-classroom                         int64    n_unique=  3  {1: 64, 2: 45, 3: 36}
+  Cumulative grade point average in the  int64    n_unique=  5  {4: 40, 2: 38, 3: 25, 5: 25, 1: 17}
+  Expected Cumulative grade point averag int64    n_unique=  4  {3: 61, 2: 38, 4: 30, 1: 16}
+  COURSE ID                              int64    n_unique=  9  {1: 66, 9: 21, 7: 15, 8: 14, 3: 8, 6: 8, 5: 7, 4: 4, 2: 2}
+  GRADE                                  int64    n_unique=  8  {1: 35, 2: 24, 3: 21, 5: 17, 7: 17, 6: 13, 4: 10, 0: 8}
+==============================================================================================================
+kaggle_haseeb_student_performance\student_performance_updated_1000.csv
+shape (1000, 12)
+  StudentID                              float64  n_unique=917  min=np.float64(1.0) max=np.float64(9998.0) na=40
+  Name                                   str      n_unique=963  min='Aaron Duarte' max='Zachary Daniel' na=34
+  Gender                                 str      n_unique=  3  {'Male': 501, 'Female': 451, nan: 48}
+  AttendanceRate                         float64  n_unique= 10  {85.0: 182, 91.0: 108, 78.0: 107, 70.0: 107, 95.0: 104, 90.0: 102, 88.0: 91, 92.0: 85, 82.0: 74, nan: 40}
+  StudyHoursPerWeek                      float64  n_unique= 11  {20.0: 115, 17.0: 105, 12.0: 98, 18.0: 97, 22.0: 97, 8.0: 96, 15.0: 91, 25.0: 87, 30.0: 83, 10.0: 81, nan: 50}
+  PreviousGrade                          float64  n_unique= 11  {60.0: 116, 65.0: 104, 85.0: 100, 88.0: 98, 77.0: 96, 90.0: 94, 70.0: 94, 86.0: 94, 78.0: 86, 82.0: 85, nan: 33}
+  ExtracurricularActivities              float64  n_unique=  5  {1.0: 287, 2.0: 266, 3.0: 212, 0.0: 192, nan: 43}
+  ParentalSupport                        str      n_unique=  4  {'High': 345, 'Medium': 328, 'Low': 305, nan: 22}
+  FinalGrade                             float64  n_unique= 11  {72.0: 110, 78.0: 104, 80.0: 102, 92.0: 97, 85.0: 97, 90.0: 96, 62.0: 95, 87.0: 94, 68.0: 88, 88.0: 77, nan: 40}
+  Study Hours                            float64  n_unique= 53  min=np.float64(-5.0) max=np.float64(5.0) na=24
+  Attendance (%)                         float64  n_unique= 53  min=np.float64(50.0) max=np.float64(200.0) na=41
+  Online Classes Taken                   object   n_unique=  3  {True: 495, False: 480, nan: 25}
+==============================================================================================================
+uci320_student_performance\student-por.csv
+shape (649, 33)
+  school                                 str      n_unique=  2  {'GP': 423, 'MS': 226}
+  sex                                    str      n_unique=  2  {'F': 383, 'M': 266}
+  age                                    int64    n_unique=  8  {17: 179, 16: 177, 18: 140, 15: 112, 19: 32, 20: 6, 21: 2, 22: 1}
+  address                                str      n_unique=  2  {'U': 452, 'R': 197}
+  famsize                                str      n_unique=  2  {'GT3': 457, 'LE3': 192}
+  Pstatus                                str      n_unique=  2  {'T': 569, 'A': 80}
+  Medu                                   int64    n_unique=  5  {2: 186, 4: 175, 1: 143, 3: 139, 0: 6}
+  Fedu                                   int64    n_unique=  5  {2: 209, 1: 174, 3: 131, 4: 128, 0: 7}
+  Mjob                                   str      n_unique=  5  {'other': 258, 'services': 136, 'at_home': 135, 'teacher': 72, 'health': 48}
+  Fjob                                   str      n_unique=  5  {'other': 367, 'services': 181, 'at_home': 42, 'teacher': 36, 'health': 23}
+  reason                                 str      n_unique=  4  {'course': 285, 'home': 149, 'reputation': 143, 'other': 72}
+  guardian                               str      n_unique=  3  {'mother': 455, 'father': 153, 'other': 41}
+  traveltime                             int64    n_unique=  4  {1: 366, 2: 213, 3: 54, 4: 16}
+  studytime                              int64    n_unique=  4  {2: 305, 1: 212, 3: 97, 4: 35}
+  failures                               int64    n_unique=  4  {0: 549, 1: 70, 2: 16, 3: 14}
+  schoolsup                              str      n_unique=  2  {'no': 581, 'yes': 68}
+  famsup                                 str      n_unique=  2  {'yes': 398, 'no': 251}
+  paid                                   str      n_unique=  2  {'no': 610, 'yes': 39}
+  activities                             str      n_unique=  2  {'no': 334, 'yes': 315}
+  nursery                                str      n_unique=  2  {'yes': 521, 'no': 128}
+  higher                                 str      n_unique=  2  {'yes': 580, 'no': 69}
+  internet                               str      n_unique=  2  {'yes': 498, 'no': 151}
+  romantic                               str      n_unique=  2  {'no': 410, 'yes': 239}
+  famrel                                 int64    n_unique=  5  {4: 317, 5: 180, 3: 101, 2: 29, 1: 22}
+  freetime                               int64    n_unique=  5  {3: 251, 4: 178, 2: 107, 5: 68, 1: 45}
+  goout                                  int64    n_unique=  5  {3: 205, 2: 145, 4: 141, 5: 110, 1: 48}
+  Dalc                                   int64    n_unique=  5  {1: 451, 2: 121, 3: 43, 5: 17, 4: 17}
+  Walc                                   int64    n_unique=  5  {1: 247, 2: 150, 3: 120, 4: 87, 5: 45}
+  health                                 int64    n_unique=  5  {5: 249, 3: 124, 4: 108, 1: 90, 2: 78}
+  absences                               int64    n_unique= 24  min=np.int64(0) max=np.int64(32) na=0
+  G1                                     int64    n_unique= 17  min=np.int64(0) max=np.int64(19) na=0
+  G2                                     int64    n_unique= 16  min=np.int64(0) max=np.int64(19) na=0
+  G3                                     int64    n_unique= 17  min=np.int64(0) max=np.int64(19) na=0
+==============================================================================================================
+uci320_student_performance\student-mat.csv
+shape (395, 33)
+  school                                 str      n_unique=  2  {'GP': 349, 'MS': 46}
+  sex                                    str      n_unique=  2  {'F': 208, 'M': 187}
+  age                                    int64    n_unique=  8  {16: 104, 17: 98, 18: 82, 15: 82, 19: 24, 20: 3, 22: 1, 21: 1}
+  address                                str      n_unique=  2  {'U': 307, 'R': 88}
+  famsize                                str      n_unique=  2  {'GT3': 281, 'LE3': 114}
+  Pstatus                                str      n_unique=  2  {'T': 354, 'A': 41}
+  Medu                                   int64    n_unique=  5  {4: 131, 2: 103, 3: 99, 1: 59, 0: 3}
+  Fedu                                   int64    n_unique=  5  {2: 115, 3: 100, 4: 96, 1: 82, 0: 2}
+  Mjob                                   str      n_unique=  5  {'other': 141, 'services': 103, 'at_home': 59, 'teacher': 58, 'health': 34}
+  Fjob                                   str      n_unique=  5  {'other': 217, 'services': 111, 'teacher': 29, 'at_home': 20, 'health': 18}
+  reason                                 str      n_unique=  4  {'course': 145, 'home': 109, 'reputation': 105, 'other': 36}
+  guardian                               str      n_unique=  3  {'mother': 273, 'father': 90, 'other': 32}
+  traveltime                             int64    n_unique=  4  {1: 257, 2: 107, 3: 23, 4: 8}
+  studytime                              int64    n_unique=  4  {2: 198, 1: 105, 3: 65, 4: 27}
+  failures                               int64    n_unique=  4  {0: 312, 1: 50, 2: 17, 3: 16}
+  schoolsup                              str      n_unique=  2  {'no': 344, 'yes': 51}
+  famsup                                 str      n_unique=  2  {'yes': 242, 'no': 153}
+  paid                                   str      n_unique=  2  {'no': 214, 'yes': 181}
+  activities                             str      n_unique=  2  {'yes': 201, 'no': 194}
+  nursery                                str      n_unique=  2  {'yes': 314, 'no': 81}
+  higher                                 str      n_unique=  2  {'yes': 375, 'no': 20}
+  internet                               str      n_unique=  2  {'yes': 329, 'no': 66}
+  romantic                               str      n_unique=  2  {'no': 263, 'yes': 132}
+  famrel                                 int64    n_unique=  5  {4: 195, 5: 106, 3: 68, 2: 18, 1: 8}
+  freetime                               int64    n_unique=  5  {3: 157, 4: 115, 2: 64, 5: 40, 1: 19}
+  goout                                  int64    n_unique=  5  {3: 130, 2: 103, 4: 86, 5: 53, 1: 23}
+  Dalc                                   int64    n_unique=  5  {1: 276, 2: 75, 3: 26, 5: 9, 4: 9}
+  Walc                                   int64    n_unique=  5  {1: 151, 2: 85, 3: 80, 4: 51, 5: 28}
+  health                                 int64    n_unique=  5  {5: 146, 3: 91, 4: 66, 1: 47, 2: 45}
+  absences                               int64    n_unique= 34  min=np.int64(0) max=np.int64(75) na=0
+  G1                                     int64    n_unique= 17  min=np.int64(3) max=np.int64(19) na=0
+  G2                                     int64    n_unique= 17  min=np.int64(0) max=np.int64(19) na=0
+  G3                                     int64    n_unique= 18  min=np.int64(0) max=np.int64(20) na=0
+==============================================================================================================
+uci529_early_diabetes\diabetes_data_upload.csv
+shape (520, 17)
+  Age                                    int64    n_unique= 51  min=np.int64(16) max=np.int64(90) na=0
+  Gender                                 str      n_unique=  2  {'Male': 328, 'Female': 192}
+  Polyuria                               str      n_unique=  2  {'No': 262, 'Yes': 258}
+  Polydipsia                             str      n_unique=  2  {'No': 287, 'Yes': 233}
+  sudden weight loss                     str      n_unique=  2  {'No': 303, 'Yes': 217}
+  weakness                               str      n_unique=  2  {'Yes': 305, 'No': 215}
+  Polyphagia                             str      n_unique=  2  {'No': 283, 'Yes': 237}
+  Genital thrush                         str      n_unique=  2  {'No': 404, 'Yes': 116}
+  visual blurring                        str      n_unique=  2  {'No': 287, 'Yes': 233}
+  Itching                                str      n_unique=  2  {'No': 267, 'Yes': 253}
+  Irritability                           str      n_unique=  2  {'No': 394, 'Yes': 126}
+  delayed healing                        str      n_unique=  2  {'No': 281, 'Yes': 239}
+  partial paresis                        str      n_unique=  2  {'No': 296, 'Yes': 224}
+  muscle stiffness                       str      n_unique=  2  {'No': 325, 'Yes': 195}
+  Alopecia                               str      n_unique=  2  {'No': 341, 'Yes': 179}
+  Obesity                                str      n_unique=  2  {'No': 432, 'Yes': 88}
+  class                                  str      n_unique=  2  {'Positive': 320, 'Negative': 200}
+==============================================================================================================
+kaggle_pcos\PCOS_data_without_infertility.xlsx
+--- sheet 'Instructions': shape (20, 4)
+  Instructions to be followed :          float64  n_unique= 13  min=np.float64(1.0) max=np.float64(12.0) na=8
+  Unnamed: 1                             str      n_unique= 13  min=' Kindly ensure that the datas are converted to the units mentioned in the sheet.(ie, feet to cm)' max='RBS  means Random glucose test' na=8
+  Unnamed: 2                             float64  n_unique=  1  {nan: 20}
+  Unnamed: 3                             str      n_unique=  9  {nan: 12, 'A+ = 11': 1, 'A- = 12': 1, 'B+ = 13': 1, 'B- = 14': 1, 'O+ =15 ': 1, 'O- = 16': 1, 'AB+ =17': 1, 'AB- = 18': 1}
+--- sheet 'Full_new': shape (541, 45)
+  Sl. No                                 int64    n_unique=541  min=np.int64(1) max=np.int64(541) na=0
+  Patient File No.                       int64    n_unique=541  min=np.int64(1) max=np.int64(541) na=0
+  PCOS (Y/N)                             int64    n_unique=  2  {0: 364, 1: 177}
+   Age (yrs)                             int64    n_unique= 29  min=np.int64(20) max=np.int64(48) na=0
+  Weight (Kg)                            float64  n_unique=117  min=np.float64(31.0) max=np.float64(108.0) na=0
+  Height(Cm)                             float64  n_unique= 50  min=np.float64(137.0) max=np.float64(180.0) na=0
+  BMI                                    float64  n_unique=355  min=np.float64(12.41788175) max=np.float64(38.9) na=0
+  Blood Group                            int64    n_unique=  8  {15: 206, 13: 135, 11: 108, 17: 42, 16: 19, 14: 16, 12: 13, 18: 2}
+  Pulse rate(bpm)                        int64    n_unique= 11  {72: 273, 74: 101, 78: 60, 70: 45, 80: 29, 73: 17, 75: 7, 76: 4, 82: 3, 18: 1, 13: 1}
+  RR (breaths/min)                       int64    n_unique=  8  {18: 271, 20: 185, 22: 58, 16: 12, 24: 11, 28: 2, 26: 1, 19: 1}
+  Hb(g/dl)                               float64  n_unique= 46  min=np.float64(8.5) max=np.float64(14.8) na=0
+  Cycle(R/I)                             int64    n_unique=  3  {2: 390, 4: 150, 5: 1}
+  Cycle length(days)                     int64    n_unique= 12  {5: 276, 6: 91, 4: 61, 2: 38, 3: 36, 7: 19, 9: 9, 11: 5, 8: 2, 12: 2, 0: 1, 10: 1}
+  Marraige Status (Yrs)                  float64  n_unique= 35  min=np.float64(0.0) max=np.float64(30.0) na=1
+  Pregnant(Y/N)                          int64    n_unique=  2  {0: 335, 1: 206}
+  No. of aborptions                      int64    n_unique=  6  {0: 437, 1: 69, 2: 22, 3: 10, 4: 2, 5: 1}
+    I   beta-HCG(mIU/mL)                 float64  n_unique=307  min=np.float64(1.3) max=np.float64(32460.97) na=0
+python.exe : Traceback (most recent call last):
+At line:1 char:367
++ ... uet_study"; & "$root\.venv\Scripts\python.exe" -I "$root\scripts\02_i ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  File "c:\Users\dell\Desktop\paper_fuzzy_water\choquet_study\scripts\02_inspect_data.py", line 47, in <module>
+    describe(RAW / "kaggle_pcos" / "PCOS_data_without_infertility.xlsx")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\dell\Desktop\paper_fuzzy_water\choquet_study\scripts\02_inspect_data.py", line 22, in describe
+    _summ(df)
+    ~~~~~^^^^
+  File "c:\Users\dell\Desktop\paper_fuzzy_water\choquet_study\scripts\02_inspect_data.py", line 37, in _summ
+    print(f"  {str(c)[:38]:38s} {str(s.dtype):8s} n_unique={nun:3d}  min={s.min()!r} max={s.max()!r} 
+na={int(s.isna().sum())}")
+                                                                          ~~~~~^^
+  File "C:\ProgramData\Anaconda3\Lib\site-packages\pandas\util\_decorators.py", line 336, in wrapper
+    return func(*args, **kwargs)
+  File "C:\ProgramData\Anaconda3\Lib\site-packages\pandas\core\series.py", line 7802, in min
+    return NDFrame.min(
+           ~~~~~~~~~~~^
+        self, axis=axis, skipna=skipna, numeric_only=numeric_only, **kwargs
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\ProgramData\Anaconda3\Lib\site-packages\pandas\core\generic.py", line 11797, in min
+    return self._stat_function(
+           ~~~~~~~~~~~~~~~~~~~^
+        "min",
+        ^^^^^^
+    ...<4 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    )
+    ^
+  File "C:\ProgramData\Anaconda3\Lib\site-packages\pandas\core\generic.py", line 11785, in _stat_function
+    return self._reduce(
+           ~~~~~~~~~~~~^
+        func, name=name, axis=axis, skipna=skipna, numeric_only=numeric_only
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\ProgramData\Anaconda3\Lib\site-packages\pandas\core\series.py", line 7494, in _reduce
+    result = op(delegate, skipna=skipna, **kwds)
+  File "C:\ProgramData\Anaconda3\Lib\site-packages\pandas\core\nanops.py", line 149, in f
+    result = alt(values, axis=axis, skipna=skipna, **kwds)
+  File "C:\ProgramData\Anaconda3\Lib\site-packages\pandas\core\nanops.py", line 408, in new_func
+    result = func(values, axis=axis, skipna=skipna, mask=mask, **kwargs)
+  File "C:\ProgramData\Anaconda3\Lib\site-packages\pandas\core\nanops.py", line 1115, in reduction
+    result = getattr(values, meth)(axis)
+  File "C:\ProgramData\Anaconda3\Lib\site-packages\numpy\_core\_methods.py", line 45, in _amin
+    return umr_minimum(a, axis, None, out, keepdims, initial, where)
+TypeError: '<=' not supported between instances of 'float' and 'str'
